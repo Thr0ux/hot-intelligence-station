@@ -1,12 +1,12 @@
-window.HOT_INTELLIGENCE_GENERATED_AT = "2026年11月24日 14:55";
+window.HOT_INTELLIGENCE_GENERATED_AT = "2026年11月25日 13:23";
 window.HOT_INTELLIGENCE_ITEMS = [
   {
-    "id": "2026-11-24-hot-百度热搜-1-E68EA8E8BF9BE699AEE683A0E58C85E5AEB9",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-百度热搜-1-E4B9A0E8BF91E5B9B3E680BBE4B9A6E8AEB0",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "百度热搜",
-    "titleZh": "推进普惠包容的经济全球化",
-    "summaryZh": "2026-11-24 百度热搜第 1 名，热度 790.5万。11月19日，习近平主席在亚太经合组织第三十三次领导人非正式会议上的讲话中指出：“建设亚太共同体，要坚持包容发展。要因势利导推进合作，让发展成果普惠共享。”习近平主席的重要论述，深刻阐明了推进普惠包容的经济全球化的世界意义，为解答“携手建设亚太共同体，促进亚太共同繁荣”的时代课题提供了战略指引。",
+    "titleZh": "习近平总书记深情寄语航天工作者",
+    "summaryZh": "2026-11-25 百度热搜第 1 名，热度 790.4万。习近平总书记始终高度重视航天事业发展，曾三次同正在太空执行任务的航天员“天地通话”，一声声亲切问候、一句句殷殷嘱托，激励着航天工作者攻坚克难，勇攀高峰。",
     "whyItMatters": "收录原因：进入百度热搜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -21,53 +21,53 @@ window.HOT_INTELLIGENCE_ITEMS = [
     "heatScore": 100,
     "importanceScore": 100,
     "confidence": "confirmed",
-    "thumbnailUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/23498e790ec72673a3e3ee478372308e",
+    "thumbnailUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/c15f90a9b3364458ee4cb79e1729dd13",
     "preferenceTags": [
       "百度热搜",
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：百度热搜。",
-      "排名：百度热搜第 1 名，热度 790.5万。",
-      "具体信息：推进普惠包容的经济全球化。11月19日，习近平主席在亚太经合组织第三十三次领导人非正式会议上的讲话中指出：“建设亚太共同体，要坚持包容发展。要因势利导推进合作，让发展成果普惠共享。”习近平主席的重要论述，深刻阐明了推进普惠包容的经济全球化的世界意义，为解答“携手建设亚太共同体，促进亚太共同繁荣”的时代课题提供了战略指引。",
+      "排名：百度热搜第 1 名，热度 790.4万。",
+      "具体信息：习近平总书记深情寄语航天工作者。习近平总书记始终高度重视航天事业发展，曾三次同正在太空执行任务的航天员“天地通话”，一声声亲切问候、一句句殷殷嘱托，激励着航天工作者攻坚克难，勇攀高峰。",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "百度热搜",
-        "title": "推进普惠包容的经济全球化",
-        "url": "https://www.baidu.com/s?wd=%E6%8E%A8%E8%BF%9B%E6%99%AE%E6%83%A0%E5%8C%85%E5%AE%B9%E7%9A%84%E7%BB%8F%E6%B5%8E%E5%85%A8%E7%90%83%E5%8C%96&sa=fyb_news&rsv_dl=fyb_news",
-        "description": "11月19日，习近平主席在亚太经合组织第三十三次领导人非正式会议上的讲话中指出：“建设亚太共同体，要坚持包容发展。要因势利导推进合作，让发展成果普惠共享。”习近平主席的重要论述，深刻阐明了推进普惠包容的经济全球化的世界意义，为解答“携手建设亚太共同体，促进亚太共同繁荣”的时代课题提供了战略指引。",
+        "title": "习近平总书记深情寄语航天工作者",
+        "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%80%BB%E4%B9%A6%E8%AE%B0%E6%B7%B1%E6%83%85%E5%AF%84%E8%AF%AD%E8%88%AA%E5%A4%A9%E5%B7%A5%E4%BD%9C%E8%80%85&sa=fyb_news&rsv_dl=fyb_news",
+        "description": "习近平总书记始终高度重视航天事业发展，曾三次同正在太空执行任务的航天员“天地通话”，一声声亲切问候、一句句殷殷嘱托，激励着航天工作者攻坚克难，勇攀高峰。",
         "paragraphs": [
-          "11月19日，习近平主席在亚太经合组织第三十三次领导人非正式会议上的讲话中指出：“建设亚太共同体，要坚持包容发展。要因势利导推进合作，让发展成果普惠共享。”习近平主席的重要论述，深刻阐明了推进普惠包容的经济全球化的世界意义，为解答“携手建设亚太共同体，促进亚太共同繁荣”的时代课题提供了战略指引。"
+          "习近平总书记始终高度重视航天事业发展，曾三次同正在太空执行任务的航天员“天地通话”，一声声亲切问候、一句句殷殷嘱托，激励着航天工作者攻坚克难，勇攀高峰。"
         ],
-        "imageUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/23498e790ec72673a3e3ee478372308e",
-        "capturedAt": "2026-11-24 08:00"
+        "imageUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/c15f90a9b3364458ee4cb79e1729dd13",
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "百度热搜",
-        "title": "推进普惠包容的经济全球化",
-        "url": "https://www.baidu.com/s?wd=%E6%8E%A8%E8%BF%9B%E6%99%AE%E6%83%A0%E5%8C%85%E5%AE%B9%E7%9A%84%E7%BB%8F%E6%B5%8E%E5%85%A8%E7%90%83%E5%8C%96&sa=fyb_news&rsv_dl=fyb_news",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "习近平总书记深情寄语航天工作者",
+        "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%80%BB%E4%B9%A6%E8%AE%B0%E6%B7%B1%E6%83%85%E5%AF%84%E8%AF%AD%E8%88%AA%E5%A4%A9%E5%B7%A5%E4%BD%9C%E8%80%85&sa=fyb_news&rsv_dl=fyb_news",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "百度热搜榜单页",
         "title": "百度热搜",
         "url": "https://top.baidu.com/board?tab=realtime",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-百度热搜-2-E6B1BDE8BDA6E79C9FE79A84E9A39EE4B88A",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-百度热搜-2-E5B7B4E59FBAE696AFE59DA6E888AAE5A4A9",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "百度热搜",
-    "titleZh": "汽车真的飞上天了",
-    "summaryZh": "2026-11-24 百度热搜第 2 名，热度 781.0万。近日，全球首款“无翼飞车”载人飞行器原型机在湖南益阳完成多科目验证飞行。该机型最大起飞重量280公斤，航程300公里，落地后可直接在道路行驶，未来可应用于山区应急物流、医疗急救及个人低空出行等领域。",
+    "titleZh": "巴基斯坦航天界全程观看直播",
+    "summaryZh": "2026-11-25 百度热搜第 2 名，热度 780.8万。北京时间2026年11月25日，巴基斯坦航天员以载荷专家身份成为首个到访中国“天宫”的外籍航天员。当地时间25日凌晨起，巴各界代表齐聚太空与高层大气研究委员会总部观看直播见证历史。",
     "whyItMatters": "收录原因：进入百度热搜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -82,53 +82,53 @@ window.HOT_INTELLIGENCE_ITEMS = [
     "heatScore": 97,
     "importanceScore": 97,
     "confidence": "confirmed",
-    "thumbnailUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/937daf5a877c422a0250e42c25dc4f6c",
+    "thumbnailUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/8d1a7e7acc87891cee7c9afacbfd3dd2",
     "preferenceTags": [
       "百度热搜",
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：百度热搜。",
-      "排名：百度热搜第 2 名，热度 781.0万。",
-      "具体信息：汽车真的飞上天了。近日，全球首款“无翼飞车”载人飞行器原型机在湖南益阳完成多科目验证飞行。该机型最大起飞重量280公斤，航程300公里，落地后可直接在道路行驶，未来可应用于山区应急物流、医疗急救及个人低空出行等领域。",
+      "排名：百度热搜第 2 名，热度 780.8万。",
+      "具体信息：巴基斯坦航天界全程观看直播。北京时间2026年11月25日，巴基斯坦航天员以载荷专家身份成为首个到访中国“天宫”的外籍航天员。当地时间25日凌晨起，巴各界代表齐聚太空与高层大气研究委员会总部观看直播见证历史。",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "百度热搜",
-        "title": "汽车真的飞上天了",
-        "url": "https://www.baidu.com/s?wd=%E6%B1%BD%E8%BD%A6%E7%9C%9F%E7%9A%84%E9%A3%9E%E4%B8%8A%E5%A4%A9%E4%BA%86+&sa=fyb_news&rsv_dl=fyb_news",
-        "description": "近日，全球首款“无翼飞车”载人飞行器原型机在湖南益阳完成多科目验证飞行。该机型最大起飞重量280公斤，航程300公里，落地后可直接在道路行驶，未来可应用于山区应急物流、医疗急救及个人低空出行等领域。",
+        "title": "巴基斯坦航天界全程观看直播",
+        "url": "https://www.baidu.com/s?wd=%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E8%88%AA%E5%A4%A9%E7%95%8C%E5%85%A8%E7%A8%8B%E8%A7%82%E7%9C%8B%E7%9B%B4%E6%92%AD&sa=fyb_news&rsv_dl=fyb_news",
+        "description": "北京时间2026年11月25日，巴基斯坦航天员以载荷专家身份成为首个到访中国“天宫”的外籍航天员。当地时间25日凌晨起，巴各界代表齐聚太空与高层大气研究委员会总部观看直播见证历史。",
         "paragraphs": [
-          "近日，全球首款“无翼飞车”载人飞行器原型机在湖南益阳完成多科目验证飞行。该机型最大起飞重量280公斤，航程300公里，落地后可直接在道路行驶，未来可应用于山区应急物流、医疗急救及个人低空出行等领域。"
+          "北京时间2026年11月25日，巴基斯坦航天员以载荷专家身份成为首个到访中国“天宫”的外籍航天员。当地时间25日凌晨起，巴各界代表齐聚太空与高层大气研究委员会总部观看直播见证历史。"
         ],
-        "imageUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/937daf5a877c422a0250e42c25dc4f6c",
-        "capturedAt": "2026-11-24 08:00"
+        "imageUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/8d1a7e7acc87891cee7c9afacbfd3dd2",
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "百度热搜",
-        "title": "汽车真的飞上天了",
-        "url": "https://www.baidu.com/s?wd=%E6%B1%BD%E8%BD%A6%E7%9C%9F%E7%9A%84%E9%A3%9E%E4%B8%8A%E5%A4%A9%E4%BA%86+&sa=fyb_news&rsv_dl=fyb_news",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "巴基斯坦航天界全程观看直播",
+        "url": "https://www.baidu.com/s?wd=%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E8%88%AA%E5%A4%A9%E7%95%8C%E5%85%A8%E7%A8%8B%E8%A7%82%E7%9C%8B%E7%9B%B4%E6%92%AD&sa=fyb_news&rsv_dl=fyb_news",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "百度热搜榜单页",
         "title": "百度热搜",
         "url": "https://top.baidu.com/board?tab=realtime",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-百度热搜-3-E5B3A8E79C89E5B1B1E98791E9A1B6E5BA97",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-百度热搜-3-E7A59EE8889FE4BA8CE58D81E59B9BE58FB7",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "百度热搜",
-    "titleZh": "峨眉山金顶店员每天极限通勤6小时",
-    "summaryZh": "2026-11-24 百度热搜第 3 名，热度 771.3万。11月23日，24岁女店员小胡讲述自己在峨眉山金顶的“极限通勤”日常。因山上无女生宿舍，小胡每天需骑电动车、乘大巴、徒步并换乘索道，来回通勤约6小时。7个多月下来，其体重从90斤掉到78斤。此前她将通勤过程拍成短视频引发关注，对此她回应称工资普通，并表示虽觉疲惫但因热爱暂未离职。",
+    "titleZh": "神舟二十四号在天上“画了条巨龙”",
+    "summaryZh": "2026-11-25 百度热搜第 3 名，热度 771.4万。11月25日，神舟二十四号载人飞船与火箭成功分离，进入预定轨道，航天员乘组状态良好，发射取得圆满成功， 随后空中出现了龙形火箭云。",
     "whyItMatters": "收录原因：进入百度热搜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -143,53 +143,53 @@ window.HOT_INTELLIGENCE_ITEMS = [
     "heatScore": 94,
     "importanceScore": 94,
     "confidence": "confirmed",
-    "thumbnailUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/ead1e21f00c4c9d609dcb19d7141f572",
+    "thumbnailUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/578cd953deb13d7cc138f72bc22db8c4",
     "preferenceTags": [
       "百度热搜",
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：百度热搜。",
-      "排名：百度热搜第 3 名，热度 771.3万。",
-      "具体信息：峨眉山金顶店员每天极限通勤6小时。11月23日，24岁女店员小胡讲述自己在峨眉山金顶的“极限通勤”日常。因山上无女生宿舍，小胡每天需骑电动车、乘大巴、徒步并换乘索道，来回通勤约6小时。7个多月下来，其体重从90斤掉到78斤。此前她将通勤过程拍成短视频引发关注，对此她回应称工资普通，并表示虽觉疲惫但因热爱暂未离职。",
+      "排名：百度热搜第 3 名，热度 771.4万。",
+      "具体信息：神舟二十四号在天上“画了条巨龙”。11月25日，神舟二十四号载人飞船与火箭成功分离，进入预定轨道，航天员乘组状态良好，发射取得圆满成功， 随后空中出现了龙形火箭云。",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "百度热搜",
-        "title": "峨眉山金顶店员每天极限通勤6小时",
-        "url": "https://www.baidu.com/s?wd=%E5%B3%A8%E7%9C%89%E5%B1%B1%E9%87%91%E9%A1%B6%E5%BA%97%E5%91%98%E6%AF%8F%E5%A4%A9%E6%9E%81%E9%99%90%E9%80%9A%E5%8B%A46%E5%B0%8F%E6%97%B6&sa=fyb_news&rsv_dl=fyb_news",
-        "description": "11月23日，24岁女店员小胡讲述自己在峨眉山金顶的“极限通勤”日常。因山上无女生宿舍，小胡每天需骑电动车、乘大巴、徒步并换乘索道，来回通勤约6小时。7个多月下来，其体重从90斤掉到78斤。此前她将通勤过程拍成短视频引发关注，对此她回应称工资普通，并表示虽觉疲惫但因热爱暂未离职。",
+        "title": "神舟二十四号在天上“画了条巨龙”",
+        "url": "https://www.baidu.com/s?wd=%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B7%E5%9C%A8%E5%A4%A9%E4%B8%8A%E2%80%9C%E7%94%BB%E4%BA%86%E6%9D%A1%E5%B7%A8%E9%BE%99%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
+        "description": "11月25日，神舟二十四号载人飞船与火箭成功分离，进入预定轨道，航天员乘组状态良好，发射取得圆满成功， 随后空中出现了龙形火箭云。",
         "paragraphs": [
-          "11月23日，24岁女店员小胡讲述自己在峨眉山金顶的“极限通勤”日常。因山上无女生宿舍，小胡每天需骑电动车、乘大巴、徒步并换乘索道，来回通勤约6小时。7个多月下来，其体重从90斤掉到78斤。此前她将通勤过程拍成短视频引发关注，对此她回应称工资普通，并表示虽觉疲惫但因热爱暂未离职。"
+          "11月25日，神舟二十四号载人飞船与火箭成功分离，进入预定轨道，航天员乘组状态良好，发射取得圆满成功， 随后空中出现了龙形火箭云。"
         ],
-        "imageUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/ead1e21f00c4c9d609dcb19d7141f572",
-        "capturedAt": "2026-11-24 08:00"
+        "imageUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/578cd953deb13d7cc138f72bc22db8c4",
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "百度热搜",
-        "title": "峨眉山金顶店员每天极限通勤6小时",
-        "url": "https://www.baidu.com/s?wd=%E5%B3%A8%E7%9C%89%E5%B1%B1%E9%87%91%E9%A1%B6%E5%BA%97%E5%91%98%E6%AF%8F%E5%A4%A9%E6%9E%81%E9%99%90%E9%80%9A%E5%8B%A46%E5%B0%8F%E6%97%B6&sa=fyb_news&rsv_dl=fyb_news",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "神舟二十四号在天上“画了条巨龙”",
+        "url": "https://www.baidu.com/s?wd=%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B7%E5%9C%A8%E5%A4%A9%E4%B8%8A%E2%80%9C%E7%94%BB%E4%BA%86%E6%9D%A1%E5%B7%A8%E9%BE%99%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "百度热搜榜单页",
         "title": "百度热搜",
         "url": "https://top.baidu.com/board?tab=realtime",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-百度热搜-4-E8A7A3E586B3E585BBE88081E5B8A6E5A883",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-百度热搜-4-E785A7E68AA4E2809CE4B880E88081E4B880",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "百度热搜",
-    "titleZh": "解决养老带娃难题的新政来了",
-    "summaryZh": "2026-11-24 百度热搜第 4 名，热度 761.9万。11月24日，由国家发改委等四部门联合印发《“一老一小”服务体系建设实施方案》对外公布。方案明确，到2030年社区养老服务覆盖率达七成，将翻新升级约2000家老旧公办养老院；同时推动打造一刻钟托育服务圈，鼓励单位办托班，并扩大养老与托育普惠服务供给，以平价服务惠及家庭。",
+    "titleZh": "照护“一老一小” 服务体系如何搭建",
+    "summaryZh": "2026-11-25 百度热搜第 4 名，热度 761.9万。“一老一小”，是一个家庭最牵挂的两端。近日，国家四部门联合印发《“一老一小”服务体系建设实施方案》。专家解读指出，《实施方案》设定，到2030年有两个指标，一个是养老机构护理型床位占比73%，一个是社区养老设施覆盖率70%。",
     "whyItMatters": "收录原因：进入百度热搜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -204,53 +204,53 @@ window.HOT_INTELLIGENCE_ITEMS = [
     "heatScore": 91,
     "importanceScore": 91,
     "confidence": "confirmed",
-    "thumbnailUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/f9ea15ab6a400b8be157d0b889acd3f7",
+    "thumbnailUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/7025a3ab2660136d01d4f0ff3ab17471",
     "preferenceTags": [
       "百度热搜",
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：百度热搜。",
       "排名：百度热搜第 4 名，热度 761.9万。",
-      "具体信息：解决养老带娃难题的新政来了。11月24日，由国家发改委等四部门联合印发《“一老一小”服务体系建设实施方案》对外公布。方案明确，到2030年社区养老服务覆盖率达七成，将翻新升级约2000家老旧公办养老院；同时推动打造一刻钟托育服务圈，鼓励单位办托班，并扩大养老与托育普惠服务供给，以平价服务惠及家庭。",
+      "具体信息：照护“一老一小” 服务体系如何搭建。“一老一小”，是一个家庭最牵挂的两端。近日，国家四部门联合印发《“一老一小”服务体系建设实施方案》。专家解读指出，《实施方案》设定，到2030年有两个指标，一个是养老机构护理型床位占比73%，一个是社区养老设施覆盖率70%。",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "百度热搜",
-        "title": "解决养老带娃难题的新政来了",
-        "url": "https://www.baidu.com/s?wd=%E8%A7%A3%E5%86%B3%E5%85%BB%E8%80%81%E5%B8%A6%E5%A8%83%E9%9A%BE%E9%A2%98%E7%9A%84%E6%96%B0%E6%94%BF%E6%9D%A5%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
-        "description": "11月24日，由国家发改委等四部门联合印发《“一老一小”服务体系建设实施方案》对外公布。方案明确，到2030年社区养老服务覆盖率达七成，将翻新升级约2000家老旧公办养老院；同时推动打造一刻钟托育服务圈，鼓励单位办托班，并扩大养老与托育普惠服务供给，以平价服务惠及家庭。",
+        "title": "照护“一老一小” 服务体系如何搭建",
+        "url": "https://www.baidu.com/s?wd=%E7%85%A7%E6%8A%A4%E2%80%9C%E4%B8%80%E8%80%81%E4%B8%80%E5%B0%8F%E2%80%9D+%E6%9C%8D%E5%8A%A1%E4%BD%93%E7%B3%BB%E5%A6%82%E4%BD%95%E6%90%AD%E5%BB%BA&sa=fyb_news&rsv_dl=fyb_news",
+        "description": "“一老一小”，是一个家庭最牵挂的两端。近日，国家四部门联合印发《“一老一小”服务体系建设实施方案》。专家解读指出，《实施方案》设定，到2030年有两个指标，一个是养老机构护理型床位占比73%，一个是社区养老设施覆盖率70%。",
         "paragraphs": [
-          "11月24日，由国家发改委等四部门联合印发《“一老一小”服务体系建设实施方案》对外公布。方案明确，到2030年社区养老服务覆盖率达七成，将翻新升级约2000家老旧公办养老院；同时推动打造一刻钟托育服务圈，鼓励单位办托班，并扩大养老与托育普惠服务供给，以平价服务惠及家庭。"
+          "“一老一小”，是一个家庭最牵挂的两端。近日，国家四部门联合印发《“一老一小”服务体系建设实施方案》。专家解读指出，《实施方案》设定，到2030年有两个指标，一个是养老机构护理型床位占比73%，一个是社区养老设施覆盖率70%。"
         ],
-        "imageUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/f9ea15ab6a400b8be157d0b889acd3f7",
-        "capturedAt": "2026-11-24 08:00"
+        "imageUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/7025a3ab2660136d01d4f0ff3ab17471",
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "百度热搜",
-        "title": "解决养老带娃难题的新政来了",
-        "url": "https://www.baidu.com/s?wd=%E8%A7%A3%E5%86%B3%E5%85%BB%E8%80%81%E5%B8%A6%E5%A8%83%E9%9A%BE%E9%A2%98%E7%9A%84%E6%96%B0%E6%94%BF%E6%9D%A5%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "照护“一老一小” 服务体系如何搭建",
+        "url": "https://www.baidu.com/s?wd=%E7%85%A7%E6%8A%A4%E2%80%9C%E4%B8%80%E8%80%81%E4%B8%80%E5%B0%8F%E2%80%9D+%E6%9C%8D%E5%8A%A1%E4%BD%93%E7%B3%BB%E5%A6%82%E4%BD%95%E6%90%AD%E5%BB%BA&sa=fyb_news&rsv_dl=fyb_news",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "百度热搜榜单页",
         "title": "百度热搜",
         "url": "https://top.baidu.com/board?tab=realtime",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-百度热搜-5-E6B395E999A2E59B9EE5BA9434E7B1B3E8B7",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-百度热搜-5-E789B9E69C97E699AEE8AFB4E79A84E6BC82",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "百度热搜",
-    "titleZh": "法院回应34米路绿灯12秒行人被撞亡",
-    "summaryZh": "2026-11-24 百度热搜第 5 名，热度 752.0万。成都34米人行横道原绿灯仅12秒，腿部四级残疾的翟建设通行时被摩托车撞倒身亡。该案历经多轮审理，最终中院认定双方同等责任，判令摩托车主赔偿77万余元、保险公司赔18万。双方均不服判决，摩托车主准备申诉，家属也在商议再审。",
+    "titleZh": "特朗普说的漂亮帽子可能不在中国菜上",
+    "summaryZh": "2026-11-25 百度热搜第 5 名，热度 752.4万。当地时间11月22日晚，特朗普在弗吉尼亚州晚宴上盛赞中国菜，并称“请那位戴着漂亮帽子的人提问”。该表述被误解为菜品配“漂亮帽子”引发猜测。",
     "whyItMatters": "收录原因：进入百度热搜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -265,53 +265,53 @@ window.HOT_INTELLIGENCE_ITEMS = [
     "heatScore": 88,
     "importanceScore": 88,
     "confidence": "confirmed",
-    "thumbnailUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/2385f9c20d027089d76317c1554e6a4f",
+    "thumbnailUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/db5a91815a187662d40b3b205717626f",
     "preferenceTags": [
       "百度热搜",
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：百度热搜。",
-      "排名：百度热搜第 5 名，热度 752.0万。",
-      "具体信息：法院回应34米路绿灯12秒行人被撞亡。成都34米人行横道原绿灯仅12秒，腿部四级残疾的翟建设通行时被摩托车撞倒身亡。该案历经多轮审理，最终中院认定双方同等责任，判令摩托车主赔偿77万余元、保险公司赔18万。双方均不服判决，摩托车主准备申诉，家属也在商议再审。",
+      "排名：百度热搜第 5 名，热度 752.4万。",
+      "具体信息：特朗普说的漂亮帽子可能不在中国菜上。当地时间11月22日晚，特朗普在弗吉尼亚州晚宴上盛赞中国菜，并称“请那位戴着漂亮帽子的人提问”。该表述被误解为菜品配“漂亮帽子”引发猜测。",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "百度热搜",
-        "title": "法院回应34米路绿灯12秒行人被撞亡",
-        "url": "https://www.baidu.com/s?wd=%E6%B3%95%E9%99%A2%E5%9B%9E%E5%BA%9434%E7%B1%B3%E8%B7%AF%E7%BB%BF%E7%81%AF12%E7%A7%92%E8%A1%8C%E4%BA%BA%E8%A2%AB%E6%92%9E%E4%BA%A1&sa=fyb_news&rsv_dl=fyb_news",
-        "description": "成都34米人行横道原绿灯仅12秒，腿部四级残疾的翟建设通行时被摩托车撞倒身亡。该案历经多轮审理，最终中院认定双方同等责任，判令摩托车主赔偿77万余元、保险公司赔18万。双方均不服判决，摩托车主准备申诉，家属也在商议再审。",
+        "title": "特朗普说的漂亮帽子可能不在中国菜上",
+        "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E8%AF%B4%E7%9A%84%E6%BC%82%E4%BA%AE%E5%B8%BD%E5%AD%90%E5%8F%AF%E8%83%BD%E4%B8%8D%E5%9C%A8%E4%B8%AD%E5%9B%BD%E8%8F%9C%E4%B8%8A&sa=fyb_news&rsv_dl=fyb_news",
+        "description": "当地时间11月22日晚，特朗普在弗吉尼亚州晚宴上盛赞中国菜，并称“请那位戴着漂亮帽子的人提问”。该表述被误解为菜品配“漂亮帽子”引发猜测。",
         "paragraphs": [
-          "成都34米人行横道原绿灯仅12秒，腿部四级残疾的翟建设通行时被摩托车撞倒身亡。该案历经多轮审理，最终中院认定双方同等责任，判令摩托车主赔偿77万余元、保险公司赔18万。双方均不服判决，摩托车主准备申诉，家属也在商议再审。"
+          "当地时间11月22日晚，特朗普在弗吉尼亚州晚宴上盛赞中国菜，并称“请那位戴着漂亮帽子的人提问”。该表述被误解为菜品配“漂亮帽子”引发猜测。"
         ],
-        "imageUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/2385f9c20d027089d76317c1554e6a4f",
-        "capturedAt": "2026-11-24 08:00"
+        "imageUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/db5a91815a187662d40b3b205717626f",
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "百度热搜",
-        "title": "法院回应34米路绿灯12秒行人被撞亡",
-        "url": "https://www.baidu.com/s?wd=%E6%B3%95%E9%99%A2%E5%9B%9E%E5%BA%9434%E7%B1%B3%E8%B7%AF%E7%BB%BF%E7%81%AF12%E7%A7%92%E8%A1%8C%E4%BA%BA%E8%A2%AB%E6%92%9E%E4%BA%A1&sa=fyb_news&rsv_dl=fyb_news",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "特朗普说的漂亮帽子可能不在中国菜上",
+        "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E8%AF%B4%E7%9A%84%E6%BC%82%E4%BA%AE%E5%B8%BD%E5%AD%90%E5%8F%AF%E8%83%BD%E4%B8%8D%E5%9C%A8%E4%B8%AD%E5%9B%BD%E8%8F%9C%E4%B8%8A&sa=fyb_news&rsv_dl=fyb_news",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "百度热搜榜单页",
         "title": "百度热搜",
         "url": "https://top.baidu.com/board?tab=realtime",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-百度热搜-6-E5A496E7B18DE888AAE5A4A9E59198EFBC9A",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-百度热搜-6-E9838EE6B0B8E6B7B3E7A6BBE5BC80E5A4AE",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "百度热搜",
-    "titleZh": "外籍航天员：妻子说我肩负2.5亿人责任",
-    "summaryZh": "2026-11-24 百度热搜第 6 名，热度 742.4万。11月24日，神舟二十四号载人飞行任务新闻发布会宣布天宫将迎首位外籍航天员——巴基斯坦航天员齐尚·阿里。其在接受采访时表示：“妻子告诉我这不是个人的成功，肩上有2.5亿巴基斯坦人的重大责任。”",
+    "titleZh": "郎永淳离开央视创业后现在怎么样了",
+    "summaryZh": "2026-11-25 百度热搜第 6 名，热度 742.8万。近日，郎永淳在直播间分享妻子吴萍抗癌经历，强调健康是人生顶对的投资，呼吁大众防患于未然购买保险。此前，其妻子在2010年确诊乳腺癌，2012年转移至肝脏，随后赴美治疗。",
     "whyItMatters": "收录原因：进入百度热搜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -326,53 +326,53 @@ window.HOT_INTELLIGENCE_ITEMS = [
     "heatScore": 85,
     "importanceScore": 85,
     "confidence": "confirmed",
-    "thumbnailUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/7f0547a84b26ffd3996d77d25da152a1",
+    "thumbnailUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/68efbe6804760044f4bac0a0a506944a",
     "preferenceTags": [
       "百度热搜",
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：百度热搜。",
-      "排名：百度热搜第 6 名，热度 742.4万。",
-      "具体信息：外籍航天员：妻子说我肩负2.5亿人责任。11月24日，神舟二十四号载人飞行任务新闻发布会宣布天宫将迎首位外籍航天员——巴基斯坦航天员齐尚·阿里。其在接受采访时表示：“妻子告诉我这不是个人的成功，肩上有2.5亿巴基斯坦人的重大责任。”",
+      "排名：百度热搜第 6 名，热度 742.8万。",
+      "具体信息：郎永淳离开央视创业后现在怎么样了。近日，郎永淳在直播间分享妻子吴萍抗癌经历，强调健康是人生顶对的投资，呼吁大众防患于未然购买保险。此前，其妻子在2010年确诊乳腺癌，2012年转移至肝脏，随后赴美治疗。",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "百度热搜",
-        "title": "外籍航天员：妻子说我肩负2.5亿人责任",
-        "url": "https://www.baidu.com/s?wd=%E5%A4%96%E7%B1%8D%E8%88%AA%E5%A4%A9%E5%91%98%EF%BC%9A%E5%A6%BB%E5%AD%90%E8%AF%B4%E6%88%91%E8%82%A9%E8%B4%9F2.5%E4%BA%BF%E4%BA%BA%E8%B4%A3%E4%BB%BB&sa=fyb_news&rsv_dl=fyb_news",
-        "description": "11月24日，神舟二十四号载人飞行任务新闻发布会宣布天宫将迎首位外籍航天员——巴基斯坦航天员齐尚·阿里。其在接受采访时表示：“妻子告诉我这不是个人的成功，肩上有2.5亿巴基斯坦人的重大责任。”",
+        "title": "郎永淳离开央视创业后现在怎么样了",
+        "url": "https://www.baidu.com/s?wd=%E9%83%8E%E6%B0%B8%E6%B7%B3%E7%A6%BB%E5%BC%80%E5%A4%AE%E8%A7%86%E5%88%9B%E4%B8%9A%E5%90%8E%E7%8E%B0%E5%9C%A8%E6%80%8E%E4%B9%88%E6%A0%B7%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+        "description": "近日，郎永淳在直播间分享妻子吴萍抗癌经历，强调健康是人生顶对的投资，呼吁大众防患于未然购买保险。此前，其妻子在2010年确诊乳腺癌，2012年转移至肝脏，随后赴美治疗。",
         "paragraphs": [
-          "11月24日，神舟二十四号载人飞行任务新闻发布会宣布天宫将迎首位外籍航天员——巴基斯坦航天员齐尚·阿里。其在接受采访时表示：“妻子告诉我这不是个人的成功，肩上有2.5亿巴基斯坦人的重大责任。”"
+          "近日，郎永淳在直播间分享妻子吴萍抗癌经历，强调健康是人生顶对的投资，呼吁大众防患于未然购买保险。此前，其妻子在2010年确诊乳腺癌，2012年转移至肝脏，随后赴美治疗。"
         ],
-        "imageUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/7f0547a84b26ffd3996d77d25da152a1",
-        "capturedAt": "2026-11-24 08:00"
+        "imageUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/68efbe6804760044f4bac0a0a506944a",
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "百度热搜",
-        "title": "外籍航天员：妻子说我肩负2.5亿人责任",
-        "url": "https://www.baidu.com/s?wd=%E5%A4%96%E7%B1%8D%E8%88%AA%E5%A4%A9%E5%91%98%EF%BC%9A%E5%A6%BB%E5%AD%90%E8%AF%B4%E6%88%91%E8%82%A9%E8%B4%9F2.5%E4%BA%BF%E4%BA%BA%E8%B4%A3%E4%BB%BB&sa=fyb_news&rsv_dl=fyb_news",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "郎永淳离开央视创业后现在怎么样了",
+        "url": "https://www.baidu.com/s?wd=%E9%83%8E%E6%B0%B8%E6%B7%B3%E7%A6%BB%E5%BC%80%E5%A4%AE%E8%A7%86%E5%88%9B%E4%B8%9A%E5%90%8E%E7%8E%B0%E5%9C%A8%E6%80%8E%E4%B9%88%E6%A0%B7%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "百度热搜榜单页",
         "title": "百度热搜",
         "url": "https://top.baidu.com/board?tab=realtime",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-百度热搜-7-E58898E5BEB7E58D8EE8AFB4E88081E69DA5",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-百度热搜-7-E5B7B4E59FBAE696AFE59DA6E4BABAE9BD90",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "百度热搜",
-    "titleZh": "刘德华说老来得女不容易",
-    "summaryZh": "2026-11-24 百度热搜第 7 名，热度 732.8万。近日，刘德华为新专辑及巡演接受采访，谈及写给女儿的新歌时感慨“老来得女”：当偶像太久忘了要下一代，51岁才得女，直言不容易，还将“天都帮我好几次”写进歌词。",
+    "titleZh": "巴基斯坦人齐唱国歌欢呼鼓掌",
+    "summaryZh": "2026-11-25 百度热搜第 7 名，热度 732.9万。11月25日，神舟二十四号载人飞船与火箭成功分离，进入预定轨道，发射取得圆满成功。本次神舟二十四号任务搭载一名巴基斯坦载荷专家一同飞天，中国空间站迎来首位外籍航天员到访。观看直播的巴基斯坦人民看到发射后欢呼、鼓掌、起立齐唱国歌。",
     "whyItMatters": "收录原因：进入百度热搜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -387,53 +387,53 @@ window.HOT_INTELLIGENCE_ITEMS = [
     "heatScore": 82,
     "importanceScore": 82,
     "confidence": "confirmed",
-    "thumbnailUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/eca1f0067cfaf957abc20713827af92b",
+    "thumbnailUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/a27a84d0546886de51c89cd52a0eb078",
     "preferenceTags": [
       "百度热搜",
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：百度热搜。",
-      "排名：百度热搜第 7 名，热度 732.8万。",
-      "具体信息：刘德华说老来得女不容易。近日，刘德华为新专辑及巡演接受采访，谈及写给女儿的新歌时感慨“老来得女”：当偶像太久忘了要下一代，51岁才得女，直言不容易，还将“天都帮我好几次”写进歌词。",
+      "排名：百度热搜第 7 名，热度 732.9万。",
+      "具体信息：巴基斯坦人齐唱国歌欢呼鼓掌。11月25日，神舟二十四号载人飞船与火箭成功分离，进入预定轨道，发射取得圆满成功。本次神舟二十四号任务搭载一名巴基斯坦载荷专家一同飞天，中国空间站迎来首位外籍航天员到访。观看直播的巴基斯坦人民看到发射后欢呼、鼓掌、起立齐唱国歌。",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "百度热搜",
-        "title": "刘德华说老来得女不容易",
-        "url": "https://www.baidu.com/s?wd=%E5%88%98%E5%BE%B7%E5%8D%8E%E8%AF%B4%E8%80%81%E6%9D%A5%E5%BE%97%E5%A5%B3%E4%B8%8D%E5%AE%B9%E6%98%93&sa=fyb_news&rsv_dl=fyb_news",
-        "description": "近日，刘德华为新专辑及巡演接受采访，谈及写给女儿的新歌时感慨“老来得女”：当偶像太久忘了要下一代，51岁才得女，直言不容易，还将“天都帮我好几次”写进歌词。",
+        "title": "巴基斯坦人齐唱国歌欢呼鼓掌",
+        "url": "https://www.baidu.com/s?wd=%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E4%BA%BA%E9%BD%90%E5%94%B1%E5%9B%BD%E6%AD%8C%E6%AC%A2%E5%91%BC%E9%BC%93%E6%8E%8C&sa=fyb_news&rsv_dl=fyb_news",
+        "description": "11月25日，神舟二十四号载人飞船与火箭成功分离，进入预定轨道，发射取得圆满成功。本次神舟二十四号任务搭载一名巴基斯坦载荷专家一同飞天，中国空间站迎来首位外籍航天员到访。观看直播的巴基斯坦人民看到发射后欢呼、鼓掌、起立齐唱国歌。",
         "paragraphs": [
-          "近日，刘德华为新专辑及巡演接受采访，谈及写给女儿的新歌时感慨“老来得女”：当偶像太久忘了要下一代，51岁才得女，直言不容易，还将“天都帮我好几次”写进歌词。"
+          "11月25日，神舟二十四号载人飞船与火箭成功分离，进入预定轨道，发射取得圆满成功。本次神舟二十四号任务搭载一名巴基斯坦载荷专家一同飞天，中国空间站迎来首位外籍航天员到访。观看直播的巴基斯坦人民看到发射后欢呼、鼓掌、起立齐唱国歌。"
         ],
-        "imageUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/eca1f0067cfaf957abc20713827af92b",
-        "capturedAt": "2026-11-24 08:00"
+        "imageUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/a27a84d0546886de51c89cd52a0eb078",
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "百度热搜",
-        "title": "刘德华说老来得女不容易",
-        "url": "https://www.baidu.com/s?wd=%E5%88%98%E5%BE%B7%E5%8D%8E%E8%AF%B4%E8%80%81%E6%9D%A5%E5%BE%97%E5%A5%B3%E4%B8%8D%E5%AE%B9%E6%98%93&sa=fyb_news&rsv_dl=fyb_news",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "巴基斯坦人齐唱国歌欢呼鼓掌",
+        "url": "https://www.baidu.com/s?wd=%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E4%BA%BA%E9%BD%90%E5%94%B1%E5%9B%BD%E6%AD%8C%E6%AC%A2%E5%91%BC%E9%BC%93%E6%8E%8C&sa=fyb_news&rsv_dl=fyb_news",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "百度热搜榜单页",
         "title": "百度热搜",
         "url": "https://top.baidu.com/board?tab=realtime",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-百度热搜-8-E587BAE8B4A7E69AB4E8B78C402520E99D9E",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-百度热搜-8-E3808AE68C81E6A2B0E585A5E5AE8BE3808B",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "百度热搜",
-    "titleZh": "出货暴跌40% 非洲成全球最惨手机市场",
-    "summaryZh": "2026-11-24 百度热搜第 8 名，热度 723.3万。11月23日，市场研究机构Omdia公布的数据显示，2026年第三季度，非洲智能手机出货量由上年同期的2280万部降至1370万部，同比下降40%，创三年来最大同比跌幅。其他主要市场的跌幅均不及非洲。",
+    "titleZh": "《持械入宋》片尾出现真人面孔",
+    "summaryZh": "2026-11-25 百度热搜第 8 名，热度 723.4万。近日，AI短剧《持械入宋》第11季上线，以破1亿热度登顶平台热播榜。该剧在虚构剧情外加入真人学者求真，吸引观众自发翻检史料，催生“追剧即考据”风气。此前AI短剧行业多以量博概率，如今在观众高标准审视下，行业正告别拼产量的低端内卷，转向拼考据精度与文化价值的深度比拼。",
     "whyItMatters": "收录原因：进入百度热搜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -448,53 +448,53 @@ window.HOT_INTELLIGENCE_ITEMS = [
     "heatScore": 79,
     "importanceScore": 79,
     "confidence": "confirmed",
-    "thumbnailUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/5f78560b9d89a22f0ee264e872d8989c",
+    "thumbnailUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/57f0158eb43aea5de79c0d3782d2ea11",
     "preferenceTags": [
       "百度热搜",
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：百度热搜。",
-      "排名：百度热搜第 8 名，热度 723.3万。",
-      "具体信息：出货暴跌40% 非洲成全球最惨手机市场。11月23日，市场研究机构Omdia公布的数据显示，2026年第三季度，非洲智能手机出货量由上年同期的2280万部降至1370万部，同比下降40%，创三年来最大同比跌幅。其他主要市场的跌幅均不及非洲。",
+      "排名：百度热搜第 8 名，热度 723.4万。",
+      "具体信息：《持械入宋》片尾出现真人面孔。近日，AI短剧《持械入宋》第11季上线，以破1亿热度登顶平台热播榜。该剧在虚构剧情外加入真人学者求真，吸引观众自发翻检史料，催生“追剧即考据”风气。此前AI短剧行业多以量博概率，如今在观众高标准审视下，行业正告别拼产量的低端内卷，转向拼考据精度与文化价值的深度比拼。",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "百度热搜",
-        "title": "出货暴跌40% 非洲成全球最惨手机市场",
-        "url": "https://www.baidu.com/s?wd=%E5%87%BA%E8%B4%A7%E6%9A%B4%E8%B7%8C40%25+%E9%9D%9E%E6%B4%B2%E6%88%90%E5%85%A8%E7%90%83%E6%9C%80%E6%83%A8%E6%89%8B%E6%9C%BA%E5%B8%82%E5%9C%BA&sa=fyb_news&rsv_dl=fyb_news",
-        "description": "11月23日，市场研究机构Omdia公布的数据显示，2026年第三季度，非洲智能手机出货量由上年同期的2280万部降至1370万部，同比下降40%，创三年来最大同比跌幅。其他主要市场的跌幅均不及非洲。",
+        "title": "《持械入宋》片尾出现真人面孔",
+        "url": "https://www.baidu.com/s?wd=%E3%80%8A%E6%8C%81%E6%A2%B0%E5%85%A5%E5%AE%8B%E3%80%8B%E7%89%87%E5%B0%BE%E5%87%BA%E7%8E%B0%E7%9C%9F%E4%BA%BA%E9%9D%A2%E5%AD%94&sa=fyb_news&rsv_dl=fyb_news",
+        "description": "近日，AI短剧《持械入宋》第11季上线，以破1亿热度登顶平台热播榜。该剧在虚构剧情外加入真人学者求真，吸引观众自发翻检史料，催生“追剧即考据”风气。此前AI短剧行业多以量博概率，如今在观众高标准审视下，行业正告别拼产量的低端内卷，转向拼考据精度与文化价值的深度比拼。",
         "paragraphs": [
-          "11月23日，市场研究机构Omdia公布的数据显示，2026年第三季度，非洲智能手机出货量由上年同期的2280万部降至1370万部，同比下降40%，创三年来最大同比跌幅。其他主要市场的跌幅均不及非洲。"
+          "近日，AI短剧《持械入宋》第11季上线，以破1亿热度登顶平台热播榜。该剧在虚构剧情外加入真人学者求真，吸引观众自发翻检史料，催生“追剧即考据”风气。此前AI短剧行业多以量博概率，如今在观众高标准审视下，行业正告别拼产量的低端内卷，转向拼考据精度与文化价值的深度比拼。"
         ],
-        "imageUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/5f78560b9d89a22f0ee264e872d8989c",
-        "capturedAt": "2026-11-24 08:00"
+        "imageUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/57f0158eb43aea5de79c0d3782d2ea11",
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "百度热搜",
-        "title": "出货暴跌40% 非洲成全球最惨手机市场",
-        "url": "https://www.baidu.com/s?wd=%E5%87%BA%E8%B4%A7%E6%9A%B4%E8%B7%8C40%25+%E9%9D%9E%E6%B4%B2%E6%88%90%E5%85%A8%E7%90%83%E6%9C%80%E6%83%A8%E6%89%8B%E6%9C%BA%E5%B8%82%E5%9C%BA&sa=fyb_news&rsv_dl=fyb_news",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "《持械入宋》片尾出现真人面孔",
+        "url": "https://www.baidu.com/s?wd=%E3%80%8A%E6%8C%81%E6%A2%B0%E5%85%A5%E5%AE%8B%E3%80%8B%E7%89%87%E5%B0%BE%E5%87%BA%E7%8E%B0%E7%9C%9F%E4%BA%BA%E9%9D%A2%E5%AD%94&sa=fyb_news&rsv_dl=fyb_news",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "百度热搜榜单页",
         "title": "百度热搜",
         "url": "https://top.baidu.com/board?tab=realtime",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-百度热搜-9-E5AE89E585A8E69F93E58F91E69C89E79BBC",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-百度热搜-9-E9AB98E9A29CE580BCE5ADA6E99CB8E8BDAC",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "百度热搜",
-    "titleZh": "安全染发有盼头了",
-    "summaryZh": "2026-11-24 百度热搜第 9 名，热度 714.0万。安全染发有盼头了！11月24日，首个染发剂化妆品新原料二羟基吲哚获批上市，其是人体同源的黑色素前体，天然存在于人体里，不靠化学染料“强行上色”。",
+    "titleZh": "高颜值学霸转行当演员 高考667分",
+    "summaryZh": "2026-11-25 百度热搜第 9 名，热度 714.1万。近日，高考667分毕业于浙江大学、如今转行当演员的包洁仪回应称，学习好赋予的是自由选择人生的权利。此前其学霸身份及转行引发关注。",
     "whyItMatters": "收录原因：进入百度热搜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -509,53 +509,53 @@ window.HOT_INTELLIGENCE_ITEMS = [
     "heatScore": 76,
     "importanceScore": 76,
     "confidence": "confirmed",
-    "thumbnailUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/3f45935fcb3eefa33eb1ce4debdd651e",
+    "thumbnailUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/25c7ddd0905ef088ac4e6e3dab53263e",
     "preferenceTags": [
       "百度热搜",
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：百度热搜。",
-      "排名：百度热搜第 9 名，热度 714.0万。",
-      "具体信息：安全染发有盼头了。安全染发有盼头了！11月24日，首个染发剂化妆品新原料二羟基吲哚获批上市，其是人体同源的黑色素前体，天然存在于人体里，不靠化学染料“强行上色”。",
+      "排名：百度热搜第 9 名，热度 714.1万。",
+      "具体信息：高颜值学霸转行当演员 高考667分。近日，高考667分毕业于浙江大学、如今转行当演员的包洁仪回应称，学习好赋予的是自由选择人生的权利。此前其学霸身份及转行引发关注。",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "百度热搜",
-        "title": "安全染发有盼头了",
-        "url": "https://www.baidu.com/s?wd=%E5%AE%89%E5%85%A8%E6%9F%93%E5%8F%91%E6%9C%89%E7%9B%BC%E5%A4%B4%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
-        "description": "安全染发有盼头了！11月24日，首个染发剂化妆品新原料二羟基吲哚获批上市，其是人体同源的黑色素前体，天然存在于人体里，不靠化学染料“强行上色”。",
+        "title": "高颜值学霸转行当演员 高考667分",
+        "url": "https://www.baidu.com/s?wd=%E9%AB%98%E9%A2%9C%E5%80%BC%E5%AD%A6%E9%9C%B8%E8%BD%AC%E8%A1%8C%E5%BD%93%E6%BC%94%E5%91%98+%E9%AB%98%E8%80%83667%E5%88%86&sa=fyb_news&rsv_dl=fyb_news",
+        "description": "近日，高考667分毕业于浙江大学、如今转行当演员的包洁仪回应称，学习好赋予的是自由选择人生的权利。此前其学霸身份及转行引发关注。",
         "paragraphs": [
-          "安全染发有盼头了！11月24日，首个染发剂化妆品新原料二羟基吲哚获批上市，其是人体同源的黑色素前体，天然存在于人体里，不靠化学染料“强行上色”。"
+          "近日，高考667分毕业于浙江大学、如今转行当演员的包洁仪回应称，学习好赋予的是自由选择人生的权利。此前其学霸身份及转行引发关注。"
         ],
-        "imageUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/3f45935fcb3eefa33eb1ce4debdd651e",
-        "capturedAt": "2026-11-24 08:00"
+        "imageUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/25c7ddd0905ef088ac4e6e3dab53263e",
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "百度热搜",
-        "title": "安全染发有盼头了",
-        "url": "https://www.baidu.com/s?wd=%E5%AE%89%E5%85%A8%E6%9F%93%E5%8F%91%E6%9C%89%E7%9B%BC%E5%A4%B4%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "高颜值学霸转行当演员 高考667分",
+        "url": "https://www.baidu.com/s?wd=%E9%AB%98%E9%A2%9C%E5%80%BC%E5%AD%A6%E9%9C%B8%E8%BD%AC%E8%A1%8C%E5%BD%93%E6%BC%94%E5%91%98+%E9%AB%98%E8%80%83667%E5%88%86&sa=fyb_news&rsv_dl=fyb_news",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "百度热搜榜单页",
         "title": "百度热搜",
         "url": "https://top.baidu.com/board?tab=realtime",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-百度热搜-10-E6B091E4B8BBE5859AE4BABAEFBC9AE5B086",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-百度热搜-10-E6B689E6A188E98791E9A29DE8B685150E4B",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "百度热搜",
-    "titleZh": "民主党人：将动用全部权力调查黄仁勋",
-    "summaryZh": "2026-11-24 百度热搜第 10 名，热度 704.2万。近日，美国民主党多名参议员就黄仁勋复职发声质疑。有民主党人表示，将在2027年掌控国会后，“动用全部权力”调查特朗普政府、黄仁勋、其他英伟达高管以及任何为经济利益“出卖国家安全”的人的不当行为。此前，英伟达23日宣布重新任命黄仁勋为总裁及CEO。",
+    "titleZh": "涉案金额超150亿元 舒某某被引渡回国",
+    "summaryZh": "2026-11-25 百度热搜第 10 名，热度 704.1万。11月5日，涉案超150亿元的经济犯罪嫌疑人舒某某从俄罗斯被引渡回国。此前，舒某某以虚构理财产品非法吸收存款，浙江省宁波市公安机关于2024年10月对其立案侦查。",
     "whyItMatters": "收录原因：进入百度热搜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -570,53 +570,53 @@ window.HOT_INTELLIGENCE_ITEMS = [
     "heatScore": 73,
     "importanceScore": 73,
     "confidence": "confirmed",
-    "thumbnailUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/645779d724a6e19d83ecea90fe6683e3",
+    "thumbnailUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/eb34c3b7a30396d9ef4eea49922b3acd",
     "preferenceTags": [
       "百度热搜",
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：百度热搜。",
-      "排名：百度热搜第 10 名，热度 704.2万。",
-      "具体信息：民主党人：将动用全部权力调查黄仁勋。近日，美国民主党多名参议员就黄仁勋复职发声质疑。有民主党人表示，将在2027年掌控国会后，“动用全部权力”调查特朗普政府、黄仁勋、其他英伟达高管以及任何为经济利益“出卖国家安全”的人的不当行为。此前，英伟达23日宣布重新任命黄仁勋为总裁及CEO。",
+      "排名：百度热搜第 10 名，热度 704.1万。",
+      "具体信息：涉案金额超150亿元 舒某某被引渡回国。11月5日，涉案超150亿元的经济犯罪嫌疑人舒某某从俄罗斯被引渡回国。此前，舒某某以虚构理财产品非法吸收存款，浙江省宁波市公安机关于2024年10月对其立案侦查。",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "百度热搜",
-        "title": "民主党人：将动用全部权力调查黄仁勋",
-        "url": "https://www.baidu.com/s?wd=%E6%B0%91%E4%B8%BB%E5%85%9A%E4%BA%BA%EF%BC%9A%E5%B0%86%E5%8A%A8%E7%94%A8%E5%85%A8%E9%83%A8%E6%9D%83%E5%8A%9B%E8%B0%83%E6%9F%A5%E9%BB%84%E4%BB%81%E5%8B%8B&sa=fyb_news&rsv_dl=fyb_news",
-        "description": "近日，美国民主党多名参议员就黄仁勋复职发声质疑。有民主党人表示，将在2027年掌控国会后，“动用全部权力”调查特朗普政府、黄仁勋、其他英伟达高管以及任何为经济利益“出卖国家安全”的人的不当行为。此前，英伟达23日宣布重新任命黄仁勋为总裁及CEO。",
+        "title": "涉案金额超150亿元 舒某某被引渡回国",
+        "url": "https://www.baidu.com/s?wd=%E6%B6%89%E6%A1%88%E9%87%91%E9%A2%9D%E8%B6%85150%E4%BA%BF%E5%85%83+%E8%88%92%E6%9F%90%E6%9F%90%E8%A2%AB%E5%BC%95%E6%B8%A1%E5%9B%9E%E5%9B%BD&sa=fyb_news&rsv_dl=fyb_news",
+        "description": "11月5日，涉案超150亿元的经济犯罪嫌疑人舒某某从俄罗斯被引渡回国。此前，舒某某以虚构理财产品非法吸收存款，浙江省宁波市公安机关于2024年10月对其立案侦查。",
         "paragraphs": [
-          "近日，美国民主党多名参议员就黄仁勋复职发声质疑。有民主党人表示，将在2027年掌控国会后，“动用全部权力”调查特朗普政府、黄仁勋、其他英伟达高管以及任何为经济利益“出卖国家安全”的人的不当行为。此前，英伟达23日宣布重新任命黄仁勋为总裁及CEO。"
+          "11月5日，涉案超150亿元的经济犯罪嫌疑人舒某某从俄罗斯被引渡回国。此前，舒某某以虚构理财产品非法吸收存款，浙江省宁波市公安机关于2024年10月对其立案侦查。"
         ],
-        "imageUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/645779d724a6e19d83ecea90fe6683e3",
-        "capturedAt": "2026-11-24 08:00"
+        "imageUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/eb34c3b7a30396d9ef4eea49922b3acd",
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "百度热搜",
-        "title": "民主党人：将动用全部权力调查黄仁勋",
-        "url": "https://www.baidu.com/s?wd=%E6%B0%91%E4%B8%BB%E5%85%9A%E4%BA%BA%EF%BC%9A%E5%B0%86%E5%8A%A8%E7%94%A8%E5%85%A8%E9%83%A8%E6%9D%83%E5%8A%9B%E8%B0%83%E6%9F%A5%E9%BB%84%E4%BB%81%E5%8B%8B&sa=fyb_news&rsv_dl=fyb_news",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "涉案金额超150亿元 舒某某被引渡回国",
+        "url": "https://www.baidu.com/s?wd=%E6%B6%89%E6%A1%88%E9%87%91%E9%A2%9D%E8%B6%85150%E4%BA%BF%E5%85%83+%E8%88%92%E6%9F%90%E6%9F%90%E8%A2%AB%E5%BC%95%E6%B8%A1%E5%9B%9E%E5%9B%BD&sa=fyb_news&rsv_dl=fyb_news",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "百度热搜榜单页",
         "title": "百度热搜",
         "url": "https://top.baidu.com/board?tab=realtime",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-百度热搜-11-E6ADA6E5A591E5A587EFBC9AE694B6E588B0",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-百度热搜-11-E5BAB7E5B888E58285E6B2A1E5819AE68890",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "百度热搜",
-    "titleZh": "武契奇：收到极其严重的死亡威胁",
-    "summaryZh": "2026-11-24 百度热搜第 11 名，热度 695.1万。11月24日，塞尔维亚前总统武契奇在电视节目中表示，其于11月22日收到极其严重的死亡威胁。针对其或将被捕并面临刑事起诉的传闻，武契奇回应称未涉及任何刑事案件，并表示即使被关进监狱，也是政治对手的噩梦。",
+    "titleZh": "康师傅没做成的生意 好欢螺能做成吗",
+    "summaryZh": "2026-11-25 百度热搜第 11 名，热度 695.1万。11月3日，好欢螺在乌鲁木齐开出堂食门店，并在西安筹备新店。好欢螺曾于2015年转向袋装，如今转战线下堂食，面临市场分散、价格认知等挑战，能成功发展实体经济还是步康师傅“后尘”仍需观察。",
     "whyItMatters": "收录原因：进入百度热搜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -631,53 +631,53 @@ window.HOT_INTELLIGENCE_ITEMS = [
     "heatScore": 70,
     "importanceScore": 70,
     "confidence": "confirmed",
-    "thumbnailUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/941fde56c5eeaa6e9e0c152a510814b6",
+    "thumbnailUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/4cbe4b4aeb799133fa6e353f7e91cbcc",
     "preferenceTags": [
       "百度热搜",
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：百度热搜。",
       "排名：百度热搜第 11 名，热度 695.1万。",
-      "具体信息：武契奇：收到极其严重的死亡威胁。11月24日，塞尔维亚前总统武契奇在电视节目中表示，其于11月22日收到极其严重的死亡威胁。针对其或将被捕并面临刑事起诉的传闻，武契奇回应称未涉及任何刑事案件，并表示即使被关进监狱，也是政治对手的噩梦。",
+      "具体信息：康师傅没做成的生意 好欢螺能做成吗。11月3日，好欢螺在乌鲁木齐开出堂食门店，并在西安筹备新店。好欢螺曾于2015年转向袋装，如今转战线下堂食，面临市场分散、价格认知等挑战，能成功发展实体经济还是步康师傅“后尘”仍需观察。",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "百度热搜",
-        "title": "武契奇：收到极其严重的死亡威胁",
-        "url": "https://www.baidu.com/s?wd=%E6%AD%A6%E5%A5%91%E5%A5%87%EF%BC%9A%E6%94%B6%E5%88%B0%E6%9E%81%E5%85%B6%E4%B8%A5%E9%87%8D%E7%9A%84%E6%AD%BB%E4%BA%A1%E5%A8%81%E8%83%81&sa=fyb_news&rsv_dl=fyb_news",
-        "description": "11月24日，塞尔维亚前总统武契奇在电视节目中表示，其于11月22日收到极其严重的死亡威胁。针对其或将被捕并面临刑事起诉的传闻，武契奇回应称未涉及任何刑事案件，并表示即使被关进监狱，也是政治对手的噩梦。",
+        "title": "康师傅没做成的生意 好欢螺能做成吗",
+        "url": "https://www.baidu.com/s?wd=%E5%BA%B7%E5%B8%88%E5%82%85%E6%B2%A1%E5%81%9A%E6%88%90%E7%9A%84%E7%94%9F%E6%84%8F+%E5%A5%BD%E6%AC%A2%E8%9E%BA%E8%83%BD%E5%81%9A%E6%88%90%E5%90%97&sa=fyb_news&rsv_dl=fyb_news",
+        "description": "11月3日，好欢螺在乌鲁木齐开出堂食门店，并在西安筹备新店。好欢螺曾于2015年转向袋装，如今转战线下堂食，面临市场分散、价格认知等挑战，能成功发展实体经济还是步康师傅“后尘”仍需观察。",
         "paragraphs": [
-          "11月24日，塞尔维亚前总统武契奇在电视节目中表示，其于11月22日收到极其严重的死亡威胁。针对其或将被捕并面临刑事起诉的传闻，武契奇回应称未涉及任何刑事案件，并表示即使被关进监狱，也是政治对手的噩梦。"
+          "11月3日，好欢螺在乌鲁木齐开出堂食门店，并在西安筹备新店。好欢螺曾于2015年转向袋装，如今转战线下堂食，面临市场分散、价格认知等挑战，能成功发展实体经济还是步康师傅“后尘”仍需观察。"
         ],
-        "imageUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/941fde56c5eeaa6e9e0c152a510814b6",
-        "capturedAt": "2026-11-24 08:00"
+        "imageUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/4cbe4b4aeb799133fa6e353f7e91cbcc",
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "百度热搜",
-        "title": "武契奇：收到极其严重的死亡威胁",
-        "url": "https://www.baidu.com/s?wd=%E6%AD%A6%E5%A5%91%E5%A5%87%EF%BC%9A%E6%94%B6%E5%88%B0%E6%9E%81%E5%85%B6%E4%B8%A5%E9%87%8D%E7%9A%84%E6%AD%BB%E4%BA%A1%E5%A8%81%E8%83%81&sa=fyb_news&rsv_dl=fyb_news",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "康师傅没做成的生意 好欢螺能做成吗",
+        "url": "https://www.baidu.com/s?wd=%E5%BA%B7%E5%B8%88%E5%82%85%E6%B2%A1%E5%81%9A%E6%88%90%E7%9A%84%E7%94%9F%E6%84%8F+%E5%A5%BD%E6%AC%A2%E8%9E%BA%E8%83%BD%E5%81%9A%E6%88%90%E5%90%97&sa=fyb_news&rsv_dl=fyb_news",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "百度热搜榜单页",
         "title": "百度热搜",
         "url": "https://top.baidu.com/board?tab=realtime",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-百度热搜-12-E58CBBE4BF9DE58FAFE68AA5E99480E88DAF",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-百度热搜-12-E68AA4E58DABE993B6E58F91E4B88EE7ABA5",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "百度热搜",
-    "titleZh": "医保可报销药品仅占2%？谣言",
-    "summaryZh": "2026-11-24 百度热搜第 12 名，热度 685.8万。网传医保可报销药品仅占2%是谣言。该说法混淆统计口径，医保目录按通用名纳入，不能简单用剂型规格数量计算占比。",
+    "titleZh": "护卫银发与童心 让网络温暖无虞",
+    "summaryZh": "2026-11-25 百度热搜第 12 名，热度 685.9万。随着AI技术迭代，不法分子针对老年人与青少年精准投放仿冒诈骗、虚构剧情等四类谣言。对此，多部门联合打出治理组合拳，全国教育辟谣平台矩阵已于7月启动，推动辟谣转向“系统治理”，目前呼吁家庭当好“把关人”织密防护网。",
     "whyItMatters": "收录原因：进入百度热搜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -692,53 +692,53 @@ window.HOT_INTELLIGENCE_ITEMS = [
     "heatScore": 70,
     "importanceScore": 70,
     "confidence": "confirmed",
-    "thumbnailUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/58925058381b5be09beb95f58093e9fc",
+    "thumbnailUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/6096df781357adcbbea34f79f2922bb6",
     "preferenceTags": [
       "百度热搜",
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：百度热搜。",
-      "排名：百度热搜第 12 名，热度 685.8万。",
-      "具体信息：医保可报销药品仅占2%？谣言。网传医保可报销药品仅占2%是谣言。该说法混淆统计口径，医保目录按通用名纳入，不能简单用剂型规格数量计算占比。",
+      "排名：百度热搜第 12 名，热度 685.9万。",
+      "具体信息：护卫银发与童心 让网络温暖无虞。随着AI技术迭代，不法分子针对老年人与青少年精准投放仿冒诈骗、虚构剧情等四类谣言。对此，多部门联合打出治理组合拳，全国教育辟谣平台矩阵已于7月启动，推动辟谣转向“系统治理”，目前呼吁家庭当好“把关人”织密防护网。",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "百度热搜",
-        "title": "医保可报销药品仅占2%？谣言",
-        "url": "https://www.baidu.com/s?wd=%E5%8C%BB%E4%BF%9D%E5%8F%AF%E6%8A%A5%E9%94%80%E8%8D%AF%E5%93%81%E4%BB%85%E5%8D%A02%25%EF%BC%9F%E8%B0%A3%E8%A8%80&sa=fyb_news&rsv_dl=fyb_news",
-        "description": "网传医保可报销药品仅占2%是谣言。该说法混淆统计口径，医保目录按通用名纳入，不能简单用剂型规格数量计算占比。",
+        "title": "护卫银发与童心 让网络温暖无虞",
+        "url": "https://www.baidu.com/s?wd=%E6%8A%A4%E5%8D%AB%E9%93%B6%E5%8F%91%E4%B8%8E%E7%AB%A5%E5%BF%83+%E8%AE%A9%E7%BD%91%E7%BB%9C%E6%B8%A9%E6%9A%96%E6%97%A0%E8%99%9E&sa=fyb_news&rsv_dl=fyb_news",
+        "description": "随着AI技术迭代，不法分子针对老年人与青少年精准投放仿冒诈骗、虚构剧情等四类谣言。对此，多部门联合打出治理组合拳，全国教育辟谣平台矩阵已于7月启动，推动辟谣转向“系统治理”，目前呼吁家庭当好“把关人”织密防护网。",
         "paragraphs": [
-          "网传医保可报销药品仅占2%是谣言。该说法混淆统计口径，医保目录按通用名纳入，不能简单用剂型规格数量计算占比。"
+          "随着AI技术迭代，不法分子针对老年人与青少年精准投放仿冒诈骗、虚构剧情等四类谣言。对此，多部门联合打出治理组合拳，全国教育辟谣平台矩阵已于7月启动，推动辟谣转向“系统治理”，目前呼吁家庭当好“把关人”织密防护网。"
         ],
-        "imageUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/58925058381b5be09beb95f58093e9fc",
-        "capturedAt": "2026-11-24 08:00"
+        "imageUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/6096df781357adcbbea34f79f2922bb6",
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "百度热搜",
-        "title": "医保可报销药品仅占2%？谣言",
-        "url": "https://www.baidu.com/s?wd=%E5%8C%BB%E4%BF%9D%E5%8F%AF%E6%8A%A5%E9%94%80%E8%8D%AF%E5%93%81%E4%BB%85%E5%8D%A02%25%EF%BC%9F%E8%B0%A3%E8%A8%80&sa=fyb_news&rsv_dl=fyb_news",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "护卫银发与童心 让网络温暖无虞",
+        "url": "https://www.baidu.com/s?wd=%E6%8A%A4%E5%8D%AB%E9%93%B6%E5%8F%91%E4%B8%8E%E7%AB%A5%E5%BF%83+%E8%AE%A9%E7%BD%91%E7%BB%9C%E6%B8%A9%E6%9A%96%E6%97%A0%E8%99%9E&sa=fyb_news&rsv_dl=fyb_news",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "百度热搜榜单页",
         "title": "百度热搜",
         "url": "https://top.baidu.com/board?tab=realtime",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-百度热搜-13-49E5B281E69D8EE7BBB4E59889E5AEB6E987",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-百度热搜-13-E88081E5B888E7A7B0E8A3A4E5AD90E992BB",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "百度热搜",
-    "titleZh": "49岁李维嘉家里干净得没有一根头发",
-    "summaryZh": "2026-11-24 百度热搜第 13 名，热度 675.9万。11月24日，49岁主持人李维嘉因综艺《家务优等生》独居清洁日常登上热搜：擦地不用拖把、砖缝用棉签清理，家中干净得找不到一根头发。他回应称去医院检查过，并非病理性强迫症，而是独居养成的爱整洁习惯。",
+    "titleZh": "老师称裤子钻进老鼠捏住继续讲课",
+    "summaryZh": "2026-11-25 百度热搜第 13 名，热度 676.1万。近日，上海一女教师上课时遭老鼠钻入裤腿窜至腰部。为避免惊吓学生引发混乱，她不动声色隔着裤子捏住老鼠上完整节课。下课后，她独自到卫生间将老鼠捏死并冲走，全程无学生察觉。事后她下班回家路上因恐惧和委屈哭了一路，网友直呼“又心疼又佩服”。",
     "whyItMatters": "收录原因：进入百度热搜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -753,53 +753,53 @@ window.HOT_INTELLIGENCE_ITEMS = [
     "heatScore": 70,
     "importanceScore": 70,
     "confidence": "confirmed",
-    "thumbnailUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/ac5cbba4ed830f81ce57c58b3b6dd857",
+    "thumbnailUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/c853e9bfe42f347002d69ec95c082dce",
     "preferenceTags": [
       "百度热搜",
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：百度热搜。",
-      "排名：百度热搜第 13 名，热度 675.9万。",
-      "具体信息：49岁李维嘉家里干净得没有一根头发。11月24日，49岁主持人李维嘉因综艺《家务优等生》独居清洁日常登上热搜：擦地不用拖把、砖缝用棉签清理，家中干净得找不到一根头发。他回应称去医院检查过，并非病理性强迫症，而是独居养成的爱整洁习惯。",
+      "排名：百度热搜第 13 名，热度 676.1万。",
+      "具体信息：老师称裤子钻进老鼠捏住继续讲课。近日，上海一女教师上课时遭老鼠钻入裤腿窜至腰部。为避免惊吓学生引发混乱，她不动声色隔着裤子捏住老鼠上完整节课。下课后，她独自到卫生间将老鼠捏死并冲走，全程无学生察觉。事后她下班回家路上因恐惧和委屈哭了一路，网友直呼“又心疼又佩服”。",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "百度热搜",
-        "title": "49岁李维嘉家里干净得没有一根头发",
-        "url": "https://www.baidu.com/s?wd=49%E5%B2%81%E6%9D%8E%E7%BB%B4%E5%98%89%E5%AE%B6%E9%87%8C%E5%B9%B2%E5%87%80%E5%BE%97%E6%B2%A1%E6%9C%89%E4%B8%80%E6%A0%B9%E5%A4%B4%E5%8F%91&sa=fyb_news&rsv_dl=fyb_news",
-        "description": "11月24日，49岁主持人李维嘉因综艺《家务优等生》独居清洁日常登上热搜：擦地不用拖把、砖缝用棉签清理，家中干净得找不到一根头发。他回应称去医院检查过，并非病理性强迫症，而是独居养成的爱整洁习惯。",
+        "title": "老师称裤子钻进老鼠捏住继续讲课",
+        "url": "https://www.baidu.com/s?wd=%E8%80%81%E5%B8%88%E7%A7%B0%E8%A3%A4%E5%AD%90%E9%92%BB%E8%BF%9B%E8%80%81%E9%BC%A0%E6%8D%8F%E4%BD%8F%E7%BB%A7%E7%BB%AD%E8%AE%B2%E8%AF%BE&sa=fyb_news&rsv_dl=fyb_news",
+        "description": "近日，上海一女教师上课时遭老鼠钻入裤腿窜至腰部。为避免惊吓学生引发混乱，她不动声色隔着裤子捏住老鼠上完整节课。下课后，她独自到卫生间将老鼠捏死并冲走，全程无学生察觉。事后她下班回家路上因恐惧和委屈哭了一路，网友直呼“又心疼又佩服”。",
         "paragraphs": [
-          "11月24日，49岁主持人李维嘉因综艺《家务优等生》独居清洁日常登上热搜：擦地不用拖把、砖缝用棉签清理，家中干净得找不到一根头发。他回应称去医院检查过，并非病理性强迫症，而是独居养成的爱整洁习惯。"
+          "近日，上海一女教师上课时遭老鼠钻入裤腿窜至腰部。为避免惊吓学生引发混乱，她不动声色隔着裤子捏住老鼠上完整节课。下课后，她独自到卫生间将老鼠捏死并冲走，全程无学生察觉。事后她下班回家路上因恐惧和委屈哭了一路，网友直呼“又心疼又佩服”。"
         ],
-        "imageUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/ac5cbba4ed830f81ce57c58b3b6dd857",
-        "capturedAt": "2026-11-24 08:00"
+        "imageUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/c853e9bfe42f347002d69ec95c082dce",
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "百度热搜",
-        "title": "49岁李维嘉家里干净得没有一根头发",
-        "url": "https://www.baidu.com/s?wd=49%E5%B2%81%E6%9D%8E%E7%BB%B4%E5%98%89%E5%AE%B6%E9%87%8C%E5%B9%B2%E5%87%80%E5%BE%97%E6%B2%A1%E6%9C%89%E4%B8%80%E6%A0%B9%E5%A4%B4%E5%8F%91&sa=fyb_news&rsv_dl=fyb_news",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "老师称裤子钻进老鼠捏住继续讲课",
+        "url": "https://www.baidu.com/s?wd=%E8%80%81%E5%B8%88%E7%A7%B0%E8%A3%A4%E5%AD%90%E9%92%BB%E8%BF%9B%E8%80%81%E9%BC%A0%E6%8D%8F%E4%BD%8F%E7%BB%A7%E7%BB%AD%E8%AE%B2%E8%AF%BE&sa=fyb_news&rsv_dl=fyb_news",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "百度热搜榜单页",
         "title": "百度热搜",
         "url": "https://top.baidu.com/board?tab=realtime",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-百度热搜-14-E9BB84E4BB81E58B8BE4B8BAE4BD95E883BD",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-百度热搜-14-E5BEB7E59BBDE5A496E995BFE99C87E6838A",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "百度热搜",
-    "titleZh": "黄仁勋为何能迅速重新掌权",
-    "summaryZh": "2026-11-24 百度热搜第 14 名，热度 666.3万。当地时间11月23日，英伟达董事会宣布恢复黄仁勋总裁、首席执行官及董事会成员职务。专家解读称，其去留并非个人或董事会决定，主要受美国政府判断主导。事件尚未结束，黄仁勋将于12月参加国会听证会，后续仍待观察。",
+    "titleZh": "德国外长震惊：从未见过这样的干预",
+    "summaryZh": "2026-11-25 百度热搜第 14 名，热度 665.5万。当地时间11月24日，德国外长瓦德富尔在柏林表示，对特朗普干预、施压英伟达让黄仁勋复职感到震惊，称从未见过政治力量干预具体企业。此前11月23日，英伟达宣布恢复黄仁勋职务，特朗普坚称自己推动此事“完全是为了国家”。",
     "whyItMatters": "收录原因：进入百度热搜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -814,53 +814,53 @@ window.HOT_INTELLIGENCE_ITEMS = [
     "heatScore": 70,
     "importanceScore": 70,
     "confidence": "confirmed",
-    "thumbnailUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/3f130a63edfc58e21e55e24b884b0f4f",
+    "thumbnailUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/965826cca58ede29f986d743fa3f753a",
     "preferenceTags": [
       "百度热搜",
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：百度热搜。",
-      "排名：百度热搜第 14 名，热度 666.3万。",
-      "具体信息：黄仁勋为何能迅速重新掌权。当地时间11月23日，英伟达董事会宣布恢复黄仁勋总裁、首席执行官及董事会成员职务。专家解读称，其去留并非个人或董事会决定，主要受美国政府判断主导。事件尚未结束，黄仁勋将于12月参加国会听证会，后续仍待观察。",
+      "排名：百度热搜第 14 名，热度 665.5万。",
+      "具体信息：德国外长震惊：从未见过这样的干预。当地时间11月24日，德国外长瓦德富尔在柏林表示，对特朗普干预、施压英伟达让黄仁勋复职感到震惊，称从未见过政治力量干预具体企业。此前11月23日，英伟达宣布恢复黄仁勋职务，特朗普坚称自己推动此事“完全是为了国家”。",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "百度热搜",
-        "title": "黄仁勋为何能迅速重新掌权",
-        "url": "https://www.baidu.com/s?wd=%E9%BB%84%E4%BB%81%E5%8B%8B%E4%B8%BA%E4%BD%95%E8%83%BD%E8%BF%85%E9%80%9F%E9%87%8D%E6%96%B0%E6%8E%8C%E6%9D%83&sa=fyb_news&rsv_dl=fyb_news",
-        "description": "当地时间11月23日，英伟达董事会宣布恢复黄仁勋总裁、首席执行官及董事会成员职务。专家解读称，其去留并非个人或董事会决定，主要受美国政府判断主导。事件尚未结束，黄仁勋将于12月参加国会听证会，后续仍待观察。",
+        "title": "德国外长震惊：从未见过这样的干预",
+        "url": "https://www.baidu.com/s?wd=%E5%BE%B7%E5%9B%BD%E5%A4%96%E9%95%BF%E9%9C%87%E6%83%8A%EF%BC%9A%E4%BB%8E%E6%9C%AA%E8%A7%81%E8%BF%87%E8%BF%99%E6%A0%B7%E7%9A%84%E5%B9%B2%E9%A2%84&sa=fyb_news&rsv_dl=fyb_news",
+        "description": "当地时间11月24日，德国外长瓦德富尔在柏林表示，对特朗普干预、施压英伟达让黄仁勋复职感到震惊，称从未见过政治力量干预具体企业。此前11月23日，英伟达宣布恢复黄仁勋职务，特朗普坚称自己推动此事“完全是为了国家”。",
         "paragraphs": [
-          "当地时间11月23日，英伟达董事会宣布恢复黄仁勋总裁、首席执行官及董事会成员职务。专家解读称，其去留并非个人或董事会决定，主要受美国政府判断主导。事件尚未结束，黄仁勋将于12月参加国会听证会，后续仍待观察。"
+          "当地时间11月24日，德国外长瓦德富尔在柏林表示，对特朗普干预、施压英伟达让黄仁勋复职感到震惊，称从未见过政治力量干预具体企业。此前11月23日，英伟达宣布恢复黄仁勋职务，特朗普坚称自己推动此事“完全是为了国家”。"
         ],
-        "imageUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/3f130a63edfc58e21e55e24b884b0f4f",
-        "capturedAt": "2026-11-24 08:00"
+        "imageUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/965826cca58ede29f986d743fa3f753a",
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "百度热搜",
-        "title": "黄仁勋为何能迅速重新掌权",
-        "url": "https://www.baidu.com/s?wd=%E9%BB%84%E4%BB%81%E5%8B%8B%E4%B8%BA%E4%BD%95%E8%83%BD%E8%BF%85%E9%80%9F%E9%87%8D%E6%96%B0%E6%8E%8C%E6%9D%83&sa=fyb_news&rsv_dl=fyb_news",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "德国外长震惊：从未见过这样的干预",
+        "url": "https://www.baidu.com/s?wd=%E5%BE%B7%E5%9B%BD%E5%A4%96%E9%95%BF%E9%9C%87%E6%83%8A%EF%BC%9A%E4%BB%8E%E6%9C%AA%E8%A7%81%E8%BF%87%E8%BF%99%E6%A0%B7%E7%9A%84%E5%B9%B2%E9%A2%84&sa=fyb_news&rsv_dl=fyb_news",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "百度热搜榜单页",
         "title": "百度热搜",
         "url": "https://top.baidu.com/board?tab=realtime",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-百度热搜-15-E99988E4BC9FE99C86E59B9EE5BA94E6BC94",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-百度热搜-15-E6B1A4E6B4AAE6B3A2E6AF8DE4BAB2E79C8B",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "百度热搜",
-    "titleZh": "陈伟霆回应演唱会尺度大所以选澳门",
-    "summaryZh": "2026-11-24 百度热搜第 15 名，热度 656.6万。近日，陈伟霆回应为何将生日演唱会选在澳门举办。他表示因尺度大，鸟巢没法近距离让粉丝摸，只能选澳门。演唱会上，他穿深V背带连体裤唱跳，粉丝直呼这跟男模没区别。",
+    "titleZh": "汤洪波母亲看完直播就去喂猪喂鸡",
+    "summaryZh": "2026-11-25 百度热搜第 15 名，热度 656.9万。11月25日上午，航天员汤洪波第三次出征太空。看完发射直播后，汤洪波母亲就去喂猪喂鸡，并表示：“他爱吃家里的肉，杀了年猪肉给他留着。”",
     "whyItMatters": "收录原因：进入百度热搜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -875,53 +875,53 @@ window.HOT_INTELLIGENCE_ITEMS = [
     "heatScore": 70,
     "importanceScore": 70,
     "confidence": "confirmed",
-    "thumbnailUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/8ff19972e118c8aeab5618c7b11be573",
+    "thumbnailUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/8e5aea755e853ebc58dae721369bd8fc",
     "preferenceTags": [
       "百度热搜",
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：百度热搜。",
-      "排名：百度热搜第 15 名，热度 656.6万。",
-      "具体信息：陈伟霆回应演唱会尺度大所以选澳门。近日，陈伟霆回应为何将生日演唱会选在澳门举办。他表示因尺度大，鸟巢没法近距离让粉丝摸，只能选澳门。演唱会上，他穿深V背带连体裤唱跳，粉丝直呼这跟男模没区别。",
+      "排名：百度热搜第 15 名，热度 656.9万。",
+      "具体信息：汤洪波母亲看完直播就去喂猪喂鸡。11月25日上午，航天员汤洪波第三次出征太空。看完发射直播后，汤洪波母亲就去喂猪喂鸡，并表示：“他爱吃家里的肉，杀了年猪肉给他留着。”",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "百度热搜",
-        "title": "陈伟霆回应演唱会尺度大所以选澳门",
-        "url": "https://www.baidu.com/s?wd=%E9%99%88%E4%BC%9F%E9%9C%86%E5%9B%9E%E5%BA%94%E6%BC%94%E5%94%B1%E4%BC%9A%E5%B0%BA%E5%BA%A6%E5%A4%A7%E6%89%80%E4%BB%A5%E9%80%89%E6%BE%B3%E9%97%A8&sa=fyb_news&rsv_dl=fyb_news",
-        "description": "近日，陈伟霆回应为何将生日演唱会选在澳门举办。他表示因尺度大，鸟巢没法近距离让粉丝摸，只能选澳门。演唱会上，他穿深V背带连体裤唱跳，粉丝直呼这跟男模没区别。",
+        "title": "汤洪波母亲看完直播就去喂猪喂鸡",
+        "url": "https://www.baidu.com/s?wd=%E6%B1%A4%E6%B4%AA%E6%B3%A2%E6%AF%8D%E4%BA%B2%E7%9C%8B%E5%AE%8C%E7%9B%B4%E6%92%AD%E5%B0%B1%E5%8E%BB%E5%96%82%E7%8C%AA%E5%96%82%E9%B8%A1&sa=fyb_news&rsv_dl=fyb_news",
+        "description": "11月25日上午，航天员汤洪波第三次出征太空。看完发射直播后，汤洪波母亲就去喂猪喂鸡，并表示：“他爱吃家里的肉，杀了年猪肉给他留着。”",
         "paragraphs": [
-          "近日，陈伟霆回应为何将生日演唱会选在澳门举办。他表示因尺度大，鸟巢没法近距离让粉丝摸，只能选澳门。演唱会上，他穿深V背带连体裤唱跳，粉丝直呼这跟男模没区别。"
+          "11月25日上午，航天员汤洪波第三次出征太空。看完发射直播后，汤洪波母亲就去喂猪喂鸡，并表示：“他爱吃家里的肉，杀了年猪肉给他留着。”"
         ],
-        "imageUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/8ff19972e118c8aeab5618c7b11be573",
-        "capturedAt": "2026-11-24 08:00"
+        "imageUrl": "https://fyb-2.cdn.bcebos.com/hotboard_image/8e5aea755e853ebc58dae721369bd8fc",
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "百度热搜",
-        "title": "陈伟霆回应演唱会尺度大所以选澳门",
-        "url": "https://www.baidu.com/s?wd=%E9%99%88%E4%BC%9F%E9%9C%86%E5%9B%9E%E5%BA%94%E6%BC%94%E5%94%B1%E4%BC%9A%E5%B0%BA%E5%BA%A6%E5%A4%A7%E6%89%80%E4%BB%A5%E9%80%89%E6%BE%B3%E9%97%A8&sa=fyb_news&rsv_dl=fyb_news",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "汤洪波母亲看完直播就去喂猪喂鸡",
+        "url": "https://www.baidu.com/s?wd=%E6%B1%A4%E6%B4%AA%E6%B3%A2%E6%AF%8D%E4%BA%B2%E7%9C%8B%E5%AE%8C%E7%9B%B4%E6%92%AD%E5%B0%B1%E5%8E%BB%E5%96%82%E7%8C%AA%E5%96%82%E9%B8%A1&sa=fyb_news&rsv_dl=fyb_news",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "百度热搜榜单页",
         "title": "百度热搜",
         "url": "https://top.baidu.com/board?tab=realtime",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-电影榜-1-E58A9FE5A4ABE5A5B3E8B6B320E794B5E5BD",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-电影榜-1-E58A9FE5A4ABE5A5B3E8B6B320E794B5E5BD",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "电影榜",
     "titleZh": "功夫女足 电影",
-    "summaryZh": "2026-11-24 百度热搜第 1 名，热度 10.6万。周星驰！新作！来了！神级功夫碰撞足球，还是熟悉的喜剧配方，够飞，够癫，含笑量绕足球场好多圈。",
+    "summaryZh": "2026-11-25 百度热搜第 1 名，热度 10.6万。周星驰！新作！来了！神级功夫碰撞足球，还是熟悉的喜剧配方，够飞，够癫，含笑量绕足球场好多圈。",
     "whyItMatters": "收录原因：进入电影榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -942,7 +942,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：百度热搜。",
       "排名：电影榜第 1 名，热度 10.6万。",
       "具体信息：功夫女足 电影。周星驰！新作！来了！神级功夫碰撞足球，还是熟悉的喜剧配方，够飞，够癫，含笑量绕足球场好多圈。",
@@ -958,7 +958,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "周星驰！新作！来了！神级功夫碰撞足球，还是熟悉的喜剧配方，够飞，够癫，含笑量绕足球场好多圈。"
         ],
         "imageUrl": "https://b.bdstatic.com/searchbox/file/cmsuploader/20260806/1785999451437964.jpg",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -966,23 +966,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "百度热搜",
         "title": "功夫女足 电影",
         "url": "https://baike.baidu.com/item/%E5%8A%9F%E5%A4%AB%E5%A5%B3%E8%B6%B3/68014512?fr=resou",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "百度热搜榜单页",
         "title": "电影榜",
         "url": "https://top.baidu.com/board?tab=movie",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-电影榜-2-E6ACA2E8BF8EE69DA5E9BE99E9A490E9A686",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-电影榜-2-E6ACA2E8BF8EE69DA5E9BE99E9A490E9A686",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "电影榜",
     "titleZh": "欢迎来龙餐馆 电影",
-    "summaryZh": "2026-11-24 百度热搜第 2 名，热度 10.0万。徐福（沈腾 饰）为养家还债远赴中东中餐馆当厨师，在当地结识了大堂经理马俊生（蒋奇明 饰）。他们以地道中国风味广招八方来客，龙餐馆声名鹊起。",
+    "summaryZh": "2026-11-25 百度热搜第 2 名，热度 10.0万。徐福（沈腾 饰）为养家还债远赴中东中餐馆当厨师，在当地结识了大堂经理马俊生（蒋奇明 饰）。他们以地道中国风味广招八方来客，龙餐馆声名鹊起。",
     "whyItMatters": "收录原因：进入电影榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -1003,7 +1003,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：百度热搜。",
       "排名：电影榜第 2 名，热度 10.0万。",
       "具体信息：欢迎来龙餐馆 电影。徐福（沈腾 饰）为养家还债远赴中东中餐馆当厨师，在当地结识了大堂经理马俊生（蒋奇明 饰）。他们以地道中国风味广招八方来客，龙餐馆声名鹊起。",
@@ -1019,7 +1019,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "徐福（沈腾 饰）为养家还债远赴中东中餐馆当厨师，在当地结识了大堂经理马俊生（蒋奇明 饰）。他们以地道中国风味广招八方来客，龙餐馆声名鹊起。"
         ],
         "imageUrl": "https://b.bdstatic.com/searchbox/file/cmsuploader/20260806/1785999565569436.jpg",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -1027,23 +1027,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "百度热搜",
         "title": "欢迎来龙餐馆 电影",
         "url": "https://baike.baidu.com/item/%E6%AC%A2%E8%BF%8E%E6%9D%A5%E9%BE%99%E9%A4%90%E9%A6%86/60346034?fr=resou",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "百度热搜榜单页",
         "title": "电影榜",
         "url": "https://top.baidu.com/board?tab=movie",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-电影榜-3-E89C98E89B9BE4BEA0EFBC9AE5B4ADE696B0",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-电影榜-3-E89C98E89B9BE4BEA0EFBC9AE5B4ADE696B0",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "电影榜",
     "titleZh": "蜘蛛侠：崭新之日 电影",
-    "summaryZh": "2026-11-24 百度热搜第 3 名，热度 9.7万。彼得•帕克自愿让全世界遗忘自己，转眼已是四年。",
+    "summaryZh": "2026-11-25 百度热搜第 3 名，热度 9.7万。彼得•帕克自愿让全世界遗忘自己，转眼已是四年。",
     "whyItMatters": "收录原因：进入电影榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -1064,7 +1064,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：百度热搜。",
       "排名：电影榜第 3 名，热度 9.7万。",
       "具体信息：蜘蛛侠：崭新之日 电影。彼得•帕克自愿让全世界遗忘自己，转眼已是四年。",
@@ -1080,7 +1080,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "彼得•帕克自愿让全世界遗忘自己，转眼已是四年。"
         ],
         "imageUrl": "https://b.bdstatic.com/searchbox/file/cmsuploader/20260806/1785999835459727.jpg",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -1088,23 +1088,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "百度热搜",
         "title": "蜘蛛侠：崭新之日 电影",
         "url": "https://baike.baidu.com/item/%E8%9C%98%E8%9B%9B%E4%BE%A0%EF%BC%9A%E5%B4%AD%E6%96%B0%E4%B9%8B%E6%97%A5/65546058?fr=resou",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "百度热搜榜单页",
         "title": "电影榜",
         "url": "https://top.baidu.com/board?tab=movie",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-电影榜-4-E5A5A5E5BEB7E8B59B20E794B5E5BDB1",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-电影榜-4-E5A5A5E5BEB7E8B59B20E794B5E5BDB1",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "电影榜",
     "titleZh": "奥德赛 电影",
-    "summaryZh": "2026-11-24 百度热搜第 4 名，热度 8.6万。《奥德赛》讲述特洛伊战争后，伊萨卡国王奥德修斯率部归家，途中历经风暴、怪物与神祇考验，漂泊十年。",
+    "summaryZh": "2026-11-25 百度热搜第 4 名，热度 8.6万。《奥德赛》讲述特洛伊战争后，伊萨卡国王奥德修斯率部归家，途中历经风暴、怪物与神祇考验，漂泊十年。",
     "whyItMatters": "收录原因：进入电影榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -1125,7 +1125,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：百度热搜。",
       "排名：电影榜第 4 名，热度 8.6万。",
       "具体信息：奥德赛 电影。《奥德赛》讲述特洛伊战争后，伊萨卡国王奥德修斯率部归家，途中历经风暴、怪物与神祇考验，漂泊十年。",
@@ -1141,7 +1141,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "《奥德赛》讲述特洛伊战争后，伊萨卡国王奥德修斯率部归家，途中历经风暴、怪物与神祇考验，漂泊十年。"
         ],
         "imageUrl": "https://b.bdstatic.com/searchbox/file/cmsuploader/20260806/1786000569810329.jpg",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -1149,23 +1149,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "百度热搜",
         "title": "奥德赛 电影",
         "url": "https://baike.baidu.com/item/%E5%A5%A5%E5%BE%B7%E8%B5%9B/65243968?fr=resou",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "百度热搜榜单页",
         "title": "电影榜",
         "url": "https://top.baidu.com/board?tab=movie",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-电影榜-5-E585ABE4BB99EFBC8120E794B5E5BDB1",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-电影榜-5-E585ABE4BB99EFBC8120E794B5E5BDB1",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "电影榜",
     "titleZh": "八仙！ 电影",
-    "summaryZh": "2026-11-24 百度热搜第 5 名，热度 6.2万。2026年暑期档必看动画奇幻巨制，国民喜剧大片！",
+    "summaryZh": "2026-11-25 百度热搜第 5 名，热度 6.2万。2026年暑期档必看动画奇幻巨制，国民喜剧大片！",
     "whyItMatters": "收录原因：进入电影榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -1186,7 +1186,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：百度热搜。",
       "排名：电影榜第 5 名，热度 6.2万。",
       "具体信息：八仙！ 电影。2026年暑期档必看动画奇幻巨制，国民喜剧大片！",
@@ -1202,7 +1202,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "2026年暑期档必看动画奇幻巨制，国民喜剧大片！"
         ],
         "imageUrl": "https://b.bdstatic.com/searchbox/file/cmsuploader/20260806/1786000670507720.jpg",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -1210,23 +1210,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "百度热搜",
         "title": "八仙！ 电影",
         "url": "https://baike.baidu.com/item/%E5%85%AB%E4%BB%99%EF%BC%81/67368926?fr=resou",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "百度热搜榜单页",
         "title": "电影榜",
         "url": "https://top.baidu.com/board?tab=movie",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-电影榜-6-E5B9B4E4BC9AE4B88DE883BDE5819C2EFBC8",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-电影榜-6-E5B9B4E4BC9AE4B88DE883BDE5819C2EFBC8",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "电影榜",
     "titleZh": "年会不能停2！ 电影",
-    "summaryZh": "2026-11-24 百度热搜第 6 名，热度 5.1万。两个倒霉蛋“刘马组合”在命运的安排下于“包子铺”相遇，命运扔来一张“无限流体验卡”：只要不成，时间倒带，重回原点。",
+    "summaryZh": "2026-11-25 百度热搜第 6 名，热度 5.1万。两个倒霉蛋“刘马组合”在命运的安排下于“包子铺”相遇，命运扔来一张“无限流体验卡”：只要不成，时间倒带，重回原点。",
     "whyItMatters": "收录原因：进入电影榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -1247,7 +1247,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：百度热搜。",
       "排名：电影榜第 6 名，热度 5.1万。",
       "具体信息：年会不能停2！ 电影。两个倒霉蛋“刘马组合”在命运的安排下于“包子铺”相遇，命运扔来一张“无限流体验卡”：只要不成，时间倒带，重回原点。",
@@ -1263,7 +1263,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "两个倒霉蛋“刘马组合”在命运的安排下于“包子铺”相遇，命运扔来一张“无限流体验卡”：只要不成，时间倒带，重回原点。"
         ],
         "imageUrl": "https://b.bdstatic.com/searchbox/file/cmsuploader/20260806/1786000764967754.jpg",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -1271,23 +1271,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "百度热搜",
         "title": "年会不能停2！ 电影",
         "url": "https://baike.baidu.com/item/%E5%B9%B4%E4%BC%9A%E4%B8%8D%E8%83%BD%E5%81%9C2%EF%BC%81/67856694?fr=resou",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "百度热搜榜单页",
         "title": "电影榜",
         "url": "https://top.baidu.com/board?tab=movie",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-电影榜-7-E98083E587BAE7BB9DE591BDE8A19720E794",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-电影榜-7-E98083E587BAE7BB9DE591BDE8A19720E794",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "电影榜",
     "titleZh": "逃出绝命街 电影",
-    "summaryZh": "2026-11-24 百度热搜第 7 名，热度 4.6万。一场神秘事件，让橡树街从平静郊区穿越回史前时代，导致恐龙突然惊现人类小区，并开始大肆吃人！",
+    "summaryZh": "2026-11-25 百度热搜第 7 名，热度 4.6万。一场神秘事件，让橡树街从平静郊区穿越回史前时代，导致恐龙突然惊现人类小区，并开始大肆吃人！",
     "whyItMatters": "收录原因：进入电影榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -1308,7 +1308,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：百度热搜。",
       "排名：电影榜第 7 名，热度 4.6万。",
       "具体信息：逃出绝命街 电影。一场神秘事件，让橡树街从平静郊区穿越回史前时代，导致恐龙突然惊现人类小区，并开始大肆吃人！",
@@ -1324,7 +1324,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "一场神秘事件，让橡树街从平静郊区穿越回史前时代，导致恐龙突然惊现人类小区，并开始大肆吃人！"
         ],
         "imageUrl": "https://b.bdstatic.com/searchbox/file/cmsuploader/20260806/1786000873799372.jpg",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -1332,23 +1332,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "百度热搜",
         "title": "逃出绝命街 电影",
         "url": "https://baike.baidu.com/item/%E9%80%83%E5%87%BA%E7%BB%9D%E5%91%BD%E8%A1%97/67540180?fr=resou",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "百度热搜榜单页",
         "title": "电影榜",
         "url": "https://top.baidu.com/board?tab=movie",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-电影榜-8-E5A4A7E59490E5A696E68EA220E794B5E5BD",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-电影榜-8-E5A4A7E59490E5A696E68EA220E794B5E5BD",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "电影榜",
     "titleZh": "大唐妖探 电影",
-    "summaryZh": "2026-11-24 百度热搜第 8 名，热度 3.9万。喜剧探案合家欢，悬疑奇案欢乐多。2026年原创国产动画巨制！",
+    "summaryZh": "2026-11-25 百度热搜第 8 名，热度 3.9万。喜剧探案合家欢，悬疑奇案欢乐多。2026年原创国产动画巨制！",
     "whyItMatters": "收录原因：进入电影榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -1369,7 +1369,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：百度热搜。",
       "排名：电影榜第 8 名，热度 3.9万。",
       "具体信息：大唐妖探 电影。喜剧探案合家欢，悬疑奇案欢乐多。2026年原创国产动画巨制！",
@@ -1385,7 +1385,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "喜剧探案合家欢，悬疑奇案欢乐多。2026年原创国产动画巨制！"
         ],
         "imageUrl": "https://b.bdstatic.com/searchbox/file/cmsuploader/20260806/1786000988850896.jpg",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -1393,23 +1393,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "百度热搜",
         "title": "大唐妖探 电影",
         "url": "https://baike.baidu.com/item/%E5%A4%A7%E5%94%90%E5%A6%96%E6%8E%A2/65710506?fr=resou",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "百度热搜榜单页",
         "title": "电影榜",
         "url": "https://top.baidu.com/board?tab=movie",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-电影榜-9-E58EBBE4BDA0E79A84E5B29B20E794B5E5BD",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-电影榜-9-E58EBBE4BDA0E79A84E5B29B20E794B5E5BD",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "电影榜",
     "titleZh": "去你的岛 电影",
-    "summaryZh": "2026-11-24 百度热搜第 9 名，热度 3.0万。都市女孩王结香被一只干纸鹤带入奇幻小岛，为逃离此地，她与化身为软萌兔子的失忆前男友殷显结伴踏上闯关冒险的旅途。",
+    "summaryZh": "2026-11-25 百度热搜第 9 名，热度 3.0万。都市女孩王结香被一只干纸鹤带入奇幻小岛，为逃离此地，她与化身为软萌兔子的失忆前男友殷显结伴踏上闯关冒险的旅途。",
     "whyItMatters": "收录原因：进入电影榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -1430,7 +1430,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：百度热搜。",
       "排名：电影榜第 9 名，热度 3.0万。",
       "具体信息：去你的岛 电影。都市女孩王结香被一只干纸鹤带入奇幻小岛，为逃离此地，她与化身为软萌兔子的失忆前男友殷显结伴踏上闯关冒险的旅途。",
@@ -1446,7 +1446,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "都市女孩王结香被一只干纸鹤带入奇幻小岛，为逃离此地，她与化身为软萌兔子的失忆前男友殷显结伴踏上闯关冒险的旅途。"
         ],
         "imageUrl": "https://b.bdstatic.com/searchbox/file/cmsuploader/20260806/1786001045630669.jpg",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -1454,23 +1454,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "百度热搜",
         "title": "去你的岛 电影",
         "url": "https://baike.baidu.com/item/%E5%8E%BB%E4%BD%A0%E7%9A%84%E5%B2%9B/62800745?fr=resou",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "百度热搜榜单页",
         "title": "电影榜",
         "url": "https://top.baidu.com/board?tab=movie",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-电影榜-10-E683B3E4BDA0E4BA8620E794B5E5BDB1",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-电影榜-10-E683B3E4BDA0E4BA8620E794B5E5BDB1",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "电影榜",
     "titleZh": "想你了 电影",
-    "summaryZh": "2026-11-24 百度热搜第 10 名，热度 2.6万。你见过最好的友情是什么样呢？高凡（章若楠饰）和汪美丽（金靖饰）她俩一定有发言权！",
+    "summaryZh": "2026-11-25 百度热搜第 10 名，热度 2.6万。你见过最好的友情是什么样呢？高凡（章若楠饰）和汪美丽（金靖饰）她俩一定有发言权！",
     "whyItMatters": "收录原因：进入电影榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -1491,7 +1491,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：百度热搜。",
       "排名：电影榜第 10 名，热度 2.6万。",
       "具体信息：想你了 电影。你见过最好的友情是什么样呢？高凡（章若楠饰）和汪美丽（金靖饰）她俩一定有发言权！",
@@ -1507,7 +1507,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "你见过最好的友情是什么样呢？高凡（章若楠饰）和汪美丽（金靖饰）她俩一定有发言权！"
         ],
         "imageUrl": "https://b.bdstatic.com/searchbox/file/cmsuploader/20260806/1786001115265769.jpg",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -1515,23 +1515,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "百度热搜",
         "title": "想你了 电影",
         "url": "https://baike.baidu.com/item/%E6%83%B3%E4%BD%A0%E4%BA%86/67968609?fr=resou",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "百度热搜榜单页",
         "title": "电影榜",
         "url": "https://top.baidu.com/board?tab=movie",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-电视剧榜-1-E4B99DE997A820E794B5E8A786E589A7",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-电视剧榜-1-E4B99DE997A820E794B5E8A786E589A7",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "电视剧榜",
     "titleZh": "九门 电视剧",
-    "summaryZh": "2026-11-24 百度热搜第 1 名，热度 9.5万。讲述了民国长沙，张启山携手吴老狗、霍仙姑追查部队集体失踪谜案，众人深入机关密布的隔世楼古墓，一边破解地下秘境重重危机，一边周旋各方势力，揭开埋藏多年的家族秘辛与家国阴谋的冒险故事",
+    "summaryZh": "2026-11-25 百度热搜第 1 名，热度 9.5万。讲述了民国长沙，张启山携手吴老狗、霍仙姑追查部队集体失踪谜案，众人深入机关密布的隔世楼古墓，一边破解地下秘境重重危机，一边周旋各方势力，揭开埋藏多年的家族秘辛与家国阴谋的冒险故事",
     "whyItMatters": "收录原因：进入电视剧榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -1552,7 +1552,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：百度热搜。",
       "排名：电视剧榜第 1 名，热度 9.5万。",
       "具体信息：九门 电视剧。讲述了民国长沙，张启山携手吴老狗、霍仙姑追查部队集体失踪谜案，众人深入机关密布的隔世楼古墓，一边破解地下秘境重重危机，一边周旋各方势力，揭开埋藏多年的家族秘辛与家国阴谋的冒险故事",
@@ -1568,7 +1568,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "讲述了民国长沙，张启山携手吴老狗、霍仙姑追查部队集体失踪谜案，众人深入机关密布的隔世楼古墓，一边破解地下秘境重重危机，一边周旋各方势力，揭开埋藏多年的家族秘辛与家国阴谋的冒险故事"
         ],
         "imageUrl": "https://b.bdstatic.com/searchbox/file/cmsuploader/20260806/1786001211803186.jpg",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -1576,23 +1576,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "百度热搜",
         "title": "九门 电视剧",
         "url": "https://baike.baidu.com/item/%E4%B9%9D%E9%97%A8/64883150?fr=resou",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "百度热搜榜单页",
         "title": "电视剧榜",
         "url": "https://top.baidu.com/board?tab=teleplay",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-电视剧榜-2-E99D9EE4BBBDE4B98BE7BDAA20E794B5E8A7",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-电视剧榜-2-E99D9EE4BBBDE4B98BE7BDAA20E794B5E8A7",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "电视剧榜",
     "titleZh": "非份之罪 电视剧",
-    "summaryZh": "2026-11-24 百度热搜第 2 名，热度 9.3万。讲述重案组探员孟保接连侦破六桩离奇罪案，每起案件皆源于人心失控的贪欲，在一桩桩人性迷局之中拨开层层迷雾，挖掘欲望裹挟之下，普通人一步步走向犯罪深渊的真相故事。",
+    "summaryZh": "2026-11-25 百度热搜第 2 名，热度 9.3万。讲述重案组探员孟保接连侦破六桩离奇罪案，每起案件皆源于人心失控的贪欲，在一桩桩人性迷局之中拨开层层迷雾，挖掘欲望裹挟之下，普通人一步步走向犯罪深渊的真相故事。",
     "whyItMatters": "收录原因：进入电视剧榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -1613,7 +1613,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：百度热搜。",
       "排名：电视剧榜第 2 名，热度 9.3万。",
       "具体信息：非份之罪 电视剧。讲述重案组探员孟保接连侦破六桩离奇罪案，每起案件皆源于人心失控的贪欲，在一桩桩人性迷局之中拨开层层迷雾，挖掘欲望裹挟之下，普通人一步步走向犯罪深渊的真相故事。",
@@ -1629,7 +1629,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "讲述重案组探员孟保接连侦破六桩离奇罪案，每起案件皆源于人心失控的贪欲，在一桩桩人性迷局之中拨开层层迷雾，挖掘欲望裹挟之下，普通人一步步走向犯罪深渊的真相故事。"
         ],
         "imageUrl": "https://b.bdstatic.com/searchbox/file/cmsuploader/20260806/1786001351723838.jpg",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -1637,23 +1637,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "百度热搜",
         "title": "非份之罪 电视剧",
         "url": "https://baike.baidu.com/item/%E9%9D%9E%E4%BB%BD%E4%B9%8B%E7%BD%AA/63762065?fr=resou",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "百度热搜榜单页",
         "title": "电视剧榜",
         "url": "https://top.baidu.com/board?tab=teleplay",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-电视剧榜-3-E8BF99E4B880E7A792E8BF87E781AB20E794",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-电视剧榜-3-E8BF99E4B880E7A792E8BF87E781AB20E794",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "电视剧榜",
     "titleZh": "这一秒过火 电视剧",
-    "summaryZh": "2026-11-24 百度热搜第 3 名，热度 9.0万。讲述了民国乱世中，慕容清峄与任素素因一场相救结下命运牵绊，经历身世错位、家族恩怨和痛心离别；三年后任素素以“方牧兰”之名回归，成为慕容清峄的准大嫂，两人在爱恨纠葛中并肩踏入危局，共赴复仇的故事。",
+    "summaryZh": "2026-11-25 百度热搜第 3 名，热度 9.0万。讲述了民国乱世中，慕容清峄与任素素因一场相救结下命运牵绊，经历身世错位、家族恩怨和痛心离别；三年后任素素以“方牧兰”之名回归，成为慕容清峄的准大嫂，两人在爱恨纠葛中并肩踏入危局，共赴复仇的故事。",
     "whyItMatters": "收录原因：进入电视剧榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -1674,7 +1674,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：百度热搜。",
       "排名：电视剧榜第 3 名，热度 9.0万。",
       "具体信息：这一秒过火 电视剧。讲述了民国乱世中，慕容清峄与任素素因一场相救结下命运牵绊，经历身世错位、家族恩怨和痛心离别；三年后任素素以“方牧兰”之名回归，成为慕容清峄的准大嫂，两人在爱恨纠葛中并肩踏入危局，共赴复仇的故事。",
@@ -1690,7 +1690,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "讲述了民国乱世中，慕容清峄与任素素因一场相救结下命运牵绊，经历身世错位、家族恩怨和痛心离别；三年后任素素以“方牧兰”之名回归，成为慕容清峄的准大嫂，两人在爱恨纠葛中并肩踏入危局，共赴复仇的故事。"
         ],
         "imageUrl": "https://b.bdstatic.com/searchbox/file/cmsuploader/20260806/1786001445696503.jpg",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -1698,23 +1698,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "百度热搜",
         "title": "这一秒过火 电视剧",
         "url": "https://baike.baidu.com/item/%E8%BF%99%E4%B8%80%E7%A7%92%E8%BF%87%E7%81%AB/65762063?fr=resou",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "百度热搜榜单页",
         "title": "电视剧榜",
         "url": "https://top.baidu.com/board?tab=teleplay",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-电视剧榜-4-E799BEE88AB1E69D8020E794B5E8A786E589",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-电视剧榜-4-E799BEE88AB1E69D8020E794B5E8A786E589",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "电视剧榜",
     "titleZh": "百花杀 电视剧",
-    "summaryZh": "2026-11-24 百度热搜第 4 名，热度 8.1万。讲述了身负家族灭门血海深仇的沈汐和，凭借一身调香绝技步步谋划，与隐忍蛰伏的太子萧华雍从互相算计的利益盟友，蜕变为生死与共的知己，二人携手拨开朝堂重重阴谋，清算陈年冤案，在权力纷争中并肩守护家国天下的故事。",
+    "summaryZh": "2026-11-25 百度热搜第 4 名，热度 8.1万。讲述了身负家族灭门血海深仇的沈汐和，凭借一身调香绝技步步谋划，与隐忍蛰伏的太子萧华雍从互相算计的利益盟友，蜕变为生死与共的知己，二人携手拨开朝堂重重阴谋，清算陈年冤案，在权力纷争中并肩守护家国天下的故事。",
     "whyItMatters": "收录原因：进入电视剧榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -1735,7 +1735,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：百度热搜。",
       "排名：电视剧榜第 4 名，热度 8.1万。",
       "具体信息：百花杀 电视剧。讲述了身负家族灭门血海深仇的沈汐和，凭借一身调香绝技步步谋划，与隐忍蛰伏的太子萧华雍从互相算计的利益盟友，蜕变为生死与共的知己，二人携手拨开朝堂重重阴谋，清算陈年冤案，在权力纷争中并肩守护家国天下的故事。",
@@ -1751,7 +1751,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "讲述了身负家族灭门血海深仇的沈汐和，凭借一身调香绝技步步谋划，与隐忍蛰伏的太子萧华雍从互相算计的利益盟友，蜕变为生死与共的知己，二人携手拨开朝堂重重阴谋，清算陈年冤案，在权力纷争中并肩守护家国天下的故事。"
         ],
         "imageUrl": "https://b.bdstatic.com/searchbox/file/cmsuploader/20260806/1786001769695180.jpg",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -1759,23 +1759,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "百度热搜",
         "title": "百花杀 电视剧",
         "url": "https://baike.baidu.com/item/%E7%99%BE%E8%8A%B1%E6%9D%80/65495865?fr=resou",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "百度热搜榜单页",
         "title": "电视剧榜",
         "url": "https://top.baidu.com/board?tab=teleplay",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-电视剧榜-5-E5A4A9E6898DEFBC8CE5A5B3E58F8B20E794",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-电视剧榜-5-E5A4A9E6898DEFBC8CE5A5B3E58F8B20E794",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "电视剧榜",
     "titleZh": "天才，女友 电视剧",
-    "summaryZh": "2026-11-24 百度热搜第 5 名，热度 7.5万。讲述了天才少女林知夏携手学霸竹马江逾白从校园到婚纱的披荆斩棘之路。林知夏被保送复旦后，江逾白准备在毕业之旅对她告白，却因母亲卷入诈骗案而遗憾离开。",
+    "summaryZh": "2026-11-25 百度热搜第 5 名，热度 7.5万。讲述了天才少女林知夏携手学霸竹马江逾白从校园到婚纱的披荆斩棘之路。林知夏被保送复旦后，江逾白准备在毕业之旅对她告白，却因母亲卷入诈骗案而遗憾离开。",
     "whyItMatters": "收录原因：进入电视剧榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -1796,7 +1796,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：百度热搜。",
       "排名：电视剧榜第 5 名，热度 7.5万。",
       "具体信息：天才，女友 电视剧。讲述了天才少女林知夏携手学霸竹马江逾白从校园到婚纱的披荆斩棘之路。林知夏被保送复旦后，江逾白准备在毕业之旅对她告白，却因母亲卷入诈骗案而遗憾离开。",
@@ -1812,7 +1812,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "讲述了天才少女林知夏携手学霸竹马江逾白从校园到婚纱的披荆斩棘之路。林知夏被保送复旦后，江逾白准备在毕业之旅对她告白，却因母亲卷入诈骗案而遗憾离开。"
         ],
         "imageUrl": "https://b.bdstatic.com/searchbox/file/cmsuploader/20260806/1786001875789073.jpg",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -1820,23 +1820,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "百度热搜",
         "title": "天才，女友 电视剧",
         "url": "https://baike.baidu.com/item/%E5%A4%A9%E6%89%8D%EF%BC%8C%E5%A5%B3%E5%8F%8B/67903610?fr=resou",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "百度热搜榜单页",
         "title": "电视剧榜",
         "url": "https://top.baidu.com/board?tab=teleplay",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-电视剧榜-6-E5BEA1E5BBB7E8B0A320E794B5E8A786E589",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-电视剧榜-6-E5BEA1E5BBB7E8B0A320E794B5E8A786E589",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "电视剧榜",
     "titleZh": "御廷谣 电视剧",
-    "summaryZh": "2026-11-24 百度热搜第 6 名，热度 7.3万。讲述孤女孟廷辉幼年蒙难，以女子之身三元及第踏入朝堂，她与少年帝王英寡彼此相知，二人联手对抗朝堂权臣、粉碎谋反阴谋，在权力博弈与爱恨拉扯之中，冲破身份桎梏，携手整肃朝纲守护万民安宁的故事",
+    "summaryZh": "2026-11-25 百度热搜第 6 名，热度 7.3万。讲述孤女孟廷辉幼年蒙难，以女子之身三元及第踏入朝堂，她与少年帝王英寡彼此相知，二人联手对抗朝堂权臣、粉碎谋反阴谋，在权力博弈与爱恨拉扯之中，冲破身份桎梏，携手整肃朝纲守护万民安宁的故事",
     "whyItMatters": "收录原因：进入电视剧榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -1857,7 +1857,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：百度热搜。",
       "排名：电视剧榜第 6 名，热度 7.3万。",
       "具体信息：御廷谣 电视剧。讲述孤女孟廷辉幼年蒙难，以女子之身三元及第踏入朝堂，她与少年帝王英寡彼此相知，二人联手对抗朝堂权臣、粉碎谋反阴谋，在权力博弈与爱恨拉扯之中，冲破身份桎梏，携手整肃朝纲守护万民安宁的故事",
@@ -1873,7 +1873,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "讲述孤女孟廷辉幼年蒙难，以女子之身三元及第踏入朝堂，她与少年帝王英寡彼此相知，二人联手对抗朝堂权臣、粉碎谋反阴谋，在权力博弈与爱恨拉扯之中，冲破身份桎梏，携手整肃朝纲守护万民安宁的故事"
         ],
         "imageUrl": "https://b.bdstatic.com/searchbox/file/cmsuploader/20260806/1786002032153290.jpg",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -1881,23 +1881,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "百度热搜",
         "title": "御廷谣 电视剧",
         "url": "https://baike.baidu.com/item/%E5%BE%A1%E5%BB%B7%E8%B0%A3/64971706?fr=resou",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "百度热搜榜单页",
         "title": "电视剧榜",
         "url": "https://top.baidu.com/board?tab=teleplay",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-电视剧榜-7-E5B08FE88AB320E794B5E8A786E589A7",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-电视剧榜-7-E5B08FE88AB320E794B5E8A786E589A7",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "电视剧榜",
     "titleZh": "小芳 电视剧",
-    "summaryZh": "2026-11-24 百度热搜第 7 名，热度 6.6万。讲述乡村女孩杨小芳与祁小伟相恋意外怀孕，两家人因旧怨彩礼矛盾婚事破裂，面对世俗流言与亲友劝和，小芳拒绝将就成婚，选择独自孕育孩子，扎根家乡创业，挣脱传统偏见活出独立自我的成长故事。",
+    "summaryZh": "2026-11-25 百度热搜第 7 名，热度 6.6万。讲述乡村女孩杨小芳与祁小伟相恋意外怀孕，两家人因旧怨彩礼矛盾婚事破裂，面对世俗流言与亲友劝和，小芳拒绝将就成婚，选择独自孕育孩子，扎根家乡创业，挣脱传统偏见活出独立自我的成长故事。",
     "whyItMatters": "收录原因：进入电视剧榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -1918,7 +1918,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：百度热搜。",
       "排名：电视剧榜第 7 名，热度 6.6万。",
       "具体信息：小芳 电视剧。讲述乡村女孩杨小芳与祁小伟相恋意外怀孕，两家人因旧怨彩礼矛盾婚事破裂，面对世俗流言与亲友劝和，小芳拒绝将就成婚，选择独自孕育孩子，扎根家乡创业，挣脱传统偏见活出独立自我的成长故事。",
@@ -1934,7 +1934,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "讲述乡村女孩杨小芳与祁小伟相恋意外怀孕，两家人因旧怨彩礼矛盾婚事破裂，面对世俗流言与亲友劝和，小芳拒绝将就成婚，选择独自孕育孩子，扎根家乡创业，挣脱传统偏见活出独立自我的成长故事。"
         ],
         "imageUrl": "https://b.bdstatic.com/searchbox/file/cmsuploader/20260806/1786002114265165.jpg",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -1942,23 +1942,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "百度热搜",
         "title": "小芳 电视剧",
         "url": "https://baike.baidu.com/item/%E5%B0%8F%E8%8A%B3/68177670?fr=resou",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "百度热搜榜单页",
         "title": "电视剧榜",
         "url": "https://top.baidu.com/board?tab=teleplay",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-电视剧榜-8-E99B80E9AAA820E794B5E8A786E589A7",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-电视剧榜-8-E99B80E9AAA820E794B5E8A786E589A7",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "电视剧榜",
     "titleZh": "雀骨 电视剧",
-    "summaryZh": "2026-11-24 百度热搜第 8 名，热度 5.6万。讲述身负边关冤案的靖安王世子萧无衣，为复仇布局迎娶精通墨家机关术的太傅之女谢嘉鱼，二人始于契约婚姻，彼此戒备试探，在危机四伏的朝堂争斗里渐生情愫，携手揭开尘封旧案，洗清冤屈并肩守护家国的故事。",
+    "summaryZh": "2026-11-25 百度热搜第 8 名，热度 5.6万。讲述身负边关冤案的靖安王世子萧无衣，为复仇布局迎娶精通墨家机关术的太傅之女谢嘉鱼，二人始于契约婚姻，彼此戒备试探，在危机四伏的朝堂争斗里渐生情愫，携手揭开尘封旧案，洗清冤屈并肩守护家国的故事。",
     "whyItMatters": "收录原因：进入电视剧榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -1979,7 +1979,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：百度热搜。",
       "排名：电视剧榜第 8 名，热度 5.6万。",
       "具体信息：雀骨 电视剧。讲述身负边关冤案的靖安王世子萧无衣，为复仇布局迎娶精通墨家机关术的太傅之女谢嘉鱼，二人始于契约婚姻，彼此戒备试探，在危机四伏的朝堂争斗里渐生情愫，携手揭开尘封旧案，洗清冤屈并肩守护家国的故事。",
@@ -1995,7 +1995,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "讲述身负边关冤案的靖安王世子萧无衣，为复仇布局迎娶精通墨家机关术的太傅之女谢嘉鱼，二人始于契约婚姻，彼此戒备试探，在危机四伏的朝堂争斗里渐生情愫，携手揭开尘封旧案，洗清冤屈并肩守护家国的故事。"
         ],
         "imageUrl": "https://b.bdstatic.com/searchbox/file/cmsuploader/20260806/1786002212836252.jpg",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -2003,23 +2003,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "百度热搜",
         "title": "雀骨 电视剧",
         "url": "https://baike.baidu.com/item/%E9%9B%80%E9%AA%A8/65443922?fr=resou",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "百度热搜榜单页",
         "title": "电视剧榜",
         "url": "https://top.baidu.com/board?tab=teleplay",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-电视剧榜-9-E682ACE6A18820E794B5E8A786E589A7",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-电视剧榜-9-E682ACE6A18820E794B5E8A786E589A7",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "电视剧榜",
     "titleZh": "悬案 电视剧",
-    "summaryZh": "2026-11-24 百度热搜第 9 名，热度 4.5万。讲述九十年代刑侦技术落后的背景下，老刑警施占军与调查记者白朗，面对两起尘封多年的重大积案，靠着走访摸排、深挖卷宗，跨越二十二年坚持不懈追凶，冲破重重阻碍，最终让沉冤真相得以昭雪的故事。",
+    "summaryZh": "2026-11-25 百度热搜第 9 名，热度 4.5万。讲述九十年代刑侦技术落后的背景下，老刑警施占军与调查记者白朗，面对两起尘封多年的重大积案，靠着走访摸排、深挖卷宗，跨越二十二年坚持不懈追凶，冲破重重阻碍，最终让沉冤真相得以昭雪的故事。",
     "whyItMatters": "收录原因：进入电视剧榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -2040,7 +2040,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：百度热搜。",
       "排名：电视剧榜第 9 名，热度 4.5万。",
       "具体信息：悬案 电视剧。讲述九十年代刑侦技术落后的背景下，老刑警施占军与调查记者白朗，面对两起尘封多年的重大积案，靠着走访摸排、深挖卷宗，跨越二十二年坚持不懈追凶，冲破重重阻碍，最终让沉冤真相得以昭雪的故事。",
@@ -2056,7 +2056,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "讲述九十年代刑侦技术落后的背景下，老刑警施占军与调查记者白朗，面对两起尘封多年的重大积案，靠着走访摸排、深挖卷宗，跨越二十二年坚持不懈追凶，冲破重重阻碍，最终让沉冤真相得以昭雪的故事。"
         ],
         "imageUrl": "https://b.bdstatic.com/searchbox/file/cmsuploader/20260806/1786002339317627.jpg",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -2064,23 +2064,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "百度热搜",
         "title": "悬案 电视剧",
         "url": "https://baike.baidu.com/item/%E6%82%AC%E6%A1%88/63715018?fr=resou",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "百度热搜榜单页",
         "title": "电视剧榜",
         "url": "https://top.baidu.com/board?tab=teleplay",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-电视剧榜-10-E4BABAE9B1BC20E794B5E8A786E589A7",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-电视剧榜-10-E4BABAE9B1BC20E794B5E8A786E589A7",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "电视剧榜",
     "titleZh": "人鱼 电视剧",
-    "summaryZh": "2026-11-24 百度热搜第 10 名，热度 4.3万。讲述九十年代小城少女苏琳长期遭受原生家庭忽视与校园霸凌，冲突意外坠入地下暗渠离奇失踪，她于绝境之中顽强求生，意外撞破地下河道连环女尸案的线索，历经磨难挣脱命运枷锁，凭借自身力量完成自我救赎的故事。",
+    "summaryZh": "2026-11-25 百度热搜第 10 名，热度 4.3万。讲述九十年代小城少女苏琳长期遭受原生家庭忽视与校园霸凌，冲突意外坠入地下暗渠离奇失踪，她于绝境之中顽强求生，意外撞破地下河道连环女尸案的线索，历经磨难挣脱命运枷锁，凭借自身力量完成自我救赎的故事。",
     "whyItMatters": "收录原因：进入电视剧榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -2101,7 +2101,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：百度热搜。",
       "排名：电视剧榜第 10 名，热度 4.3万。",
       "具体信息：人鱼 电视剧。讲述九十年代小城少女苏琳长期遭受原生家庭忽视与校园霸凌，冲突意外坠入地下暗渠离奇失踪，她于绝境之中顽强求生，意外撞破地下河道连环女尸案的线索，历经磨难挣脱命运枷锁，凭借自身力量完成自我救赎的故事。",
@@ -2117,7 +2117,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "讲述九十年代小城少女苏琳长期遭受原生家庭忽视与校园霸凌，冲突意外坠入地下暗渠离奇失踪，她于绝境之中顽强求生，意外撞破地下河道连环女尸案的线索，历经磨难挣脱命运枷锁，凭借自身力量完成自我救赎的故事。"
         ],
         "imageUrl": "https://b.bdstatic.com/searchbox/file/cmsuploader/20260806/1786002408174735.jpg",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -2125,23 +2125,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "百度热搜",
         "title": "人鱼 电视剧",
         "url": "https://baike.baidu.com/item/%E4%BA%BA%E9%B1%BC/59177126?fr=resou",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "百度热搜榜单页",
         "title": "电视剧榜",
         "url": "https://top.baidu.com/board?tab=teleplay",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-B站综合热门-1-E38090E781ABE5BDB1E58D81E4B880E5B9B4",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-B站综合热门-1-E3808AE78BA9E3808BE9A696E69B9DPV26E5",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "B站综合热门",
-    "titleZh": "【火影十一年 神临时刻】漩涡鸣人[阳之力]即将登场！",
-    "summaryZh": "2026-11-24 B站综合热门第 1 名，热度 112.5万。火影忍者手游情报君 · 播放 112.5万",
+    "titleZh": "《狩》首曝PV&实机演示丨动作要秀，有狩就行！",
+    "summaryZh": "2026-11-25 B站综合热门第 1 名，热度 135.3万。狩SHOU · 播放 135.3万",
     "whyItMatters": "收录原因：进入B站综合热门前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -2150,59 +2150,59 @@ window.HOT_INTELLIGENCE_ITEMS = [
     "platforms": [
       "B站综合热门",
       "B站",
-      "火影忍者手游情报君"
+      "狩SHOU"
     ],
     "rank": 1,
     "heatScore": 100,
     "importanceScore": 100,
     "confidence": "confirmed",
-    "thumbnailUrl": "http://i1.hdslb.com/bfs/archive/789db43e505d782d398dc15e2c6116c409b158f5.jpg",
+    "thumbnailUrl": "http://i0.hdslb.com/bfs/archive/baf47b743a126f86c9142950e4069ec3c4992c83.jpg",
     "preferenceTags": [
       "B站综合热门",
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：B站综合热门。",
-      "排名：B站综合热门第 1 名，热度 112.5万。",
-      "具体信息：【火影十一年 神临时刻】漩涡鸣人[阳之力]即将登场！。火影忍者手游情报君 · 播放 112.5万",
+      "排名：B站综合热门第 1 名，热度 135.3万。",
+      "具体信息：《狩》首曝PV&实机演示丨动作要秀，有狩就行！。狩SHOU · 播放 135.3万",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "B站综合热门",
-        "title": "【火影十一年 神临时刻】漩涡鸣人[阳之力]即将登场！",
-        "url": "https://www.bilibili.com/video/BV1qYyRz5EdM/",
-        "description": "火影忍者手游情报君 · 播放 112.5万",
+        "title": "《狩》首曝PV&实机演示丨动作要秀，有狩就行！",
+        "url": "https://www.bilibili.com/video/BV1931AzhE1q/",
+        "description": "狩SHOU · 播放 135.3万",
         "paragraphs": [
-          "火影忍者手游情报君 · 播放 112.5万"
+          "狩SHOU · 播放 135.3万"
         ],
-        "imageUrl": "http://i1.hdslb.com/bfs/archive/789db43e505d782d398dc15e2c6116c409b158f5.jpg",
-        "capturedAt": "2026-11-24 08:00"
+        "imageUrl": "http://i0.hdslb.com/bfs/archive/baf47b743a126f86c9142950e4069ec3c4992c83.jpg",
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "B站综合热门",
-        "title": "【火影十一年 神临时刻】漩涡鸣人[阳之力]即将登场！",
-        "url": "https://www.bilibili.com/video/BV1qYyRz5EdM/",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "《狩》首曝PV&实机演示丨动作要秀，有狩就行！",
+        "url": "https://www.bilibili.com/video/BV1931AzhE1q/",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "B站综合热门榜单页",
         "title": "B站综合热门",
         "url": "https://www.bilibili.com/v/popular/all",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-B站综合热门-2-E3808AE8939DE889B2E6989FE58E9FEFBC9A",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-B站综合热门-2-E3808AE5BC82E78EAFE3808BExeE8A792E88",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "B站综合热门",
-    "titleZh": "《蓝色星原：旅谣》涂山小玉PV | 一笺桃花",
-    "summaryZh": "2026-11-24 B站综合热门第 2 名，热度 57.8万。蓝色星原旅谣 · 播放 57.8万",
+    "titleZh": "《异环》Exe角色PV丨追杀计数",
+    "summaryZh": "2026-11-25 B站综合热门第 2 名，热度 48.1万。异环 · 播放 48.1万",
     "whyItMatters": "收录原因：进入B站综合热门前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -2211,59 +2211,425 @@ window.HOT_INTELLIGENCE_ITEMS = [
     "platforms": [
       "B站综合热门",
       "B站",
-      "蓝色星原旅谣"
+      "异环"
     ],
     "rank": 2,
     "heatScore": 97,
     "importanceScore": 97,
     "confidence": "confirmed",
-    "thumbnailUrl": "http://i0.hdslb.com/bfs/archive/507578558f1b39336c3c620275410f15065d6b77.jpg",
+    "thumbnailUrl": "http://i1.hdslb.com/bfs/archive/c558c93769c7a19d3d1c988c998c34bf6080d1e4.jpg",
     "preferenceTags": [
       "B站综合热门",
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：B站综合热门。",
-      "排名：B站综合热门第 2 名，热度 57.8万。",
-      "具体信息：《蓝色星原：旅谣》涂山小玉PV | 一笺桃花。蓝色星原旅谣 · 播放 57.8万",
+      "排名：B站综合热门第 2 名，热度 48.1万。",
+      "具体信息：《异环》Exe角色PV丨追杀计数。异环 · 播放 48.1万",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "B站综合热门",
-        "title": "《蓝色星原：旅谣》涂山小玉PV | 一笺桃花",
-        "url": "https://www.bilibili.com/video/BV1j3yHznECD/",
-        "description": "蓝色星原旅谣 · 播放 57.8万",
+        "title": "《异环》Exe角色PV丨追杀计数",
+        "url": "https://www.bilibili.com/video/BV1wYsq6kEeg/",
+        "description": "异环 · 播放 48.1万",
         "paragraphs": [
-          "蓝色星原旅谣 · 播放 57.8万"
+          "异环 · 播放 48.1万"
         ],
-        "imageUrl": "http://i0.hdslb.com/bfs/archive/507578558f1b39336c3c620275410f15065d6b77.jpg",
-        "capturedAt": "2026-11-24 08:00"
+        "imageUrl": "http://i1.hdslb.com/bfs/archive/c558c93769c7a19d3d1c988c998c34bf6080d1e4.jpg",
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "B站综合热门",
-        "title": "《蓝色星原：旅谣》涂山小玉PV | 一笺桃花",
-        "url": "https://www.bilibili.com/video/BV1j3yHznECD/",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "《异环》Exe角色PV丨追杀计数",
+        "url": "https://www.bilibili.com/video/BV1wYsq6kEeg/",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "B站综合热门榜单页",
         "title": "B站综合热门",
         "url": "https://www.bilibili.com/v/popular/all",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-B站综合热门-3-E3808AE6988EE697A5E696B9E8889FEFBC9A",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-B站综合热门-3-E68891E794A8AIE8BF98E58E9FE4BA86E4BC",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "B站综合热门",
-    "titleZh": "《明日方舟：终末地》干员叙事 [小刻：很新的旅程]",
-    "summaryZh": "2026-11-24 B站综合热门第 3 名，热度 58.0万。明日方舟终末地 · 播放 58.0万",
+    "titleZh": "我用AI还原了传说中的HIM，100名玩家能打赢它吗？",
+    "summaryZh": "2026-11-25 B站综合热门第 3 名，热度 68.4万。幕川北 · 播放 68.4万",
+    "whyItMatters": "收录原因：进入B站综合热门前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "B站综合热门",
+      "B站",
+      "幕川北"
+    ],
+    "rank": 3,
+    "heatScore": 94,
+    "importanceScore": 94,
+    "confidence": "confirmed",
+    "thumbnailUrl": "http://i1.hdslb.com/bfs/archive/fbe728ed5fa5d66ce01c39014639b0962e8b9e59.jpg",
+    "preferenceTags": [
+      "B站综合热门",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：B站综合热门。",
+      "排名：B站综合热门第 3 名，热度 68.4万。",
+      "具体信息：我用AI还原了传说中的HIM，100名玩家能打赢它吗？。幕川北 · 播放 68.4万",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "B站综合热门",
+        "title": "我用AI还原了传说中的HIM，100名玩家能打赢它吗？",
+        "url": "https://www.bilibili.com/video/BV1Hu1FzKEDR/",
+        "description": "幕川北 · 播放 68.4万",
+        "paragraphs": [
+          "幕川北 · 播放 68.4万"
+        ],
+        "imageUrl": "http://i1.hdslb.com/bfs/archive/fbe728ed5fa5d66ce01c39014639b0962e8b9e59.jpg",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "B站综合热门",
+        "title": "我用AI还原了传说中的HIM，100名玩家能打赢它吗？",
+        "url": "https://www.bilibili.com/video/BV1Hu1FzKEDR/",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "B站综合热门榜单页",
+        "title": "B站综合热门",
+        "url": "https://www.bilibili.com/v/popular/all",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-B站综合热门-4-E3808AE7BB9DE58CBAE99BB6E3808BE68CBD",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "B站综合热门",
+    "titleZh": "《绝区零》挽昼角色展示 | 日陨之前",
+    "summaryZh": "2026-11-25 B站综合热门第 4 名，热度 34.6万。绝区零 · 播放 34.6万",
+    "whyItMatters": "收录原因：进入B站综合热门前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "B站综合热门",
+      "B站",
+      "绝区零"
+    ],
+    "rank": 4,
+    "heatScore": 91,
+    "importanceScore": 91,
+    "confidence": "confirmed",
+    "thumbnailUrl": "http://i2.hdslb.com/bfs/archive/71002494ce562c07fa51d2ab20e727c81a746391.jpg",
+    "preferenceTags": [
+      "B站综合热门",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：B站综合热门。",
+      "排名：B站综合热门第 4 名，热度 34.6万。",
+      "具体信息：《绝区零》挽昼角色展示 | 日陨之前。绝区零 · 播放 34.6万",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "B站综合热门",
+        "title": "《绝区零》挽昼角色展示 | 日陨之前",
+        "url": "https://www.bilibili.com/video/BV1esyZz7ExF/",
+        "description": "绝区零 · 播放 34.6万",
+        "paragraphs": [
+          "绝区零 · 播放 34.6万"
+        ],
+        "imageUrl": "http://i2.hdslb.com/bfs/archive/71002494ce562c07fa51d2ab20e727c81a746391.jpg",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "B站综合热门",
+        "title": "《绝区零》挽昼角色展示 | 日陨之前",
+        "url": "https://www.bilibili.com/video/BV1esyZz7ExF/",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "B站综合热门榜单页",
+        "title": "B站综合热门",
+        "url": "https://www.bilibili.com/v/popular/all",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-B站综合热门-5-E38090E4B896E7958CE697A0E794A8E68A80",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "B站综合热门",
+    "titleZh": "【世界无用技能】据说这是德国最烧脑的综艺游戏😅~太抽象了🦆选鸭子选小球比谁滑远~超级策略游戏！",
+    "summaryZh": "2026-11-25 B站综合热门第 5 名，热度 98.9万。-超级小能猫- · 播放 98.9万",
+    "whyItMatters": "收录原因：进入B站综合热门前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "B站综合热门",
+      "B站",
+      "-超级小能猫-"
+    ],
+    "rank": 5,
+    "heatScore": 88,
+    "importanceScore": 88,
+    "confidence": "confirmed",
+    "thumbnailUrl": "http://i2.hdslb.com/bfs/archive/a891263203ddacaed0262bf127b0b163b7bed4c9.jpg",
+    "preferenceTags": [
+      "B站综合热门",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：B站综合热门。",
+      "排名：B站综合热门第 5 名，热度 98.9万。",
+      "具体信息：【世界无用技能】据说这是德国最烧脑的综艺游戏😅~太抽象了🦆选鸭子选小球比谁滑远~超级策略游戏！。-超级小能猫- · 播放 98.9万",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "B站综合热门",
+        "title": "【世界无用技能】据说这是德国最烧脑的综艺游戏😅~太抽象了🦆选鸭子选小球比谁滑远~超级策略游戏！",
+        "url": "https://www.bilibili.com/video/BV1rg1FzvEiP/",
+        "description": "-超级小能猫- · 播放 98.9万",
+        "paragraphs": [
+          "-超级小能猫- · 播放 98.9万"
+        ],
+        "imageUrl": "http://i2.hdslb.com/bfs/archive/a891263203ddacaed0262bf127b0b163b7bed4c9.jpg",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "B站综合热门",
+        "title": "【世界无用技能】据说这是德国最烧脑的综艺游戏😅~太抽象了🦆选鸭子选小球比谁滑远~超级策略游戏！",
+        "url": "https://www.bilibili.com/video/BV1rg1FzvEiP/",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "B站综合热门榜单页",
+        "title": "B站综合热门",
+        "url": "https://www.bilibili.com/v/popular/all",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-B站综合热门-6-E5908CE6A0B7E698AFE6B0B4E69E9CE8858C",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "B站综合热门",
+    "titleZh": "同样是水果腌肉 为啥有人是“国宴” 有人是大型翻车现场？【主播说三农】",
+    "summaryZh": "2026-11-25 B站综合热门第 6 名，热度 172.3万。央视农业 · 播放 172.3万",
+    "whyItMatters": "收录原因：进入B站综合热门前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "B站综合热门",
+      "B站",
+      "央视农业"
+    ],
+    "rank": 6,
+    "heatScore": 85,
+    "importanceScore": 85,
+    "confidence": "confirmed",
+    "thumbnailUrl": "http://i1.hdslb.com/bfs/archive/0ce215b775ce133157ed4aa220ca0d20b2d5f187.jpg",
+    "preferenceTags": [
+      "B站综合热门",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：B站综合热门。",
+      "排名：B站综合热门第 6 名，热度 172.3万。",
+      "具体信息：同样是水果腌肉 为啥有人是“国宴” 有人是大型翻车现场？【主播说三农】。央视农业 · 播放 172.3万",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "B站综合热门",
+        "title": "同样是水果腌肉 为啥有人是“国宴” 有人是大型翻车现场？【主播说三农】",
+        "url": "https://www.bilibili.com/video/BV1cpyXz5ETC/",
+        "description": "央视农业 · 播放 172.3万",
+        "paragraphs": [
+          "央视农业 · 播放 172.3万"
+        ],
+        "imageUrl": "http://i1.hdslb.com/bfs/archive/0ce215b775ce133157ed4aa220ca0d20b2d5f187.jpg",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "B站综合热门",
+        "title": "同样是水果腌肉 为啥有人是“国宴” 有人是大型翻车现场？【主播说三农】",
+        "url": "https://www.bilibili.com/video/BV1cpyXz5ETC/",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "B站综合热门榜单页",
+        "title": "B站综合热门",
+        "url": "https://www.bilibili.com/v/popular/all",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-B站综合热门-7-E88D94E69E9DE79A84E981ADE98187",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "B站综合热门",
+    "titleZh": "荔枝的遭遇",
+    "summaryZh": "2026-11-25 B站综合热门第 7 名，热度 135.3万。猫女U · 播放 135.3万",
+    "whyItMatters": "收录原因：进入B站综合热门前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "B站综合热门",
+      "B站",
+      "猫女U"
+    ],
+    "rank": 7,
+    "heatScore": 82,
+    "importanceScore": 82,
+    "confidence": "confirmed",
+    "thumbnailUrl": "http://i2.hdslb.com/bfs/archive/ffd61336712b72505a1a65de80317b7f3b00d788.jpg",
+    "preferenceTags": [
+      "B站综合热门",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：B站综合热门。",
+      "排名：B站综合热门第 7 名，热度 135.3万。",
+      "具体信息：荔枝的遭遇。猫女U · 播放 135.3万",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "B站综合热门",
+        "title": "荔枝的遭遇",
+        "url": "https://www.bilibili.com/video/BV1BuyHzQEk9/",
+        "description": "猫女U · 播放 135.3万",
+        "paragraphs": [
+          "猫女U · 播放 135.3万"
+        ],
+        "imageUrl": "http://i2.hdslb.com/bfs/archive/ffd61336712b72505a1a65de80317b7f3b00d788.jpg",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "B站综合热门",
+        "title": "荔枝的遭遇",
+        "url": "https://www.bilibili.com/video/BV1BuyHzQEk9/",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "B站综合热门榜单页",
+        "title": "B站综合热门",
+        "url": "https://www.bilibili.com/v/popular/all",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-B站综合热门-8-E68EA8E79086E5B08FE8AFB4E4BD9CE88085",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "B站综合热门",
+    "titleZh": "推理小说作者想剧透大结局，惨遭灭口？原著缺终章，续写意外揭开真相？《大理石厅谋杀案》下",
+    "summaryZh": "2026-11-25 B站综合热门第 8 名，热度 51.7万。小片片说大片 · 播放 51.7万",
+    "whyItMatters": "收录原因：进入B站综合热门前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "B站综合热门",
+      "B站",
+      "小片片说大片"
+    ],
+    "rank": 8,
+    "heatScore": 79,
+    "importanceScore": 79,
+    "confidence": "confirmed",
+    "thumbnailUrl": "http://i2.hdslb.com/bfs/archive/d1e9818a53d484770856849711c28d3e39e51351.jpg",
+    "preferenceTags": [
+      "B站综合热门",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：B站综合热门。",
+      "排名：B站综合热门第 8 名，热度 51.7万。",
+      "具体信息：推理小说作者想剧透大结局，惨遭灭口？原著缺终章，续写意外揭开真相？《大理石厅谋杀案》下。小片片说大片 · 播放 51.7万",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "B站综合热门",
+        "title": "推理小说作者想剧透大结局，惨遭灭口？原著缺终章，续写意外揭开真相？《大理石厅谋杀案》下",
+        "url": "https://www.bilibili.com/video/BV1FeyfzcELe/",
+        "description": "小片片说大片 · 播放 51.7万",
+        "paragraphs": [
+          "小片片说大片 · 播放 51.7万"
+        ],
+        "imageUrl": "http://i2.hdslb.com/bfs/archive/d1e9818a53d484770856849711c28d3e39e51351.jpg",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "B站综合热门",
+        "title": "推理小说作者想剧透大结局，惨遭灭口？原著缺终章，续写意外揭开真相？《大理石厅谋杀案》下",
+        "url": "https://www.bilibili.com/video/BV1FeyfzcELe/",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "B站综合热门榜单页",
+        "title": "B站综合热门",
+        "url": "https://www.bilibili.com/v/popular/all",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-B站综合热门-9-E3808AE6988EE697A5E696B9E8889FEFBC9A",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "B站综合热门",
+    "titleZh": "《明日方舟：终末地》小刻EP - JUST THE START",
+    "summaryZh": "2026-11-25 B站综合热门第 9 名，热度 8.0万。明日方舟终末地 · 播放 8.0万",
     "whyItMatters": "收录原因：进入B站综合热门前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -2274,423 +2640,57 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "B站",
       "明日方舟终末地"
     ],
-    "rank": 3,
-    "heatScore": 94,
-    "importanceScore": 94,
-    "confidence": "confirmed",
-    "thumbnailUrl": "http://i1.hdslb.com/bfs/archive/d7e58eb34ec0f23fdfbca4f2ef59f1d297e6af6c.jpg",
-    "preferenceTags": [
-      "B站综合热门",
-      "平台热榜"
-    ],
-    "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
-      "平台：B站综合热门。",
-      "排名：B站综合热门第 3 名，热度 58.0万。",
-      "具体信息：《明日方舟：终末地》干员叙事 [小刻：很新的旅程]。明日方舟终末地 · 播放 58.0万",
-      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
-    ],
-    "sourceSnapshots": [
-      {
-        "publisher": "B站综合热门",
-        "title": "《明日方舟：终末地》干员叙事 [小刻：很新的旅程]",
-        "url": "https://www.bilibili.com/video/BV1aoyQzwEx9/",
-        "description": "明日方舟终末地 · 播放 58.0万",
-        "paragraphs": [
-          "明日方舟终末地 · 播放 58.0万"
-        ],
-        "imageUrl": "http://i1.hdslb.com/bfs/archive/d7e58eb34ec0f23fdfbca4f2ef59f1d297e6af6c.jpg",
-        "capturedAt": "2026-11-24 08:00"
-      }
-    ],
-    "sources": [
-      {
-        "publisher": "B站综合热门",
-        "title": "《明日方舟：终末地》干员叙事 [小刻：很新的旅程]",
-        "url": "https://www.bilibili.com/video/BV1aoyQzwEx9/",
-        "publishedAt": "2026-11-24 08:00"
-      },
-      {
-        "publisher": "B站综合热门榜单页",
-        "title": "B站综合热门",
-        "url": "https://www.bilibili.com/v/popular/all",
-        "publishedAt": "2026-11-24 08:00"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-24-hot-B站综合热门-4-E38090E7BAAAE5BD95E78987E38091E8939D",
-    "date": "2026-11-24",
-    "channel": "hot_rankings",
-    "section": "B站综合热门",
-    "titleZh": "【纪录片】蓝色星球 第三季 04 极地海洋",
-    "summaryZh": "2026-11-24 B站综合热门第 4 名，热度 36.3万。哔哩哔哩纪录片 · 播放 36.3万",
-    "whyItMatters": "收录原因：进入B站综合热门前列，代表截止本次更新时该平台的高热度内容。",
-    "regions": [
-      "中国"
-    ],
-    "people": [],
-    "platforms": [
-      "B站综合热门",
-      "B站",
-      "哔哩哔哩纪录片"
-    ],
-    "rank": 4,
-    "heatScore": 91,
-    "importanceScore": 91,
-    "confidence": "confirmed",
-    "thumbnailUrl": "http://i1.hdslb.com/bfs/archive/b6e23e932957709ac6d777b906fe07de1c5f77ef.jpg",
-    "preferenceTags": [
-      "B站综合热门",
-      "平台热榜"
-    ],
-    "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
-      "平台：B站综合热门。",
-      "排名：B站综合热门第 4 名，热度 36.3万。",
-      "具体信息：【纪录片】蓝色星球 第三季 04 极地海洋。哔哩哔哩纪录片 · 播放 36.3万",
-      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
-    ],
-    "sourceSnapshots": [
-      {
-        "publisher": "B站综合热门",
-        "title": "【纪录片】蓝色星球 第三季 04 极地海洋",
-        "url": "https://www.bilibili.com/video/BV1qTst6BEN9/",
-        "description": "哔哩哔哩纪录片 · 播放 36.3万",
-        "paragraphs": [
-          "哔哩哔哩纪录片 · 播放 36.3万"
-        ],
-        "imageUrl": "http://i1.hdslb.com/bfs/archive/b6e23e932957709ac6d777b906fe07de1c5f77ef.jpg",
-        "capturedAt": "2026-11-24 08:00"
-      }
-    ],
-    "sources": [
-      {
-        "publisher": "B站综合热门",
-        "title": "【纪录片】蓝色星球 第三季 04 极地海洋",
-        "url": "https://www.bilibili.com/video/BV1qTst6BEN9/",
-        "publishedAt": "2026-11-24 08:00"
-      },
-      {
-        "publisher": "B站综合热门榜单页",
-        "title": "B站综合热门",
-        "url": "https://www.bilibili.com/v/popular/all",
-        "publishedAt": "2026-11-24 08:00"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-24-hot-B站综合热门-5-E4BDA0E4BB8EE69CAAE8A781E8BF87E79A84",
-    "date": "2026-11-24",
-    "channel": "hot_rankings",
-    "section": "B站综合热门",
-    "titleZh": "你从未见过的硬核开箱视频！",
-    "summaryZh": "2026-11-24 B站综合热门第 5 名，热度 71.2万。戴律请回答 · 播放 71.2万",
-    "whyItMatters": "收录原因：进入B站综合热门前列，代表截止本次更新时该平台的高热度内容。",
-    "regions": [
-      "中国"
-    ],
-    "people": [],
-    "platforms": [
-      "B站综合热门",
-      "B站",
-      "戴律请回答"
-    ],
-    "rank": 5,
-    "heatScore": 88,
-    "importanceScore": 88,
-    "confidence": "confirmed",
-    "thumbnailUrl": "http://i1.hdslb.com/bfs/archive/9321928594c25425ed104b897e29191bc898f43a.jpg",
-    "preferenceTags": [
-      "B站综合热门",
-      "平台热榜"
-    ],
-    "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
-      "平台：B站综合热门。",
-      "排名：B站综合热门第 5 名，热度 71.2万。",
-      "具体信息：你从未见过的硬核开箱视频！。戴律请回答 · 播放 71.2万",
-      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
-    ],
-    "sourceSnapshots": [
-      {
-        "publisher": "B站综合热门",
-        "title": "你从未见过的硬核开箱视频！",
-        "url": "https://www.bilibili.com/video/BV1QAypzyE7B/",
-        "description": "戴律请回答 · 播放 71.2万",
-        "paragraphs": [
-          "戴律请回答 · 播放 71.2万"
-        ],
-        "imageUrl": "http://i1.hdslb.com/bfs/archive/9321928594c25425ed104b897e29191bc898f43a.jpg",
-        "capturedAt": "2026-11-24 08:00"
-      }
-    ],
-    "sources": [
-      {
-        "publisher": "B站综合热门",
-        "title": "你从未见过的硬核开箱视频！",
-        "url": "https://www.bilibili.com/video/BV1QAypzyE7B/",
-        "publishedAt": "2026-11-24 08:00"
-      },
-      {
-        "publisher": "B站综合热门榜单页",
-        "title": "B站综合热门",
-        "url": "https://www.bilibili.com/v/popular/all",
-        "publishedAt": "2026-11-24 08:00"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-24-hot-B站综合热门-6-E68891E683B3E59B9EE5AEB6E59083E9A5AD",
-    "date": "2026-11-24",
-    "channel": "hot_rankings",
-    "section": "B站综合热门",
-    "titleZh": "我想回家吃饭（两小时大电影）",
-    "summaryZh": "2026-11-24 B站综合热门第 6 名，热度 171.0万。呖猪猫meme · 播放 171.0万",
-    "whyItMatters": "收录原因：进入B站综合热门前列，代表截止本次更新时该平台的高热度内容。",
-    "regions": [
-      "中国"
-    ],
-    "people": [],
-    "platforms": [
-      "B站综合热门",
-      "B站",
-      "呖猪猫meme"
-    ],
-    "rank": 6,
-    "heatScore": 85,
-    "importanceScore": 85,
-    "confidence": "confirmed",
-    "thumbnailUrl": "http://i0.hdslb.com/bfs/archive/b372095567b8b110c3e3925bb6e3aa1f1fbba018.jpg",
-    "preferenceTags": [
-      "B站综合热门",
-      "平台热榜"
-    ],
-    "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
-      "平台：B站综合热门。",
-      "排名：B站综合热门第 6 名，热度 171.0万。",
-      "具体信息：我想回家吃饭（两小时大电影）。呖猪猫meme · 播放 171.0万",
-      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
-    ],
-    "sourceSnapshots": [
-      {
-        "publisher": "B站综合热门",
-        "title": "我想回家吃饭（两小时大电影）",
-        "url": "https://www.bilibili.com/video/BV1LoyGzZEX8/",
-        "description": "呖猪猫meme · 播放 171.0万",
-        "paragraphs": [
-          "呖猪猫meme · 播放 171.0万"
-        ],
-        "imageUrl": "http://i0.hdslb.com/bfs/archive/b372095567b8b110c3e3925bb6e3aa1f1fbba018.jpg",
-        "capturedAt": "2026-11-24 08:00"
-      }
-    ],
-    "sources": [
-      {
-        "publisher": "B站综合热门",
-        "title": "我想回家吃饭（两小时大电影）",
-        "url": "https://www.bilibili.com/video/BV1LoyGzZEX8/",
-        "publishedAt": "2026-11-24 08:00"
-      },
-      {
-        "publisher": "B站综合热门榜单页",
-        "title": "B站综合热门",
-        "url": "https://www.bilibili.com/v/popular/all",
-        "publishedAt": "2026-11-24 08:00"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-24-hot-B站综合热门-7-E2809CE588ABE4BABAE8BF87E5BE97E5A5BD",
-    "date": "2026-11-24",
-    "channel": "hot_rankings",
-    "section": "B站综合热门",
-    "titleZh": "“别人过得好 你就要扣自己的分吗”",
-    "summaryZh": "2026-11-24 B站综合热门第 7 名，热度 105.5万。毕检索 · 播放 105.5万",
-    "whyItMatters": "收录原因：进入B站综合热门前列，代表截止本次更新时该平台的高热度内容。",
-    "regions": [
-      "中国"
-    ],
-    "people": [],
-    "platforms": [
-      "B站综合热门",
-      "B站",
-      "毕检索"
-    ],
-    "rank": 7,
-    "heatScore": 82,
-    "importanceScore": 82,
-    "confidence": "confirmed",
-    "thumbnailUrl": "http://i0.hdslb.com/bfs/archive/df59bc403e8de88f3003aced1a26486a3699d387.jpg",
-    "preferenceTags": [
-      "B站综合热门",
-      "平台热榜"
-    ],
-    "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
-      "平台：B站综合热门。",
-      "排名：B站综合热门第 7 名，热度 105.5万。",
-      "具体信息：“别人过得好 你就要扣自己的分吗”。毕检索 · 播放 105.5万",
-      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
-    ],
-    "sourceSnapshots": [
-      {
-        "publisher": "B站综合热门",
-        "title": "“别人过得好 你就要扣自己的分吗”",
-        "url": "https://www.bilibili.com/video/BV1oSyJz1EiC/",
-        "description": "毕检索 · 播放 105.5万",
-        "paragraphs": [
-          "毕检索 · 播放 105.5万"
-        ],
-        "imageUrl": "http://i0.hdslb.com/bfs/archive/df59bc403e8de88f3003aced1a26486a3699d387.jpg",
-        "capturedAt": "2026-11-24 08:00"
-      }
-    ],
-    "sources": [
-      {
-        "publisher": "B站综合热门",
-        "title": "“别人过得好 你就要扣自己的分吗”",
-        "url": "https://www.bilibili.com/video/BV1oSyJz1EiC/",
-        "publishedAt": "2026-11-24 08:00"
-      },
-      {
-        "publisher": "B站综合热门榜单页",
-        "title": "B站综合热门",
-        "url": "https://www.bilibili.com/v/popular/all",
-        "publishedAt": "2026-11-24 08:00"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-24-hot-B站综合热门-8-E58D8EE5BCBAE7AD89E4BA86E5AE8BE88081",
-    "date": "2026-11-24",
-    "channel": "hot_rankings",
-    "section": "B站综合热门",
-    "titleZh": "华强等了宋老虎30年",
-    "summaryZh": "2026-11-24 B站综合热门第 8 名，热度 67.9万。新世纪咖啡战士v · 播放 67.9万",
-    "whyItMatters": "收录原因：进入B站综合热门前列，代表截止本次更新时该平台的高热度内容。",
-    "regions": [
-      "中国"
-    ],
-    "people": [],
-    "platforms": [
-      "B站综合热门",
-      "B站",
-      "新世纪咖啡战士v"
-    ],
-    "rank": 8,
-    "heatScore": 79,
-    "importanceScore": 79,
-    "confidence": "confirmed",
-    "thumbnailUrl": "http://i2.hdslb.com/bfs/archive/9e55d8e7e29dec36dfb7027c8b024de5a482cd6f.jpg",
-    "preferenceTags": [
-      "B站综合热门",
-      "平台热榜"
-    ],
-    "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
-      "平台：B站综合热门。",
-      "排名：B站综合热门第 8 名，热度 67.9万。",
-      "具体信息：华强等了宋老虎30年。新世纪咖啡战士v · 播放 67.9万",
-      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
-    ],
-    "sourceSnapshots": [
-      {
-        "publisher": "B站综合热门",
-        "title": "华强等了宋老虎30年",
-        "url": "https://www.bilibili.com/video/BV1SFyDznEAZ/",
-        "description": "新世纪咖啡战士v · 播放 67.9万",
-        "paragraphs": [
-          "新世纪咖啡战士v · 播放 67.9万"
-        ],
-        "imageUrl": "http://i2.hdslb.com/bfs/archive/9e55d8e7e29dec36dfb7027c8b024de5a482cd6f.jpg",
-        "capturedAt": "2026-11-24 08:00"
-      }
-    ],
-    "sources": [
-      {
-        "publisher": "B站综合热门",
-        "title": "华强等了宋老虎30年",
-        "url": "https://www.bilibili.com/video/BV1SFyDznEAZ/",
-        "publishedAt": "2026-11-24 08:00"
-      },
-      {
-        "publisher": "B站综合热门榜单页",
-        "title": "B站综合热门",
-        "url": "https://www.bilibili.com/v/popular/all",
-        "publishedAt": "2026-11-24 08:00"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-24-hot-B站综合热门-9-E6B8B8E6888FE887AAE794B1E5BAA6E5A4AA",
-    "date": "2026-11-24",
-    "channel": "hot_rankings",
-    "section": "B站综合热门",
-    "titleZh": "游戏自由度太高也不是什么好事",
-    "summaryZh": "2026-11-24 B站综合热门第 9 名，热度 156.2万。就叫Re · 播放 156.2万",
-    "whyItMatters": "收录原因：进入B站综合热门前列，代表截止本次更新时该平台的高热度内容。",
-    "regions": [
-      "中国"
-    ],
-    "people": [],
-    "platforms": [
-      "B站综合热门",
-      "B站",
-      "就叫Re"
-    ],
     "rank": 9,
     "heatScore": 76,
     "importanceScore": 76,
     "confidence": "confirmed",
-    "thumbnailUrl": "http://i1.hdslb.com/bfs/archive/b86151c4e5b1b981e835c81874521201d5bd8d9a.jpg",
+    "thumbnailUrl": "http://i1.hdslb.com/bfs/archive/95afedd836af1e5f7bf3f2eeca1a625f8231e3a9.jpg",
     "preferenceTags": [
       "B站综合热门",
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：B站综合热门。",
-      "排名：B站综合热门第 9 名，热度 156.2万。",
-      "具体信息：游戏自由度太高也不是什么好事。就叫Re · 播放 156.2万",
+      "排名：B站综合热门第 9 名，热度 8.0万。",
+      "具体信息：《明日方舟：终末地》小刻EP - JUST THE START。明日方舟终末地 · 播放 8.0万",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "B站综合热门",
-        "title": "游戏自由度太高也不是什么好事",
-        "url": "https://www.bilibili.com/video/BV1NzyHzwEKB/",
-        "description": "就叫Re · 播放 156.2万",
+        "title": "《明日方舟：终末地》小刻EP - JUST THE START",
+        "url": "https://www.bilibili.com/video/BV1YhyzzhEJU/",
+        "description": "明日方舟终末地 · 播放 8.0万",
         "paragraphs": [
-          "就叫Re · 播放 156.2万"
+          "明日方舟终末地 · 播放 8.0万"
         ],
-        "imageUrl": "http://i1.hdslb.com/bfs/archive/b86151c4e5b1b981e835c81874521201d5bd8d9a.jpg",
-        "capturedAt": "2026-11-24 08:00"
+        "imageUrl": "http://i1.hdslb.com/bfs/archive/95afedd836af1e5f7bf3f2eeca1a625f8231e3a9.jpg",
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "B站综合热门",
-        "title": "游戏自由度太高也不是什么好事",
-        "url": "https://www.bilibili.com/video/BV1NzyHzwEKB/",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "《明日方舟：终末地》小刻EP - JUST THE START",
+        "url": "https://www.bilibili.com/video/BV1YhyzzhEJU/",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "B站综合热门榜单页",
         "title": "B站综合热门",
         "url": "https://www.bilibili.com/v/popular/all",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-B站综合热门-10-E38090E8AEB0E5BF86E7A28EE78987E38091",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-B站综合热门-10-153E58886E9929FE8B685E995BFE5A4A7E59",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "B站综合热门",
-    "titleZh": "【记忆碎片】要长脑子了",
-    "summaryZh": "2026-11-24 B站综合热门第 10 名，热度 31.1万。哔哩哔哩电影 · 播放 31.1万",
+    "titleZh": "153分钟超长大合集！【末日来临，我从吃丧尸开始成神！】第1季+第2季完整版【AI全民制作人】",
+    "summaryZh": "2026-11-25 B站综合热门第 10 名，热度 41.9万。饭都还没吃饱 · 播放 41.9万",
     "whyItMatters": "收录原因：进入B站综合热门前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -2699,59 +2699,59 @@ window.HOT_INTELLIGENCE_ITEMS = [
     "platforms": [
       "B站综合热门",
       "B站",
-      "哔哩哔哩电影"
+      "饭都还没吃饱"
     ],
     "rank": 10,
     "heatScore": 73,
     "importanceScore": 73,
     "confidence": "confirmed",
-    "thumbnailUrl": "http://i2.hdslb.com/bfs/archive/61a50c89499d79631d598835984fa860b8a1a367.png",
+    "thumbnailUrl": "http://i2.hdslb.com/bfs/archive/b80ad232ea52e654ee677e8d1ad22e8e1bc77290.jpg",
     "preferenceTags": [
       "B站综合热门",
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：B站综合热门。",
-      "排名：B站综合热门第 10 名，热度 31.1万。",
-      "具体信息：【记忆碎片】要长脑子了。哔哩哔哩电影 · 播放 31.1万",
+      "排名：B站综合热门第 10 名，热度 41.9万。",
+      "具体信息：153分钟超长大合集！【末日来临，我从吃丧尸开始成神！】第1季+第2季完整版【AI全民制作人】。饭都还没吃饱 · 播放 41.9万",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "B站综合热门",
-        "title": "【记忆碎片】要长脑子了",
-        "url": "https://www.bilibili.com/video/BV1JZsi6iEiE/",
-        "description": "哔哩哔哩电影 · 播放 31.1万",
+        "title": "153分钟超长大合集！【末日来临，我从吃丧尸开始成神！】第1季+第2季完整版【AI全民制作人】",
+        "url": "https://www.bilibili.com/video/BV16nyXzyEuQ/",
+        "description": "饭都还没吃饱 · 播放 41.9万",
         "paragraphs": [
-          "哔哩哔哩电影 · 播放 31.1万"
+          "饭都还没吃饱 · 播放 41.9万"
         ],
-        "imageUrl": "http://i2.hdslb.com/bfs/archive/61a50c89499d79631d598835984fa860b8a1a367.png",
-        "capturedAt": "2026-11-24 08:00"
+        "imageUrl": "http://i2.hdslb.com/bfs/archive/b80ad232ea52e654ee677e8d1ad22e8e1bc77290.jpg",
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "B站综合热门",
-        "title": "【记忆碎片】要长脑子了",
-        "url": "https://www.bilibili.com/video/BV1JZsi6iEiE/",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "153分钟超长大合集！【末日来临，我从吃丧尸开始成神！】第1季+第2季完整版【AI全民制作人】",
+        "url": "https://www.bilibili.com/video/BV16nyXzyEuQ/",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "B站综合热门榜单页",
         "title": "B站综合热门",
         "url": "https://www.bilibili.com/v/popular/all",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-B站排行榜-1-E5BD93E68891E794A8AIE7BBADE58699E788",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-B站排行榜-1-E5BD93E68891E794A8AIE7BBADE58699E788",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "B站排行榜",
     "titleZh": "当我用AI续写爱情公寓4关谷悠悠婚礼【AI全民制作人】",
-    "summaryZh": "2026-11-24 B站排行榜第 1 名，热度 519.9万。Nero_闪灵 · 播放 519.9万",
+    "summaryZh": "2026-11-25 B站排行榜第 1 名，热度 458.0万。Nero_闪灵 · 播放 458.0万",
     "whyItMatters": "收录原因：进入B站排行榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -2772,10 +2772,10 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：B站排行榜。",
-      "排名：B站排行榜第 1 名，热度 519.9万。",
-      "具体信息：当我用AI续写爱情公寓4关谷悠悠婚礼【AI全民制作人】。Nero_闪灵 · 播放 519.9万",
+      "排名：B站排行榜第 1 名，热度 458.0万。",
+      "具体信息：当我用AI续写爱情公寓4关谷悠悠婚礼【AI全民制作人】。Nero_闪灵 · 播放 458.0万",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
@@ -2783,12 +2783,12 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "B站排行榜",
         "title": "当我用AI续写爱情公寓4关谷悠悠婚礼【AI全民制作人】",
         "url": "https://www.bilibili.com/video/BV1atse6EEfx/",
-        "description": "Nero_闪灵 · 播放 519.9万",
+        "description": "Nero_闪灵 · 播放 458.0万",
         "paragraphs": [
-          "Nero_闪灵 · 播放 519.9万"
+          "Nero_闪灵 · 播放 458.0万"
         ],
         "imageUrl": "http://i2.hdslb.com/bfs/archive/00f04e06ef048d293285a43c8a901e4ecf30d525.jpg",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -2796,206 +2796,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "B站排行榜",
         "title": "当我用AI续写爱情公寓4关谷悠悠婚礼【AI全民制作人】",
         "url": "https://www.bilibili.com/video/BV1atse6EEfx/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "B站排行榜榜单页",
         "title": "B站排行榜",
         "url": "https://www.bilibili.com/v/popular/rank/all",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-B站排行榜-2-E4BEA0E79B97E78C8EE8BDA6E6898B620E7A",
-    "date": "2026-11-24",
-    "channel": "hot_rankings",
-    "section": "B站排行榜",
-    "titleZh": "侠盗猎车手6 第一集，GTA 6 Part 1",
-    "summaryZh": "2026-11-24 B站排行榜第 2 名，热度 213.4万。鲤鱼Ace · 播放 213.4万",
-    "whyItMatters": "收录原因：进入B站排行榜前列，代表截止本次更新时该平台的高热度内容。",
-    "regions": [
-      "中国"
-    ],
-    "people": [],
-    "platforms": [
-      "B站排行榜",
-      "B站",
-      "鲤鱼Ace"
-    ],
-    "rank": 2,
-    "heatScore": 97,
-    "importanceScore": 97,
-    "confidence": "confirmed",
-    "thumbnailUrl": "http://i0.hdslb.com/bfs/archive/3b2ccd0c53c7aa22db20d4ca592d321b9726126c.jpg",
-    "preferenceTags": [
-      "B站排行榜",
-      "平台热榜"
-    ],
-    "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
-      "平台：B站排行榜。",
-      "排名：B站排行榜第 2 名，热度 213.4万。",
-      "具体信息：侠盗猎车手6 第一集，GTA 6 Part 1。鲤鱼Ace · 播放 213.4万",
-      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
-    ],
-    "sourceSnapshots": [
-      {
-        "publisher": "B站排行榜",
-        "title": "侠盗猎车手6 第一集，GTA 6 Part 1",
-        "url": "https://www.bilibili.com/video/BV1JpyazXEUD/",
-        "description": "鲤鱼Ace · 播放 213.4万",
-        "paragraphs": [
-          "鲤鱼Ace · 播放 213.4万"
-        ],
-        "imageUrl": "http://i0.hdslb.com/bfs/archive/3b2ccd0c53c7aa22db20d4ca592d321b9726126c.jpg",
-        "capturedAt": "2026-11-24 08:00"
-      }
-    ],
-    "sources": [
-      {
-        "publisher": "B站排行榜",
-        "title": "侠盗猎车手6 第一集，GTA 6 Part 1",
-        "url": "https://www.bilibili.com/video/BV1JpyazXEUD/",
-        "publishedAt": "2026-11-24 08:00"
-      },
-      {
-        "publisher": "B站排行榜榜单页",
-        "title": "B站排行榜",
-        "url": "https://www.bilibili.com/v/popular/rank/all",
-        "publishedAt": "2026-11-24 08:00"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-24-hot-B站排行榜-3-E68891E698AFTimEFBC8CE68891E788B9E5A",
-    "date": "2026-11-24",
-    "channel": "hot_rankings",
-    "section": "B站排行榜",
-    "titleZh": "我是Tim，我爹太离谱了…",
-    "summaryZh": "2026-11-24 B站排行榜第 3 名，热度 330.0万。Tim潘子 · 播放 330.0万",
-    "whyItMatters": "收录原因：进入B站排行榜前列，代表截止本次更新时该平台的高热度内容。",
-    "regions": [
-      "中国"
-    ],
-    "people": [],
-    "platforms": [
-      "B站排行榜",
-      "B站",
-      "Tim潘子"
-    ],
-    "rank": 3,
-    "heatScore": 94,
-    "importanceScore": 94,
-    "confidence": "confirmed",
-    "thumbnailUrl": "http://i0.hdslb.com/bfs/archive/b0e17fc1e4d3266f1b4d735c70b8129cbee5f4b8.jpg",
-    "preferenceTags": [
-      "B站排行榜",
-      "平台热榜"
-    ],
-    "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
-      "平台：B站排行榜。",
-      "排名：B站排行榜第 3 名，热度 330.0万。",
-      "具体信息：我是Tim，我爹太离谱了…。Tim潘子 · 播放 330.0万",
-      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
-    ],
-    "sourceSnapshots": [
-      {
-        "publisher": "B站排行榜",
-        "title": "我是Tim，我爹太离谱了…",
-        "url": "https://www.bilibili.com/video/BV1VvyazyEBo/",
-        "description": "Tim潘子 · 播放 330.0万",
-        "paragraphs": [
-          "Tim潘子 · 播放 330.0万"
-        ],
-        "imageUrl": "http://i0.hdslb.com/bfs/archive/b0e17fc1e4d3266f1b4d735c70b8129cbee5f4b8.jpg",
-        "capturedAt": "2026-11-24 08:00"
-      }
-    ],
-    "sources": [
-      {
-        "publisher": "B站排行榜",
-        "title": "我是Tim，我爹太离谱了…",
-        "url": "https://www.bilibili.com/video/BV1VvyazyEBo/",
-        "publishedAt": "2026-11-24 08:00"
-      },
-      {
-        "publisher": "B站排行榜榜单页",
-        "title": "B站排行榜",
-        "url": "https://www.bilibili.com/v/popular/rank/all",
-        "publishedAt": "2026-11-24 08:00"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-24-hot-B站排行榜-4-E5A49AE59BBDE9A286E5AFBCE4BABAE6988E",
-    "date": "2026-11-24",
-    "channel": "hot_rankings",
-    "section": "B站排行榜",
-    "titleZh": "多国领导人明确表态：坚定恪守一个中国原则",
-    "summaryZh": "2026-11-24 B站排行榜第 4 名，热度 204.6万。央视新闻 · 播放 204.6万",
-    "whyItMatters": "收录原因：进入B站排行榜前列，代表截止本次更新时该平台的高热度内容。",
-    "regions": [
-      "中国"
-    ],
-    "people": [],
-    "platforms": [
-      "B站排行榜",
-      "B站",
-      "央视新闻"
-    ],
-    "rank": 4,
-    "heatScore": 91,
-    "importanceScore": 91,
-    "confidence": "confirmed",
-    "thumbnailUrl": "http://i0.hdslb.com/bfs/archive/658a5de1a90b9739d542d96ba301ef55fb703d92.jpg",
-    "preferenceTags": [
-      "B站排行榜",
-      "平台热榜"
-    ],
-    "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
-      "平台：B站排行榜。",
-      "排名：B站排行榜第 4 名，热度 204.6万。",
-      "具体信息：多国领导人明确表态：坚定恪守一个中国原则。央视新闻 · 播放 204.6万",
-      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
-    ],
-    "sourceSnapshots": [
-      {
-        "publisher": "B站排行榜",
-        "title": "多国领导人明确表态：坚定恪守一个中国原则",
-        "url": "https://www.bilibili.com/video/BV1bMyazAEap/",
-        "description": "央视新闻 · 播放 204.6万",
-        "paragraphs": [
-          "央视新闻 · 播放 204.6万"
-        ],
-        "imageUrl": "http://i0.hdslb.com/bfs/archive/658a5de1a90b9739d542d96ba301ef55fb703d92.jpg",
-        "capturedAt": "2026-11-24 08:00"
-      }
-    ],
-    "sources": [
-      {
-        "publisher": "B站排行榜",
-        "title": "多国领导人明确表态：坚定恪守一个中国原则",
-        "url": "https://www.bilibili.com/video/BV1bMyazAEap/",
-        "publishedAt": "2026-11-24 08:00"
-      },
-      {
-        "publisher": "B站排行榜榜单页",
-        "title": "B站排行榜",
-        "url": "https://www.bilibili.com/v/popular/rank/all",
-        "publishedAt": "2026-11-24 08:00"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-24-hot-B站排行榜-5-E88083E585ACE58AA1E59198E5BE88E99ABE",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-B站排行榜-2-E88083E585ACE58AA1E59198E5BE88E99ABE",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "B站排行榜",
     "titleZh": "考公务员很难，但是为人民服务却很容易！",
-    "summaryZh": "2026-11-24 B站排行榜第 5 名，热度 116.2万。小阳yx · 播放 116.2万",
+    "summaryZh": "2026-11-25 B站排行榜第 2 名，热度 147.4万。小阳yx · 播放 147.4万",
     "whyItMatters": "收录原因：进入B站排行榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -3006,9 +2823,9 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "B站",
       "小阳yx"
     ],
-    "rank": 5,
-    "heatScore": 88,
-    "importanceScore": 88,
+    "rank": 2,
+    "heatScore": 97,
+    "importanceScore": 97,
     "confidence": "confirmed",
     "thumbnailUrl": "http://i1.hdslb.com/bfs/archive/a5821a0b1dc004db0699f3362785785db43cf37e.jpg",
     "preferenceTags": [
@@ -3016,10 +2833,10 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：B站排行榜。",
-      "排名：B站排行榜第 5 名，热度 116.2万。",
-      "具体信息：考公务员很难，但是为人民服务却很容易！。小阳yx · 播放 116.2万",
+      "排名：B站排行榜第 2 名，热度 147.4万。",
+      "具体信息：考公务员很难，但是为人民服务却很容易！。小阳yx · 播放 147.4万",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
@@ -3027,12 +2844,12 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "B站排行榜",
         "title": "考公务员很难，但是为人民服务却很容易！",
         "url": "https://www.bilibili.com/video/BV1uyyazBEUA/",
-        "description": "小阳yx · 播放 116.2万",
+        "description": "小阳yx · 播放 147.4万",
         "paragraphs": [
-          "小阳yx · 播放 116.2万"
+          "小阳yx · 播放 147.4万"
         ],
         "imageUrl": "http://i1.hdslb.com/bfs/archive/a5821a0b1dc004db0699f3362785785db43cf37e.jpg",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -3040,23 +2857,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "B站排行榜",
         "title": "考公务员很难，但是为人民服务却很容易！",
         "url": "https://www.bilibili.com/video/BV1uyyazBEUA/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "B站排行榜榜单页",
         "title": "B站排行榜",
         "url": "https://www.bilibili.com/v/popular/rank/all",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-B站排行榜-6-E38090IGNE78BACE5AEB6E38091E3808AE9B",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-B站排行榜-3-E4BDA0E4BB8EE69CAAE8A781E8BF87E79A84",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "B站排行榜",
-    "titleZh": "【IGN独家】《鸣潮：永明的烬焰》实机演示",
-    "summaryZh": "2026-11-24 B站排行榜第 6 名，热度 296.7万。IGN中国 · 播放 296.7万",
+    "titleZh": "你从未见过的硬核开箱视频！",
+    "summaryZh": "2026-11-25 B站排行榜第 3 名，热度 111.4万。戴律请回答 · 播放 111.4万",
     "whyItMatters": "收录原因：进入B站排行榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -3065,59 +2882,303 @@ window.HOT_INTELLIGENCE_ITEMS = [
     "platforms": [
       "B站排行榜",
       "B站",
-      "IGN中国"
+      "戴律请回答"
     ],
-    "rank": 6,
-    "heatScore": 85,
-    "importanceScore": 85,
+    "rank": 3,
+    "heatScore": 94,
+    "importanceScore": 94,
     "confidence": "confirmed",
-    "thumbnailUrl": "http://i2.hdslb.com/bfs/archive/336534bb7ad630e967560852481755847f0e908b.jpg",
+    "thumbnailUrl": "http://i1.hdslb.com/bfs/archive/9321928594c25425ed104b897e29191bc898f43a.jpg",
     "preferenceTags": [
       "B站排行榜",
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：B站排行榜。",
-      "排名：B站排行榜第 6 名，热度 296.7万。",
-      "具体信息：【IGN独家】《鸣潮：永明的烬焰》实机演示。IGN中国 · 播放 296.7万",
+      "排名：B站排行榜第 3 名，热度 111.4万。",
+      "具体信息：你从未见过的硬核开箱视频！。戴律请回答 · 播放 111.4万",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "B站排行榜",
-        "title": "【IGN独家】《鸣潮：永明的烬焰》实机演示",
-        "url": "https://www.bilibili.com/video/BV1jKsq6cEEP/",
-        "description": "IGN中国 · 播放 296.7万",
+        "title": "你从未见过的硬核开箱视频！",
+        "url": "https://www.bilibili.com/video/BV1QAypzyE7B/",
+        "description": "戴律请回答 · 播放 111.4万",
         "paragraphs": [
-          "IGN中国 · 播放 296.7万"
+          "戴律请回答 · 播放 111.4万"
         ],
-        "imageUrl": "http://i2.hdslb.com/bfs/archive/336534bb7ad630e967560852481755847f0e908b.jpg",
-        "capturedAt": "2026-11-24 08:00"
+        "imageUrl": "http://i1.hdslb.com/bfs/archive/9321928594c25425ed104b897e29191bc898f43a.jpg",
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "B站排行榜",
-        "title": "【IGN独家】《鸣潮：永明的烬焰》实机演示",
-        "url": "https://www.bilibili.com/video/BV1jKsq6cEEP/",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "你从未见过的硬核开箱视频！",
+        "url": "https://www.bilibili.com/video/BV1QAypzyE7B/",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "B站排行榜榜单页",
         "title": "B站排行榜",
         "url": "https://www.bilibili.com/v/popular/rank/all",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-B站排行榜-7-E38090E59088E99B86E38091E4BABAE7B1BB",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-B站排行榜-4-E2809CE588ABE4BABAE8BF87E5BE97E5A5BD",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "B站排行榜",
+    "titleZh": "“别人过得好 你就要扣自己的分吗”",
+    "summaryZh": "2026-11-25 B站排行榜第 4 名，热度 289.8万。毕检索 · 播放 289.8万",
+    "whyItMatters": "收录原因：进入B站排行榜前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "B站排行榜",
+      "B站",
+      "毕检索"
+    ],
+    "rank": 4,
+    "heatScore": 91,
+    "importanceScore": 91,
+    "confidence": "confirmed",
+    "thumbnailUrl": "http://i0.hdslb.com/bfs/archive/df59bc403e8de88f3003aced1a26486a3699d387.jpg",
+    "preferenceTags": [
+      "B站排行榜",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：B站排行榜。",
+      "排名：B站排行榜第 4 名，热度 289.8万。",
+      "具体信息：“别人过得好 你就要扣自己的分吗”。毕检索 · 播放 289.8万",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "B站排行榜",
+        "title": "“别人过得好 你就要扣自己的分吗”",
+        "url": "https://www.bilibili.com/video/BV1oSyJz1EiC/",
+        "description": "毕检索 · 播放 289.8万",
+        "paragraphs": [
+          "毕检索 · 播放 289.8万"
+        ],
+        "imageUrl": "http://i0.hdslb.com/bfs/archive/df59bc403e8de88f3003aced1a26486a3699d387.jpg",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "B站排行榜",
+        "title": "“别人过得好 你就要扣自己的分吗”",
+        "url": "https://www.bilibili.com/video/BV1oSyJz1EiC/",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "B站排行榜榜单页",
+        "title": "B站排行榜",
+        "url": "https://www.bilibili.com/v/popular/rank/all",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-B站排行榜-5-E68891E683B3E59B9EE5AEB6E59083E9A5AD",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "B站排行榜",
+    "titleZh": "我想回家吃饭（两小时大电影）",
+    "summaryZh": "2026-11-25 B站排行榜第 5 名，热度 244.9万。呖猪猫meme · 播放 244.9万",
+    "whyItMatters": "收录原因：进入B站排行榜前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "B站排行榜",
+      "B站",
+      "呖猪猫meme"
+    ],
+    "rank": 5,
+    "heatScore": 88,
+    "importanceScore": 88,
+    "confidence": "confirmed",
+    "thumbnailUrl": "http://i0.hdslb.com/bfs/archive/b372095567b8b110c3e3925bb6e3aa1f1fbba018.jpg",
+    "preferenceTags": [
+      "B站排行榜",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：B站排行榜。",
+      "排名：B站排行榜第 5 名，热度 244.9万。",
+      "具体信息：我想回家吃饭（两小时大电影）。呖猪猫meme · 播放 244.9万",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "B站排行榜",
+        "title": "我想回家吃饭（两小时大电影）",
+        "url": "https://www.bilibili.com/video/BV1LoyGzZEX8/",
+        "description": "呖猪猫meme · 播放 244.9万",
+        "paragraphs": [
+          "呖猪猫meme · 播放 244.9万"
+        ],
+        "imageUrl": "http://i0.hdslb.com/bfs/archive/b372095567b8b110c3e3925bb6e3aa1f1fbba018.jpg",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "B站排行榜",
+        "title": "我想回家吃饭（两小时大电影）",
+        "url": "https://www.bilibili.com/video/BV1LoyGzZEX8/",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "B站排行榜榜单页",
+        "title": "B站排行榜",
+        "url": "https://www.bilibili.com/v/popular/rank/all",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-B站排行榜-6-E38090E781ABE5BDB1E58D81E4B880E5B9B4",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "B站排行榜",
+    "titleZh": "【火影十一年 神临时刻】漩涡鸣人[阳之力]即将登场！",
+    "summaryZh": "2026-11-25 B站排行榜第 6 名，热度 337.6万。火影忍者手游情报君 · 播放 337.6万",
+    "whyItMatters": "收录原因：进入B站排行榜前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "B站排行榜",
+      "B站",
+      "火影忍者手游情报君"
+    ],
+    "rank": 6,
+    "heatScore": 85,
+    "importanceScore": 85,
+    "confidence": "confirmed",
+    "thumbnailUrl": "http://i1.hdslb.com/bfs/archive/789db43e505d782d398dc15e2c6116c409b158f5.jpg",
+    "preferenceTags": [
+      "B站排行榜",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：B站排行榜。",
+      "排名：B站排行榜第 6 名，热度 337.6万。",
+      "具体信息：【火影十一年 神临时刻】漩涡鸣人[阳之力]即将登场！。火影忍者手游情报君 · 播放 337.6万",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "B站排行榜",
+        "title": "【火影十一年 神临时刻】漩涡鸣人[阳之力]即将登场！",
+        "url": "https://www.bilibili.com/video/BV1qYyRz5EdM/",
+        "description": "火影忍者手游情报君 · 播放 337.6万",
+        "paragraphs": [
+          "火影忍者手游情报君 · 播放 337.6万"
+        ],
+        "imageUrl": "http://i1.hdslb.com/bfs/archive/789db43e505d782d398dc15e2c6116c409b158f5.jpg",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "B站排行榜",
+        "title": "【火影十一年 神临时刻】漩涡鸣人[阳之力]即将登场！",
+        "url": "https://www.bilibili.com/video/BV1qYyRz5EdM/",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "B站排行榜榜单页",
+        "title": "B站排行榜",
+        "url": "https://www.bilibili.com/v/popular/rank/all",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-B站排行榜-7-E6898EE5A086E4BAA7E58DB520E5908CE7B1",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "B站排行榜",
+    "titleZh": "扎堆产卵 同类相食！蝗虫诡异行为原理被中国科学家破解！【主播说三农】",
+    "summaryZh": "2026-11-25 B站排行榜第 7 名，热度 189.1万。央视农业 · 播放 189.1万",
+    "whyItMatters": "收录原因：进入B站排行榜前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "B站排行榜",
+      "B站",
+      "央视农业"
+    ],
+    "rank": 7,
+    "heatScore": 82,
+    "importanceScore": 82,
+    "confidence": "confirmed",
+    "thumbnailUrl": "http://i1.hdslb.com/bfs/archive/341a263d685600c6dbfc439076c93fbf7945911f.jpg",
+    "preferenceTags": [
+      "B站排行榜",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：B站排行榜。",
+      "排名：B站排行榜第 7 名，热度 189.1万。",
+      "具体信息：扎堆产卵 同类相食！蝗虫诡异行为原理被中国科学家破解！【主播说三农】。央视农业 · 播放 189.1万",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "B站排行榜",
+        "title": "扎堆产卵 同类相食！蝗虫诡异行为原理被中国科学家破解！【主播说三农】",
+        "url": "https://www.bilibili.com/video/BV121yjzQEWf/",
+        "description": "央视农业 · 播放 189.1万",
+        "paragraphs": [
+          "央视农业 · 播放 189.1万"
+        ],
+        "imageUrl": "http://i1.hdslb.com/bfs/archive/341a263d685600c6dbfc439076c93fbf7945911f.jpg",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "B站排行榜",
+        "title": "扎堆产卵 同类相食！蝗虫诡异行为原理被中国科学家破解！【主播说三农】",
+        "url": "https://www.bilibili.com/video/BV121yjzQEWf/",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "B站排行榜榜单页",
+        "title": "B站排行榜",
+        "url": "https://www.bilibili.com/v/popular/rank/all",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-B站排行榜-8-E38090E59088E99B86E38091E4BABAE7B1BB",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "B站排行榜",
     "titleZh": "【合集】人类消失后，深度思考三百年的大肥鱼",
-    "summaryZh": "2026-11-24 B站排行榜第 7 名，热度 140.8万。奶糕兽 · 播放 140.8万",
+    "summaryZh": "2026-11-25 B站排行榜第 8 名，热度 149.0万。奶糕兽 · 播放 149.0万",
     "whyItMatters": "收录原因：进入B站排行榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -3128,9 +3189,9 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "B站",
       "奶糕兽"
     ],
-    "rank": 7,
-    "heatScore": 82,
-    "importanceScore": 82,
+    "rank": 8,
+    "heatScore": 79,
+    "importanceScore": 79,
     "confidence": "confirmed",
     "thumbnailUrl": "http://i0.hdslb.com/bfs/archive/6ff0c5a3aa883e91158f042c737fcb89d659ce51.jpg",
     "preferenceTags": [
@@ -3138,10 +3199,10 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：B站排行榜。",
-      "排名：B站排行榜第 7 名，热度 140.8万。",
-      "具体信息：【合集】人类消失后，深度思考三百年的大肥鱼。奶糕兽 · 播放 140.8万",
+      "排名：B站排行榜第 8 名，热度 149.0万。",
+      "具体信息：【合集】人类消失后，深度思考三百年的大肥鱼。奶糕兽 · 播放 149.0万",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
@@ -3149,12 +3210,12 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "B站排行榜",
         "title": "【合集】人类消失后，深度思考三百年的大肥鱼",
         "url": "https://www.bilibili.com/video/BV1Poyaz8Ep4/",
-        "description": "奶糕兽 · 播放 140.8万",
+        "description": "奶糕兽 · 播放 149.0万",
         "paragraphs": [
-          "奶糕兽 · 播放 140.8万"
+          "奶糕兽 · 播放 149.0万"
         ],
         "imageUrl": "http://i0.hdslb.com/bfs/archive/6ff0c5a3aa883e91158f042c737fcb89d659ce51.jpg",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -3162,23 +3223,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "B站排行榜",
         "title": "【合集】人类消失后，深度思考三百年的大肥鱼",
         "url": "https://www.bilibili.com/video/BV1Poyaz8Ep4/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "B站排行榜榜单页",
         "title": "B站排行榜",
         "url": "https://www.bilibili.com/v/popular/rank/all",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-B站排行榜-8-E3808AE6988EE697A5E696B9E8889FEFBC9A",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-B站排行榜-9-E5A49AE59BBDE9A286E5AFBCE4BABAE6988E",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "B站排行榜",
-    "titleZh": "《明日方舟：终末地》特别映像「基石」",
-    "summaryZh": "2026-11-24 B站排行榜第 8 名，热度 175.3万。明日方舟终末地 · 播放 175.3万",
+    "titleZh": "多国领导人明确表态：坚定恪守一个中国原则",
+    "summaryZh": "2026-11-25 B站排行榜第 9 名，热度 130.4万。央视新闻 · 播放 130.4万",
     "whyItMatters": "收录原因：进入B站排行榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -3187,120 +3248,59 @@ window.HOT_INTELLIGENCE_ITEMS = [
     "platforms": [
       "B站排行榜",
       "B站",
-      "明日方舟终末地"
-    ],
-    "rank": 8,
-    "heatScore": 79,
-    "importanceScore": 79,
-    "confidence": "confirmed",
-    "thumbnailUrl": "http://i1.hdslb.com/bfs/archive/bd5cb516b96b19247e46491b4b457f48a032776b.jpg",
-    "preferenceTags": [
-      "B站排行榜",
-      "平台热榜"
-    ],
-    "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
-      "平台：B站排行榜。",
-      "排名：B站排行榜第 8 名，热度 175.3万。",
-      "具体信息：《明日方舟：终末地》特别映像「基石」。明日方舟终末地 · 播放 175.3万",
-      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
-    ],
-    "sourceSnapshots": [
-      {
-        "publisher": "B站排行榜",
-        "title": "《明日方舟：终末地》特别映像「基石」",
-        "url": "https://www.bilibili.com/video/BV1MMyazPEKy/",
-        "description": "明日方舟终末地 · 播放 175.3万",
-        "paragraphs": [
-          "明日方舟终末地 · 播放 175.3万"
-        ],
-        "imageUrl": "http://i1.hdslb.com/bfs/archive/bd5cb516b96b19247e46491b4b457f48a032776b.jpg",
-        "capturedAt": "2026-11-24 08:00"
-      }
-    ],
-    "sources": [
-      {
-        "publisher": "B站排行榜",
-        "title": "《明日方舟：终末地》特别映像「基石」",
-        "url": "https://www.bilibili.com/video/BV1MMyazPEKy/",
-        "publishedAt": "2026-11-24 08:00"
-      },
-      {
-        "publisher": "B站排行榜榜单页",
-        "title": "B站排行榜",
-        "url": "https://www.bilibili.com/v/popular/rank/all",
-        "publishedAt": "2026-11-24 08:00"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-24-hot-B站排行榜-9-E79C9FE79BB8EFBC8CE58187E698AFE58187",
-    "date": "2026-11-24",
-    "channel": "hot_rankings",
-    "section": "B站排行榜",
-    "titleZh": "真相，假是假了点，但看了不烧心。",
-    "summaryZh": "2026-11-24 B站排行榜第 9 名，热度 246.3万。吟游诗人AT · 播放 246.3万",
-    "whyItMatters": "收录原因：进入B站排行榜前列，代表截止本次更新时该平台的高热度内容。",
-    "regions": [
-      "中国"
-    ],
-    "people": [],
-    "platforms": [
-      "B站排行榜",
-      "B站",
-      "吟游诗人AT"
+      "央视新闻"
     ],
     "rank": 9,
     "heatScore": 76,
     "importanceScore": 76,
     "confidence": "confirmed",
-    "thumbnailUrl": "http://i1.hdslb.com/bfs/archive/48788df171599e422dbdc0dd5a420805ecccf817.jpg",
+    "thumbnailUrl": "http://i0.hdslb.com/bfs/archive/658a5de1a90b9739d542d96ba301ef55fb703d92.jpg",
     "preferenceTags": [
       "B站排行榜",
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：B站排行榜。",
-      "排名：B站排行榜第 9 名，热度 246.3万。",
-      "具体信息：真相，假是假了点，但看了不烧心。。吟游诗人AT · 播放 246.3万",
+      "排名：B站排行榜第 9 名，热度 130.4万。",
+      "具体信息：多国领导人明确表态：坚定恪守一个中国原则。央视新闻 · 播放 130.4万",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "B站排行榜",
-        "title": "真相，假是假了点，但看了不烧心。",
-        "url": "https://www.bilibili.com/video/BV1tdypzgEx2/",
-        "description": "吟游诗人AT · 播放 246.3万",
+        "title": "多国领导人明确表态：坚定恪守一个中国原则",
+        "url": "https://www.bilibili.com/video/BV1bMyazAEap/",
+        "description": "央视新闻 · 播放 130.4万",
         "paragraphs": [
-          "吟游诗人AT · 播放 246.3万"
+          "央视新闻 · 播放 130.4万"
         ],
-        "imageUrl": "http://i1.hdslb.com/bfs/archive/48788df171599e422dbdc0dd5a420805ecccf817.jpg",
-        "capturedAt": "2026-11-24 08:00"
+        "imageUrl": "http://i0.hdslb.com/bfs/archive/658a5de1a90b9739d542d96ba301ef55fb703d92.jpg",
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "B站排行榜",
-        "title": "真相，假是假了点，但看了不烧心。",
-        "url": "https://www.bilibili.com/video/BV1tdypzgEx2/",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "多国领导人明确表态：坚定恪守一个中国原则",
+        "url": "https://www.bilibili.com/video/BV1bMyazAEap/",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "B站排行榜榜单页",
         "title": "B站排行榜",
         "url": "https://www.bilibili.com/v/popular/rank/all",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-B站排行榜-10-E3808AE78CABE5AF8CE8B4B520E78B97E4B8",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-B站排行榜-10-E68891E4BBACE68890E4B8BAE88BB1E99B84",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "B站排行榜",
-    "titleZh": "《猫富贵 狗不让》",
-    "summaryZh": "2026-11-24 B站排行榜第 10 名，热度 418.5万。IPx的粉红豹 · 播放 418.5万",
+    "titleZh": "我们成为英雄，哪怕只有一天",
+    "summaryZh": "2026-11-25 B站排行榜第 10 名，热度 160.3万。怪东西StrangeStuff · 播放 160.3万",
     "whyItMatters": "收录原因：进入B站排行榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -3309,59 +3309,669 @@ window.HOT_INTELLIGENCE_ITEMS = [
     "platforms": [
       "B站排行榜",
       "B站",
-      "IPx的粉红豹"
+      "怪东西StrangeStuff"
     ],
     "rank": 10,
     "heatScore": 73,
     "importanceScore": 73,
     "confidence": "confirmed",
-    "thumbnailUrl": "http://i0.hdslb.com/bfs/archive/eee984a8362d17685909d21cd946316b0bf64643.jpg",
+    "thumbnailUrl": "http://i2.hdslb.com/bfs/archive/08eb985725c9b60b71860e60e9c38aa760cedd30.jpg",
     "preferenceTags": [
       "B站排行榜",
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：B站排行榜。",
-      "排名：B站排行榜第 10 名，热度 418.5万。",
-      "具体信息：《猫富贵 狗不让》。IPx的粉红豹 · 播放 418.5万",
+      "排名：B站排行榜第 10 名，热度 160.3万。",
+      "具体信息：我们成为英雄，哪怕只有一天。怪东西StrangeStuff · 播放 160.3万",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "B站排行榜",
-        "title": "《猫富贵 狗不让》",
-        "url": "https://www.bilibili.com/video/BV1rhyszPE6p/",
-        "description": "IPx的粉红豹 · 播放 418.5万",
+        "title": "我们成为英雄，哪怕只有一天",
+        "url": "https://www.bilibili.com/video/BV1ioyGzZET8/",
+        "description": "怪东西StrangeStuff · 播放 160.3万",
         "paragraphs": [
-          "IPx的粉红豹 · 播放 418.5万"
+          "怪东西StrangeStuff · 播放 160.3万"
         ],
-        "imageUrl": "http://i0.hdslb.com/bfs/archive/eee984a8362d17685909d21cd946316b0bf64643.jpg",
-        "capturedAt": "2026-11-24 08:00"
+        "imageUrl": "http://i2.hdslb.com/bfs/archive/08eb985725c9b60b71860e60e9c38aa760cedd30.jpg",
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "B站排行榜",
-        "title": "《猫富贵 狗不让》",
-        "url": "https://www.bilibili.com/video/BV1rhyszPE6p/",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "我们成为英雄，哪怕只有一天",
+        "url": "https://www.bilibili.com/video/BV1ioyGzZET8/",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "B站排行榜榜单页",
         "title": "B站排行榜",
         "url": "https://www.bilibili.com/v/popular/rank/all",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-知乎热榜-1-E68782E8BDA6E5B89DE59B9EE5BA94E6B58B",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-豆瓣实时讨论-1-E4BC9AE5819AE9A5ADE698AFE4B880E9A1B9",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "豆瓣实时讨论",
+    "titleZh": "会做饭是一项最实用的技能，有条件的话大家要学会做饭",
+    "summaryZh": "2026-11-25 豆瓣第 1 名。豆瓣小组实时热门讨论",
+    "whyItMatters": "收录原因：进入豆瓣实时讨论前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "豆瓣",
+      "豆瓣",
+      "讨论"
+    ],
+    "rank": 1,
+    "heatScore": 100,
+    "importanceScore": 100,
+    "confidence": "confirmed",
+    "thumbnailUrl": "",
+    "preferenceTags": [
+      "豆瓣实时讨论",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：豆瓣。",
+      "排名：豆瓣实时讨论第 1 名。",
+      "具体信息：会做饭是一项最实用的技能，有条件的话大家要学会做饭。豆瓣小组实时热门讨论",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "豆瓣",
+        "title": "会做饭是一项最实用的技能，有条件的话大家要学会做饭",
+        "url": "https://www.douban.com/group/topic/506604844/?_spm_id=MjAwNjA5Mjg0",
+        "description": "豆瓣小组实时热门讨论",
+        "paragraphs": [
+          "豆瓣小组实时热门讨论"
+        ],
+        "imageUrl": "",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "豆瓣",
+        "title": "会做饭是一项最实用的技能，有条件的话大家要学会做饭",
+        "url": "https://www.douban.com/group/topic/506604844/?_spm_id=MjAwNjA5Mjg0",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "豆瓣榜单页",
+        "title": "豆瓣实时讨论",
+        "url": "https://www.douban.com/group/explore",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-豆瓣实时讨论-2-E99D9EE6B4B2E5A5B3E4BD9CE5AEB6E4BD9C",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "豆瓣实时讨论",
+    "titleZh": "非洲女作家作品推荐",
+    "summaryZh": "2026-11-25 豆瓣第 2 名。豆瓣小组实时热门讨论",
+    "whyItMatters": "收录原因：进入豆瓣实时讨论前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "豆瓣",
+      "豆瓣",
+      "讨论"
+    ],
+    "rank": 2,
+    "heatScore": 97,
+    "importanceScore": 97,
+    "confidence": "confirmed",
+    "thumbnailUrl": "",
+    "preferenceTags": [
+      "豆瓣实时讨论",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：豆瓣。",
+      "排名：豆瓣实时讨论第 2 名。",
+      "具体信息：非洲女作家作品推荐。豆瓣小组实时热门讨论",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "豆瓣",
+        "title": "非洲女作家作品推荐",
+        "url": "https://www.douban.com/group/topic/506668523/?_spm_id=MjMwODA3ODE0",
+        "description": "豆瓣小组实时热门讨论",
+        "paragraphs": [
+          "豆瓣小组实时热门讨论"
+        ],
+        "imageUrl": "",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "豆瓣",
+        "title": "非洲女作家作品推荐",
+        "url": "https://www.douban.com/group/topic/506668523/?_spm_id=MjMwODA3ODE0",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "豆瓣榜单页",
+        "title": "豆瓣实时讨论",
+        "url": "https://www.douban.com/group/explore",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-豆瓣实时讨论-3-E58886E4BAABE4B880E4B88BE68891E69785",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "豆瓣实时讨论",
+    "titleZh": "分享一下我旅行花费低的方法",
+    "summaryZh": "2026-11-25 豆瓣第 3 名。豆瓣小组实时热门讨论",
+    "whyItMatters": "收录原因：进入豆瓣实时讨论前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "豆瓣",
+      "豆瓣",
+      "讨论"
+    ],
+    "rank": 3,
+    "heatScore": 94,
+    "importanceScore": 94,
+    "confidence": "confirmed",
+    "thumbnailUrl": "",
+    "preferenceTags": [
+      "豆瓣实时讨论",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：豆瓣。",
+      "排名：豆瓣实时讨论第 3 名。",
+      "具体信息：分享一下我旅行花费低的方法。豆瓣小组实时热门讨论",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "豆瓣",
+        "title": "分享一下我旅行花费低的方法",
+        "url": "https://www.douban.com/group/topic/506663257/?_spm_id=MTkwNzExODAx",
+        "description": "豆瓣小组实时热门讨论",
+        "paragraphs": [
+          "豆瓣小组实时热门讨论"
+        ],
+        "imageUrl": "",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "豆瓣",
+        "title": "分享一下我旅行花费低的方法",
+        "url": "https://www.douban.com/group/topic/506663257/?_spm_id=MTkwNzExODAx",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "豆瓣榜单页",
+        "title": "豆瓣实时讨论",
+        "url": "https://www.douban.com/group/explore",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-豆瓣实时讨论-4-E6B2A1E69C89E6A182E88AB1E79A84E7A78B",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "豆瓣实时讨论",
+    "titleZh": "没有桂花的秋天是不完整的～把桂花烤进曲奇里，融进奶茶里，藏在书页里",
+    "summaryZh": "2026-11-25 豆瓣第 4 名。豆瓣小组实时热门讨论",
+    "whyItMatters": "收录原因：进入豆瓣实时讨论前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "豆瓣",
+      "豆瓣",
+      "讨论"
+    ],
+    "rank": 4,
+    "heatScore": 91,
+    "importanceScore": 91,
+    "confidence": "confirmed",
+    "thumbnailUrl": "",
+    "preferenceTags": [
+      "豆瓣实时讨论",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：豆瓣。",
+      "排名：豆瓣实时讨论第 4 名。",
+      "具体信息：没有桂花的秋天是不完整的～把桂花烤进曲奇里，融进奶茶里，藏在书页里。豆瓣小组实时热门讨论",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "豆瓣",
+        "title": "没有桂花的秋天是不完整的～把桂花烤进曲奇里，融进奶茶里，藏在书页里",
+        "url": "https://www.douban.com/group/topic/506389285/?_spm_id=MjY2MjA5NjQx",
+        "description": "豆瓣小组实时热门讨论",
+        "paragraphs": [
+          "豆瓣小组实时热门讨论"
+        ],
+        "imageUrl": "",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "豆瓣",
+        "title": "没有桂花的秋天是不完整的～把桂花烤进曲奇里，融进奶茶里，藏在书页里",
+        "url": "https://www.douban.com/group/topic/506389285/?_spm_id=MjY2MjA5NjQx",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "豆瓣榜单页",
+        "title": "豆瓣实时讨论",
+        "url": "https://www.douban.com/group/explore",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-豆瓣实时讨论-5-E69093E6BEA1E5A4A7E5A7A8E5AEB3E68891",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "豆瓣实时讨论",
+    "titleZh": "搓澡大姨害我当了两周日本人",
+    "summaryZh": "2026-11-25 豆瓣第 5 名。豆瓣小组实时热门讨论",
+    "whyItMatters": "收录原因：进入豆瓣实时讨论前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "豆瓣",
+      "豆瓣",
+      "讨论"
+    ],
+    "rank": 5,
+    "heatScore": 88,
+    "importanceScore": 88,
+    "confidence": "confirmed",
+    "thumbnailUrl": "",
+    "preferenceTags": [
+      "豆瓣实时讨论",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：豆瓣。",
+      "排名：豆瓣实时讨论第 5 名。",
+      "具体信息：搓澡大姨害我当了两周日本人。豆瓣小组实时热门讨论",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "豆瓣",
+        "title": "搓澡大姨害我当了两周日本人",
+        "url": "https://www.douban.com/group/topic/506551532/?_spm_id=ODk5OTkzMDQ",
+        "description": "豆瓣小组实时热门讨论",
+        "paragraphs": [
+          "豆瓣小组实时热门讨论"
+        ],
+        "imageUrl": "",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "豆瓣",
+        "title": "搓澡大姨害我当了两周日本人",
+        "url": "https://www.douban.com/group/topic/506551532/?_spm_id=ODk5OTkzMDQ",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "豆瓣榜单页",
+        "title": "豆瓣实时讨论",
+        "url": "https://www.douban.com/group/explore",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-豆瓣实时讨论-6-E5868DE68EA8E88D90E587A0E69CACE5AFB9",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "豆瓣实时讨论",
+    "titleZh": "再推荐几本对大部分人都实用的、提升技能、避坑的书",
+    "summaryZh": "2026-11-25 豆瓣第 6 名。豆瓣小组实时热门讨论",
+    "whyItMatters": "收录原因：进入豆瓣实时讨论前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "豆瓣",
+      "豆瓣",
+      "讨论"
+    ],
+    "rank": 6,
+    "heatScore": 85,
+    "importanceScore": 85,
+    "confidence": "confirmed",
+    "thumbnailUrl": "",
+    "preferenceTags": [
+      "豆瓣实时讨论",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：豆瓣。",
+      "排名：豆瓣实时讨论第 6 名。",
+      "具体信息：再推荐几本对大部分人都实用的、提升技能、避坑的书。豆瓣小组实时热门讨论",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "豆瓣",
+        "title": "再推荐几本对大部分人都实用的、提升技能、避坑的书",
+        "url": "https://www.douban.com/group/topic/506383382/?_spm_id=ODExMjQ2OTM",
+        "description": "豆瓣小组实时热门讨论",
+        "paragraphs": [
+          "豆瓣小组实时热门讨论"
+        ],
+        "imageUrl": "",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "豆瓣",
+        "title": "再推荐几本对大部分人都实用的、提升技能、避坑的书",
+        "url": "https://www.douban.com/group/topic/506383382/?_spm_id=ODExMjQ2OTM",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "豆瓣榜单页",
+        "title": "豆瓣实时讨论",
+        "url": "https://www.douban.com/group/explore",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-豆瓣实时讨论-7-E5B7B4E4B89CE4B89CE780BCEFBC88E59B9B",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "豆瓣实时讨论",
+    "titleZh": "巴东东瀼（四声rang)口镇:长江沿岸一个种满柑橘，五颜六色，山明水秀的乡镇",
+    "summaryZh": "2026-11-25 豆瓣第 7 名。豆瓣小组实时热门讨论",
+    "whyItMatters": "收录原因：进入豆瓣实时讨论前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "豆瓣",
+      "豆瓣",
+      "讨论"
+    ],
+    "rank": 7,
+    "heatScore": 82,
+    "importanceScore": 82,
+    "confidence": "confirmed",
+    "thumbnailUrl": "",
+    "preferenceTags": [
+      "豆瓣实时讨论",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：豆瓣。",
+      "排名：豆瓣实时讨论第 7 名。",
+      "具体信息：巴东东瀼（四声rang)口镇:长江沿岸一个种满柑橘，五颜六色，山明水秀的乡镇。豆瓣小组实时热门讨论",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "豆瓣",
+        "title": "巴东东瀼（四声rang)口镇:长江沿岸一个种满柑橘，五颜六色，山明水秀的乡镇",
+        "url": "https://www.douban.com/group/topic/506267390/?_spm_id=MjQ2MzA0OTY5",
+        "description": "豆瓣小组实时热门讨论",
+        "paragraphs": [
+          "豆瓣小组实时热门讨论"
+        ],
+        "imageUrl": "",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "豆瓣",
+        "title": "巴东东瀼（四声rang)口镇:长江沿岸一个种满柑橘，五颜六色，山明水秀的乡镇",
+        "url": "https://www.douban.com/group/topic/506267390/?_spm_id=MjQ2MzA0OTY5",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "豆瓣榜单页",
+        "title": "豆瓣实时讨论",
+        "url": "https://www.douban.com/group/explore",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-豆瓣实时讨论-8-E8B081E68782E8BF99E4B880E5B995EFBC81",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "豆瓣实时讨论",
+    "titleZh": "谁懂这一幕！难道这就是光在作画吗？",
+    "summaryZh": "2026-11-25 豆瓣第 8 名。豆瓣小组实时热门讨论",
+    "whyItMatters": "收录原因：进入豆瓣实时讨论前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "豆瓣",
+      "豆瓣",
+      "讨论"
+    ],
+    "rank": 8,
+    "heatScore": 79,
+    "importanceScore": 79,
+    "confidence": "confirmed",
+    "thumbnailUrl": "",
+    "preferenceTags": [
+      "豆瓣实时讨论",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：豆瓣。",
+      "排名：豆瓣实时讨论第 8 名。",
+      "具体信息：谁懂这一幕！难道这就是光在作画吗？。豆瓣小组实时热门讨论",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "豆瓣",
+        "title": "谁懂这一幕！难道这就是光在作画吗？",
+        "url": "https://www.douban.com/group/topic/506341158/?_spm_id=Nzc5MDgxOTA",
+        "description": "豆瓣小组实时热门讨论",
+        "paragraphs": [
+          "豆瓣小组实时热门讨论"
+        ],
+        "imageUrl": "",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "豆瓣",
+        "title": "谁懂这一幕！难道这就是光在作画吗？",
+        "url": "https://www.douban.com/group/topic/506341158/?_spm_id=Nzc5MDgxOTA",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "豆瓣榜单页",
+        "title": "豆瓣实时讨论",
+        "url": "https://www.douban.com/group/explore",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-豆瓣实时讨论-9-E69C89E5A688E79A84E5ADA9E5AD90E5838F",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "豆瓣实时讨论",
+    "titleZh": "有妈的孩子像个宝",
+    "summaryZh": "2026-11-25 豆瓣第 9 名。豆瓣小组实时热门讨论",
+    "whyItMatters": "收录原因：进入豆瓣实时讨论前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "豆瓣",
+      "豆瓣",
+      "讨论"
+    ],
+    "rank": 9,
+    "heatScore": 76,
+    "importanceScore": 76,
+    "confidence": "confirmed",
+    "thumbnailUrl": "",
+    "preferenceTags": [
+      "豆瓣实时讨论",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：豆瓣。",
+      "排名：豆瓣实时讨论第 9 名。",
+      "具体信息：有妈的孩子像个宝。豆瓣小组实时热门讨论",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "豆瓣",
+        "title": "有妈的孩子像个宝",
+        "url": "https://www.douban.com/group/topic/506428593/?_spm_id=MzM4OTExMg",
+        "description": "豆瓣小组实时热门讨论",
+        "paragraphs": [
+          "豆瓣小组实时热门讨论"
+        ],
+        "imageUrl": "",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "豆瓣",
+        "title": "有妈的孩子像个宝",
+        "url": "https://www.douban.com/group/topic/506428593/?_spm_id=MzM4OTExMg",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "豆瓣榜单页",
+        "title": "豆瓣实时讨论",
+        "url": "https://www.douban.com/group/explore",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-豆瓣实时讨论-10-E5889DE586ACE697B6E88A82E58585E6BBA1",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "豆瓣实时讨论",
+    "titleZh": "初冬时节充满生命力的小家",
+    "summaryZh": "2026-11-25 豆瓣第 10 名。豆瓣小组实时热门讨论",
+    "whyItMatters": "收录原因：进入豆瓣实时讨论前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "豆瓣",
+      "豆瓣",
+      "讨论"
+    ],
+    "rank": 10,
+    "heatScore": 73,
+    "importanceScore": 73,
+    "confidence": "confirmed",
+    "thumbnailUrl": "",
+    "preferenceTags": [
+      "豆瓣实时讨论",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：豆瓣。",
+      "排名：豆瓣实时讨论第 10 名。",
+      "具体信息：初冬时节充满生命力的小家。豆瓣小组实时热门讨论",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "豆瓣",
+        "title": "初冬时节充满生命力的小家",
+        "url": "https://www.douban.com/group/topic/506450587/?_spm_id=MTgxMDQwMDQ5",
+        "description": "豆瓣小组实时热门讨论",
+        "paragraphs": [
+          "豆瓣小组实时热门讨论"
+        ],
+        "imageUrl": "",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "豆瓣",
+        "title": "初冬时节充满生命力的小家",
+        "url": "https://www.douban.com/group/topic/506450587/?_spm_id=MTgxMDQwMDQ5",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "豆瓣榜单页",
+        "title": "豆瓣实时讨论",
+        "url": "https://www.douban.com/group/explore",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-知乎热榜-1-E68782E8BDA6E5B89DE59B9EE5BA94E6B58B",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "知乎热榜",
     "titleZh": "懂车帝回应测试内容大调整，称不再开放对比类内容等信息失实，具体是怎么回事实际有哪些调整",
-    "summaryZh": "2026-11-24 摸摸鱼 · 知乎热榜第 1 名，热度 909.0万。知乎热榜 · 909 万",
+    "summaryZh": "2026-11-25 摸摸鱼 · 知乎热榜第 1 名，热度 909.0万。知乎热榜 · 909 万",
     "whyItMatters": "收录原因：进入知乎热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -3382,7 +3992,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 知乎热榜。",
       "排名：知乎热榜第 1 名，热度 909.0万。",
       "具体信息：懂车帝回应测试内容大调整，称不再开放对比类内容等信息失实，具体是怎么回事实际有哪些调整。知乎热榜 · 909 万",
@@ -3398,7 +4008,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "知乎热榜 · 909 万"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -3406,23 +4016,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "摸摸鱼 · 知乎热榜",
         "title": "懂车帝回应测试内容大调整，称不再开放对比类内容等信息失实，具体是怎么回事实际有哪些调整",
         "url": "https://www.zhihu.com/question/2108257367678613356",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 知乎热榜榜单页",
         "title": "知乎热榜",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-知乎热榜-2-E5B9BCE584BFE59BADE8A681E68B9BE4B8A4",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-知乎热榜-2-E5B9BCE584BFE59BADE8A681E68B9BE4B8A4",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "知乎热榜",
     "titleZh": "幼儿园要招两岁孩子了，新政策支持幼儿园改造扩建，举办两至三岁幼儿的托班，该举措对家长和孩子有哪些好处",
-    "summaryZh": "2026-11-24 摸摸鱼 · 知乎热榜第 2 名，热度 452.0万。知乎热榜 · 452 万",
+    "summaryZh": "2026-11-25 摸摸鱼 · 知乎热榜第 2 名，热度 452.0万。知乎热榜 · 452 万",
     "whyItMatters": "收录原因：进入知乎热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -3443,7 +4053,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 知乎热榜。",
       "排名：知乎热榜第 2 名，热度 452.0万。",
       "具体信息：幼儿园要招两岁孩子了，新政策支持幼儿园改造扩建，举办两至三岁幼儿的托班，该举措对家长和孩子有哪些好处。知乎热榜 · 452 万",
@@ -3459,7 +4069,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "知乎热榜 · 452 万"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -3467,23 +4077,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "摸摸鱼 · 知乎热榜",
         "title": "幼儿园要招两岁孩子了，新政策支持幼儿园改造扩建，举办两至三岁幼儿的托班，该举措对家长和孩子有哪些好处",
         "url": "https://www.zhihu.com/question/2108198291775165166",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 知乎热榜榜单页",
         "title": "知乎热榜",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-知乎热榜-3-E7BE8EE882A1E99B86E4BD93E5A4A7E5B985",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-知乎热榜-3-E7BE8EE882A1E99B86E4BD93E5A4A7E5B985",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "知乎热榜",
     "titleZh": "美股集体大幅收高，英伟达暴涨超 31%，单日市值大增 9500 亿美元创全球纪录，如何理解行情能持续多久",
-    "summaryZh": "2026-11-24 摸摸鱼 · 知乎热榜第 3 名，热度 375.0万。知乎热榜 · 375 万",
+    "summaryZh": "2026-11-25 摸摸鱼 · 知乎热榜第 3 名，热度 375.0万。知乎热榜 · 375 万",
     "whyItMatters": "收录原因：进入知乎热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -3504,7 +4114,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 知乎热榜。",
       "排名：知乎热榜第 3 名，热度 375.0万。",
       "具体信息：美股集体大幅收高，英伟达暴涨超 31%，单日市值大增 9500 亿美元创全球纪录，如何理解行情能持续多久。知乎热榜 · 375 万",
@@ -3520,7 +4130,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "知乎热榜 · 375 万"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -3528,23 +4138,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "摸摸鱼 · 知乎热榜",
         "title": "美股集体大幅收高，英伟达暴涨超 31%，单日市值大增 9500 亿美元创全球纪录，如何理解行情能持续多久",
         "url": "https://www.zhihu.com/question/2108463757307240853",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 知乎热榜榜单页",
         "title": "知乎热榜",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-知乎热榜-4-U1720E4B896E7958CE69DAFE5B08FE7BB84E",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-知乎热榜-4-U1720E4B896E7958CE69DAFE5B08FE7BB84E",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "知乎热榜",
     "titleZh": "U17 世界杯小组赛中国 U17 男足 vs 摩洛哥，怎样评价本场比赛",
-    "summaryZh": "2026-11-24 摸摸鱼 · 知乎热榜第 4 名，热度 249.0万。知乎热榜 · 249 万",
+    "summaryZh": "2026-11-25 摸摸鱼 · 知乎热榜第 4 名，热度 249.0万。知乎热榜 · 249 万",
     "whyItMatters": "收录原因：进入知乎热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -3565,7 +4175,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 知乎热榜。",
       "排名：知乎热榜第 4 名，热度 249.0万。",
       "具体信息：U17 世界杯小组赛中国 U17 男足 vs 摩洛哥，怎样评价本场比赛。知乎热榜 · 249 万",
@@ -3581,7 +4191,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "知乎热榜 · 249 万"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -3589,23 +4199,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "摸摸鱼 · 知乎热榜",
         "title": "U17 世界杯小组赛中国 U17 男足 vs 摩洛哥，怎样评价本场比赛",
         "url": "https://www.zhihu.com/question/2108346189238067728",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 知乎热榜榜单页",
         "title": "知乎热榜",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-知乎热榜-5-E6B798E882A1E590A7E4B8A4E5B18AE586A0",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-知乎热榜-5-E6B798E882A1E590A7E4B8A4E5B18AE586A0",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "知乎热榜",
     "titleZh": "淘股吧两届冠军仅 5 个月就从 1541 万亏到 74 万，最后宣告破产，一代炒股冠军的陨落带给投资者哪些反思",
-    "summaryZh": "2026-11-24 摸摸鱼 · 知乎热榜第 5 名，热度 210.0万。知乎热榜 · 210 万",
+    "summaryZh": "2026-11-25 摸摸鱼 · 知乎热榜第 5 名，热度 210.0万。知乎热榜 · 210 万",
     "whyItMatters": "收录原因：进入知乎热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -3626,7 +4236,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 知乎热榜。",
       "排名：知乎热榜第 5 名，热度 210.0万。",
       "具体信息：淘股吧两届冠军仅 5 个月就从 1541 万亏到 74 万，最后宣告破产，一代炒股冠军的陨落带给投资者哪些反思。知乎热榜 · 210 万",
@@ -3642,7 +4252,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "知乎热榜 · 210 万"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -3650,23 +4260,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "摸摸鱼 · 知乎热榜",
         "title": "淘股吧两届冠军仅 5 个月就从 1541 万亏到 74 万，最后宣告破产，一代炒股冠军的陨落带给投资者哪些反思",
         "url": "https://www.zhihu.com/question/2108201156111327398",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 知乎热榜榜单页",
         "title": "知乎热榜",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-知乎热榜-6-E9BB84E4BB81E58B8BE7A7B0E5B086E4BBA5",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-知乎热榜-6-E9BB84E4BB81E58B8BE7A7B0E5B086E4BBA5",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "知乎热榜",
     "titleZh": "黄仁勋称将以最大的谦卑和新的承诺承担这一责任，英伟达接下来将怎样发展此前的策略会发生变化吗",
-    "summaryZh": "2026-11-24 摸摸鱼 · 知乎热榜第 6 名，热度 204.0万。知乎热榜 · 204 万",
+    "summaryZh": "2026-11-25 摸摸鱼 · 知乎热榜第 6 名，热度 204.0万。知乎热榜 · 204 万",
     "whyItMatters": "收录原因：进入知乎热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -3687,7 +4297,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 知乎热榜。",
       "排名：知乎热榜第 6 名，热度 204.0万。",
       "具体信息：黄仁勋称将以最大的谦卑和新的承诺承担这一责任，英伟达接下来将怎样发展此前的策略会发生变化吗。知乎热榜 · 204 万",
@@ -3703,7 +4313,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "知乎热榜 · 204 万"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -3711,23 +4321,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "摸摸鱼 · 知乎热榜",
         "title": "黄仁勋称将以最大的谦卑和新的承诺承担这一责任，英伟达接下来将怎样发展此前的策略会发生变化吗",
         "url": "https://www.zhihu.com/question/2108335183820579086",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 知乎热榜榜单页",
         "title": "知乎热榜",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-知乎热榜-7-E69F90E983A8E5A794E59198E5B7A5E4B88E",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-知乎热榜-7-E69F90E983A8E5A794E59198E5B7A5E4B88E",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "知乎热榜",
     "titleZh": "某部委员工与间谍签署保密与忠诚条款窃取百余份情报被判死刑，哪些信息值得关注",
-    "summaryZh": "2026-11-24 摸摸鱼 · 知乎热榜第 7 名，热度 199.0万。知乎热榜 · 199 万",
+    "summaryZh": "2026-11-25 摸摸鱼 · 知乎热榜第 7 名，热度 199.0万。知乎热榜 · 199 万",
     "whyItMatters": "收录原因：进入知乎热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -3748,7 +4358,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 知乎热榜。",
       "排名：知乎热榜第 7 名，热度 199.0万。",
       "具体信息：某部委员工与间谍签署保密与忠诚条款窃取百余份情报被判死刑，哪些信息值得关注。知乎热榜 · 199 万",
@@ -3764,7 +4374,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "知乎热榜 · 199 万"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -3772,23 +4382,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "摸摸鱼 · 知乎热榜",
         "title": "某部委员工与间谍签署保密与忠诚条款窃取百余份情报被判死刑，哪些信息值得关注",
         "url": "https://www.zhihu.com/question/2108143417800615253",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 知乎热榜榜单页",
         "title": "知乎热榜",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-知乎热榜-8-Digital20Foundry20E7A7B0E3808AGTA6E3",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-知乎热榜-8-Digital20Foundry20E7A7B0E3808AGTA6E3",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "知乎热榜",
     "titleZh": "Digital Foundry 称《GTA6》即便高端 PC 也难稳 60 帧，其核心瓶颈要如何解决",
-    "summaryZh": "2026-11-24 摸摸鱼 · 知乎热榜第 8 名，热度 187.0万。知乎热榜 · 187 万",
+    "summaryZh": "2026-11-25 摸摸鱼 · 知乎热榜第 8 名，热度 187.0万。知乎热榜 · 187 万",
     "whyItMatters": "收录原因：进入知乎热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -3809,7 +4419,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 知乎热榜。",
       "排名：知乎热榜第 8 名，热度 187.0万。",
       "具体信息：Digital Foundry 称《GTA6》即便高端 PC 也难稳 60 帧，其核心瓶颈要如何解决。知乎热榜 · 187 万",
@@ -3825,7 +4435,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "知乎热榜 · 187 万"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -3833,23 +4443,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "摸摸鱼 · 知乎热榜",
         "title": "Digital Foundry 称《GTA6》即便高端 PC 也难稳 60 帧，其核心瓶颈要如何解决",
         "url": "https://www.zhihu.com/question/2107441603245876469",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 知乎热榜榜单页",
         "title": "知乎热榜",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-豆瓣热话-1-E7A78BE586ACE7BC96E7BB87BingoE68C91E",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-豆瓣热话-1-E4BABAE7949FE5B0B1E698AFE794A8E69DA5",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "豆瓣热话",
-    "titleZh": "秋冬编织Bingo挑战",
-    "summaryZh": "2026-11-24 摸摸鱼 · 豆瓣热话第 1 名，热度 607。豆瓣热话 · 607",
+    "titleZh": "人生就是用来感受的",
+    "summaryZh": "2026-11-25 摸摸鱼 · 豆瓣热话第 1 名。豆瓣热话",
     "whyItMatters": "收录原因：进入豆瓣热话前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -3870,47 +4480,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 豆瓣热话。",
-      "排名：豆瓣热话第 1 名，热度 607。",
-      "具体信息：秋冬编织Bingo挑战。豆瓣热话 · 607",
+      "排名：豆瓣热话第 1 名。",
+      "具体信息：人生就是用来感受的。豆瓣热话",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · 豆瓣热话",
-        "title": "秋冬编织Bingo挑战",
-        "url": "https://www.douban.com/gallery/topic/3667893/",
-        "description": "豆瓣热话 · 607",
+        "title": "人生就是用来感受的",
+        "url": "https://www.douban.com/gallery/topic/3667898/",
+        "description": "豆瓣热话",
         "paragraphs": [
-          "豆瓣热话 · 607"
+          "豆瓣热话"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · 豆瓣热话",
-        "title": "秋冬编织Bingo挑战",
-        "url": "https://www.douban.com/gallery/topic/3667893/",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "人生就是用来感受的",
+        "url": "https://www.douban.com/gallery/topic/3667898/",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 豆瓣热话榜单页",
         "title": "豆瓣热话",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-豆瓣热话-2-E58E9FE69DA5E992B1E8A681E88AB1E59CA8",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-豆瓣热话-2-E68891E79A84E586ACE697A5E89384E58A9B",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "豆瓣热话",
-    "titleZh": "原来钱要花在这种地方",
-    "summaryZh": "2026-11-24 摸摸鱼 · 豆瓣热话第 2 名。豆瓣热话",
+    "titleZh": "我的冬日蓄力计划",
+    "summaryZh": "2026-11-25 摸摸鱼 · 豆瓣热话第 2 名，热度 3227。豆瓣热话 · 3227",
     "whyItMatters": "收录原因：进入豆瓣热话前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -3931,47 +4541,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 豆瓣热话。",
-      "排名：豆瓣热话第 2 名。",
-      "具体信息：原来钱要花在这种地方。豆瓣热话",
+      "排名：豆瓣热话第 2 名，热度 3227。",
+      "具体信息：我的冬日蓄力计划。豆瓣热话 · 3227",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · 豆瓣热话",
-        "title": "原来钱要花在这种地方",
-        "url": "https://www.douban.com/gallery/topic/3667892/",
-        "description": "豆瓣热话",
+        "title": "我的冬日蓄力计划",
+        "url": "https://www.douban.com/gallery/topic/3667897/",
+        "description": "豆瓣热话 · 3227",
         "paragraphs": [
-          "豆瓣热话"
+          "豆瓣热话 · 3227"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · 豆瓣热话",
-        "title": "原来钱要花在这种地方",
-        "url": "https://www.douban.com/gallery/topic/3667892/",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "我的冬日蓄力计划",
+        "url": "https://www.douban.com/gallery/topic/3667897/",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 豆瓣热话榜单页",
         "title": "豆瓣热话",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-豆瓣热话-3-E68891E79A84E58FA4E5BBBAE7AD91E695A3",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-豆瓣热话-3-E58E9FE69DA5E982A3E4BA9BE99ABEE786AC",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "豆瓣热话",
-    "titleZh": "我的古建筑散步地图",
-    "summaryZh": "2026-11-24 摸摸鱼 · 豆瓣热话第 3 名。豆瓣热话",
+    "titleZh": "原来那些难熬的时刻，都在帮我重塑自己",
+    "summaryZh": "2026-11-25 摸摸鱼 · 豆瓣热话第 3 名。豆瓣热话",
     "whyItMatters": "收录原因：进入豆瓣热话前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -3992,9 +4602,314 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 豆瓣热话。",
       "排名：豆瓣热话第 3 名。",
+      "具体信息：原来那些难熬的时刻，都在帮我重塑自己。豆瓣热话",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "摸摸鱼 · 豆瓣热话",
+        "title": "原来那些难熬的时刻，都在帮我重塑自己",
+        "url": "https://www.douban.com/gallery/topic/3667896/",
+        "description": "豆瓣热话",
+        "paragraphs": [
+          "豆瓣热话"
+        ],
+        "imageUrl": "",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "摸摸鱼 · 豆瓣热话",
+        "title": "原来那些难熬的时刻，都在帮我重塑自己",
+        "url": "https://www.douban.com/gallery/topic/3667896/",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "摸摸鱼 · 豆瓣热话榜单页",
+        "title": "豆瓣热话",
+        "url": "https://momoyu.cc/",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-豆瓣热话-4-E8AEA9E4BABAE79CBCE5898DE4B880E4BAAE",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "豆瓣热话",
+    "titleZh": "让人眼前一亮的说话方式",
+    "summaryZh": "2026-11-25 摸摸鱼 · 豆瓣热话第 4 名。豆瓣热话",
+    "whyItMatters": "收录原因：进入豆瓣热话前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "摸摸鱼 · 豆瓣热话",
+      "摸摸鱼",
+      "豆瓣热话"
+    ],
+    "rank": 4,
+    "heatScore": 91,
+    "importanceScore": 91,
+    "confidence": "confirmed",
+    "thumbnailUrl": "",
+    "preferenceTags": [
+      "豆瓣热话",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：摸摸鱼 · 豆瓣热话。",
+      "排名：豆瓣热话第 4 名。",
+      "具体信息：让人眼前一亮的说话方式。豆瓣热话",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "摸摸鱼 · 豆瓣热话",
+        "title": "让人眼前一亮的说话方式",
+        "url": "https://www.douban.com/gallery/topic/3667895/",
+        "description": "豆瓣热话",
+        "paragraphs": [
+          "豆瓣热话"
+        ],
+        "imageUrl": "",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "摸摸鱼 · 豆瓣热话",
+        "title": "让人眼前一亮的说话方式",
+        "url": "https://www.douban.com/gallery/topic/3667895/",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "摸摸鱼 · 豆瓣热话榜单页",
+        "title": "豆瓣热话",
+        "url": "https://momoyu.cc/",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-豆瓣热话-5-E8A681E794A8E887AAE5B7B1E5969CE6ACA2",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "豆瓣热话",
+    "titleZh": "要用自己喜欢的方式过完一生",
+    "summaryZh": "2026-11-25 摸摸鱼 · 豆瓣热话第 5 名。豆瓣热话",
+    "whyItMatters": "收录原因：进入豆瓣热话前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "摸摸鱼 · 豆瓣热话",
+      "摸摸鱼",
+      "豆瓣热话"
+    ],
+    "rank": 5,
+    "heatScore": 88,
+    "importanceScore": 88,
+    "confidence": "confirmed",
+    "thumbnailUrl": "",
+    "preferenceTags": [
+      "豆瓣热话",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：摸摸鱼 · 豆瓣热话。",
+      "排名：豆瓣热话第 5 名。",
+      "具体信息：要用自己喜欢的方式过完一生。豆瓣热话",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "摸摸鱼 · 豆瓣热话",
+        "title": "要用自己喜欢的方式过完一生",
+        "url": "https://www.douban.com/gallery/topic/3667894/",
+        "description": "豆瓣热话",
+        "paragraphs": [
+          "豆瓣热话"
+        ],
+        "imageUrl": "",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "摸摸鱼 · 豆瓣热话",
+        "title": "要用自己喜欢的方式过完一生",
+        "url": "https://www.douban.com/gallery/topic/3667894/",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "摸摸鱼 · 豆瓣热话榜单页",
+        "title": "豆瓣热话",
+        "url": "https://momoyu.cc/",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-豆瓣热话-6-E7A78BE586ACE7BC96E7BB87BingoE68C91E",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "豆瓣热话",
+    "titleZh": "秋冬编织Bingo挑战",
+    "summaryZh": "2026-11-25 摸摸鱼 · 豆瓣热话第 6 名，热度 2183。豆瓣热话 · 2183",
+    "whyItMatters": "收录原因：进入豆瓣热话前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "摸摸鱼 · 豆瓣热话",
+      "摸摸鱼",
+      "豆瓣热话"
+    ],
+    "rank": 6,
+    "heatScore": 85,
+    "importanceScore": 85,
+    "confidence": "confirmed",
+    "thumbnailUrl": "",
+    "preferenceTags": [
+      "豆瓣热话",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：摸摸鱼 · 豆瓣热话。",
+      "排名：豆瓣热话第 6 名，热度 2183。",
+      "具体信息：秋冬编织Bingo挑战。豆瓣热话 · 2183",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "摸摸鱼 · 豆瓣热话",
+        "title": "秋冬编织Bingo挑战",
+        "url": "https://www.douban.com/gallery/topic/3667893/",
+        "description": "豆瓣热话 · 2183",
+        "paragraphs": [
+          "豆瓣热话 · 2183"
+        ],
+        "imageUrl": "",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "摸摸鱼 · 豆瓣热话",
+        "title": "秋冬编织Bingo挑战",
+        "url": "https://www.douban.com/gallery/topic/3667893/",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "摸摸鱼 · 豆瓣热话榜单页",
+        "title": "豆瓣热话",
+        "url": "https://momoyu.cc/",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-豆瓣热话-7-E58E9FE69DA5E992B1E8A681E88AB1E59CA8",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "豆瓣热话",
+    "titleZh": "原来钱要花在这种地方",
+    "summaryZh": "2026-11-25 摸摸鱼 · 豆瓣热话第 7 名，热度 961。豆瓣热话 · 961",
+    "whyItMatters": "收录原因：进入豆瓣热话前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "摸摸鱼 · 豆瓣热话",
+      "摸摸鱼",
+      "豆瓣热话"
+    ],
+    "rank": 7,
+    "heatScore": 82,
+    "importanceScore": 82,
+    "confidence": "confirmed",
+    "thumbnailUrl": "",
+    "preferenceTags": [
+      "豆瓣热话",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：摸摸鱼 · 豆瓣热话。",
+      "排名：豆瓣热话第 7 名，热度 961。",
+      "具体信息：原来钱要花在这种地方。豆瓣热话 · 961",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "摸摸鱼 · 豆瓣热话",
+        "title": "原来钱要花在这种地方",
+        "url": "https://www.douban.com/gallery/topic/3667892/",
+        "description": "豆瓣热话 · 961",
+        "paragraphs": [
+          "豆瓣热话 · 961"
+        ],
+        "imageUrl": "",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "摸摸鱼 · 豆瓣热话",
+        "title": "原来钱要花在这种地方",
+        "url": "https://www.douban.com/gallery/topic/3667892/",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "摸摸鱼 · 豆瓣热话榜单页",
+        "title": "豆瓣热话",
+        "url": "https://momoyu.cc/",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-豆瓣热话-8-E68891E79A84E58FA4E5BBBAE7AD91E695A3",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "豆瓣热话",
+    "titleZh": "我的古建筑散步地图",
+    "summaryZh": "2026-11-25 摸摸鱼 · 豆瓣热话第 8 名。豆瓣热话",
+    "whyItMatters": "收录原因：进入豆瓣热话前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "摸摸鱼 · 豆瓣热话",
+      "摸摸鱼",
+      "豆瓣热话"
+    ],
+    "rank": 8,
+    "heatScore": 79,
+    "importanceScore": 79,
+    "confidence": "confirmed",
+    "thumbnailUrl": "",
+    "preferenceTags": [
+      "豆瓣热话",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：摸摸鱼 · 豆瓣热话。",
+      "排名：豆瓣热话第 8 名。",
       "具体信息：我的古建筑散步地图。豆瓣热话",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
@@ -4008,7 +4923,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "豆瓣热话"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -4016,328 +4931,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "摸摸鱼 · 豆瓣热话",
         "title": "我的古建筑散步地图",
         "url": "https://www.douban.com/gallery/topic/3667891/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 豆瓣热话榜单页",
         "title": "豆瓣热话",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-豆瓣热话-4-E4B880E4B8AAE4BABAE695A3E58F91E9A1B6",
-    "date": "2026-11-24",
-    "channel": "hot_rankings",
-    "section": "豆瓣热话",
-    "titleZh": "一个人散发顶级魅力的时刻",
-    "summaryZh": "2026-11-24 摸摸鱼 · 豆瓣热话第 4 名。豆瓣热话",
-    "whyItMatters": "收录原因：进入豆瓣热话前列，代表截止本次更新时该平台的高热度内容。",
-    "regions": [
-      "中国"
-    ],
-    "people": [],
-    "platforms": [
-      "摸摸鱼 · 豆瓣热话",
-      "摸摸鱼",
-      "豆瓣热话"
-    ],
-    "rank": 4,
-    "heatScore": 91,
-    "importanceScore": 91,
-    "confidence": "confirmed",
-    "thumbnailUrl": "",
-    "preferenceTags": [
-      "豆瓣热话",
-      "平台热榜"
-    ],
-    "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
-      "平台：摸摸鱼 · 豆瓣热话。",
-      "排名：豆瓣热话第 4 名。",
-      "具体信息：一个人散发顶级魅力的时刻。豆瓣热话",
-      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
-    ],
-    "sourceSnapshots": [
-      {
-        "publisher": "摸摸鱼 · 豆瓣热话",
-        "title": "一个人散发顶级魅力的时刻",
-        "url": "https://www.douban.com/gallery/topic/3667889/",
-        "description": "豆瓣热话",
-        "paragraphs": [
-          "豆瓣热话"
-        ],
-        "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
-      }
-    ],
-    "sources": [
-      {
-        "publisher": "摸摸鱼 · 豆瓣热话",
-        "title": "一个人散发顶级魅力的时刻",
-        "url": "https://www.douban.com/gallery/topic/3667889/",
-        "publishedAt": "2026-11-24 08:00"
-      },
-      {
-        "publisher": "摸摸鱼 · 豆瓣热话榜单页",
-        "title": "豆瓣热话",
-        "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-24-hot-豆瓣热话-5-E5B7A5E4BD9CE883BDE58A9BE5BCBAE79A84",
-    "date": "2026-11-24",
-    "channel": "hot_rankings",
-    "section": "豆瓣热话",
-    "titleZh": "工作能力强的人都很会汇报",
-    "summaryZh": "2026-11-24 摸摸鱼 · 豆瓣热话第 5 名。豆瓣热话",
-    "whyItMatters": "收录原因：进入豆瓣热话前列，代表截止本次更新时该平台的高热度内容。",
-    "regions": [
-      "中国"
-    ],
-    "people": [],
-    "platforms": [
-      "摸摸鱼 · 豆瓣热话",
-      "摸摸鱼",
-      "豆瓣热话"
-    ],
-    "rank": 5,
-    "heatScore": 88,
-    "importanceScore": 88,
-    "confidence": "confirmed",
-    "thumbnailUrl": "",
-    "preferenceTags": [
-      "豆瓣热话",
-      "平台热榜"
-    ],
-    "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
-      "平台：摸摸鱼 · 豆瓣热话。",
-      "排名：豆瓣热话第 5 名。",
-      "具体信息：工作能力强的人都很会汇报。豆瓣热话",
-      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
-    ],
-    "sourceSnapshots": [
-      {
-        "publisher": "摸摸鱼 · 豆瓣热话",
-        "title": "工作能力强的人都很会汇报",
-        "url": "https://www.douban.com/gallery/topic/3667888/",
-        "description": "豆瓣热话",
-        "paragraphs": [
-          "豆瓣热话"
-        ],
-        "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
-      }
-    ],
-    "sources": [
-      {
-        "publisher": "摸摸鱼 · 豆瓣热话",
-        "title": "工作能力强的人都很会汇报",
-        "url": "https://www.douban.com/gallery/topic/3667888/",
-        "publishedAt": "2026-11-24 08:00"
-      },
-      {
-        "publisher": "摸摸鱼 · 豆瓣热话榜单页",
-        "title": "豆瓣热话",
-        "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-24-hot-豆瓣热话-6-E98089E68BA9E4B880E6AEB5E585B3E7B3BB",
-    "date": "2026-11-24",
-    "channel": "hot_rankings",
-    "section": "豆瓣热话",
-    "titleZh": "选择一段关系，本质上是在选择你想要过的生活",
-    "summaryZh": "2026-11-24 摸摸鱼 · 豆瓣热话第 6 名。豆瓣热话",
-    "whyItMatters": "收录原因：进入豆瓣热话前列，代表截止本次更新时该平台的高热度内容。",
-    "regions": [
-      "中国"
-    ],
-    "people": [],
-    "platforms": [
-      "摸摸鱼 · 豆瓣热话",
-      "摸摸鱼",
-      "豆瓣热话"
-    ],
-    "rank": 6,
-    "heatScore": 85,
-    "importanceScore": 85,
-    "confidence": "confirmed",
-    "thumbnailUrl": "",
-    "preferenceTags": [
-      "豆瓣热话",
-      "平台热榜"
-    ],
-    "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
-      "平台：摸摸鱼 · 豆瓣热话。",
-      "排名：豆瓣热话第 6 名。",
-      "具体信息：选择一段关系，本质上是在选择你想要过的生活。豆瓣热话",
-      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
-    ],
-    "sourceSnapshots": [
-      {
-        "publisher": "摸摸鱼 · 豆瓣热话",
-        "title": "选择一段关系，本质上是在选择你想要过的生活",
-        "url": "https://www.douban.com/gallery/topic/3667887/",
-        "description": "豆瓣热话",
-        "paragraphs": [
-          "豆瓣热话"
-        ],
-        "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
-      }
-    ],
-    "sources": [
-      {
-        "publisher": "摸摸鱼 · 豆瓣热话",
-        "title": "选择一段关系，本质上是在选择你想要过的生活",
-        "url": "https://www.douban.com/gallery/topic/3667887/",
-        "publishedAt": "2026-11-24 08:00"
-      },
-      {
-        "publisher": "摸摸鱼 · 豆瓣热话榜单页",
-        "title": "豆瓣热话",
-        "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-24-hot-豆瓣热话-7-E59CA8E4B9A6E5BA97E8A2ABE8BF99E6AEB5",
-    "date": "2026-11-24",
-    "channel": "hot_rankings",
-    "section": "豆瓣热话",
-    "titleZh": "在书店被这段文字震撼了",
-    "summaryZh": "2026-11-24 摸摸鱼 · 豆瓣热话第 7 名。豆瓣热话",
-    "whyItMatters": "收录原因：进入豆瓣热话前列，代表截止本次更新时该平台的高热度内容。",
-    "regions": [
-      "中国"
-    ],
-    "people": [],
-    "platforms": [
-      "摸摸鱼 · 豆瓣热话",
-      "摸摸鱼",
-      "豆瓣热话"
-    ],
-    "rank": 7,
-    "heatScore": 82,
-    "importanceScore": 82,
-    "confidence": "confirmed",
-    "thumbnailUrl": "",
-    "preferenceTags": [
-      "豆瓣热话",
-      "平台热榜"
-    ],
-    "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
-      "平台：摸摸鱼 · 豆瓣热话。",
-      "排名：豆瓣热话第 7 名。",
-      "具体信息：在书店被这段文字震撼了。豆瓣热话",
-      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
-    ],
-    "sourceSnapshots": [
-      {
-        "publisher": "摸摸鱼 · 豆瓣热话",
-        "title": "在书店被这段文字震撼了",
-        "url": "https://www.douban.com/gallery/topic/3667886/",
-        "description": "豆瓣热话",
-        "paragraphs": [
-          "豆瓣热话"
-        ],
-        "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
-      }
-    ],
-    "sources": [
-      {
-        "publisher": "摸摸鱼 · 豆瓣热话",
-        "title": "在书店被这段文字震撼了",
-        "url": "https://www.douban.com/gallery/topic/3667886/",
-        "publishedAt": "2026-11-24 08:00"
-      },
-      {
-        "publisher": "摸摸鱼 · 豆瓣热话榜单页",
-        "title": "豆瓣热话",
-        "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-24-hot-豆瓣热话-8-E4BD93E88482E78E87E6ADA3E59CA8E4B88B",
-    "date": "2026-11-24",
-    "channel": "hot_rankings",
-    "section": "豆瓣热话",
-    "titleZh": "体脂率正在下降的身体信号",
-    "summaryZh": "2026-11-24 摸摸鱼 · 豆瓣热话第 8 名，热度 6660。豆瓣热话 · 6660",
-    "whyItMatters": "收录原因：进入豆瓣热话前列，代表截止本次更新时该平台的高热度内容。",
-    "regions": [
-      "中国"
-    ],
-    "people": [],
-    "platforms": [
-      "摸摸鱼 · 豆瓣热话",
-      "摸摸鱼",
-      "豆瓣热话"
-    ],
-    "rank": 8,
-    "heatScore": 79,
-    "importanceScore": 79,
-    "confidence": "confirmed",
-    "thumbnailUrl": "",
-    "preferenceTags": [
-      "豆瓣热话",
-      "平台热榜"
-    ],
-    "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
-      "平台：摸摸鱼 · 豆瓣热话。",
-      "排名：豆瓣热话第 8 名，热度 6660。",
-      "具体信息：体脂率正在下降的身体信号。豆瓣热话 · 6660",
-      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
-    ],
-    "sourceSnapshots": [
-      {
-        "publisher": "摸摸鱼 · 豆瓣热话",
-        "title": "体脂率正在下降的身体信号",
-        "url": "https://www.douban.com/gallery/topic/3667885/",
-        "description": "豆瓣热话 · 6660",
-        "paragraphs": [
-          "豆瓣热话 · 6660"
-        ],
-        "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
-      }
-    ],
-    "sources": [
-      {
-        "publisher": "摸摸鱼 · 豆瓣热话",
-        "title": "体脂率正在下降的身体信号",
-        "url": "https://www.douban.com/gallery/topic/3667885/",
-        "publishedAt": "2026-11-24 08:00"
-      },
-      {
-        "publisher": "摸摸鱼 · 豆瓣热话榜单页",
-        "title": "豆瓣热话",
-        "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-24-hot-微博热搜-1-E4B887E696AFE4BB8BE585A5E9BB84E4BB81",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-微博热搜-1-E58FAFE58FA3E58FAFE4B990E4B88DE5868D",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "微博热搜",
-    "titleZh": "万斯介入黄仁勋复职",
-    "summaryZh": "2026-11-24 摸摸鱼 · 微博热搜第 1 名，热度 112.1万。微博热搜 · 112.1万",
+    "titleZh": "可口可乐不再标生产日期",
+    "summaryZh": "2026-11-25 摸摸鱼 · 微博热搜第 1 名，热度 130.3万。微博热搜 · 130.3万",
     "whyItMatters": "收录原因：进入微博热搜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -4358,47 +4968,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 微博热搜。",
-      "排名：微博热搜第 1 名，热度 112.1万。",
-      "具体信息：万斯介入黄仁勋复职。微博热搜 · 112.1万",
+      "排名：微博热搜第 1 名，热度 130.3万。",
+      "具体信息：可口可乐不再标生产日期。微博热搜 · 130.3万",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · 微博热搜",
-        "title": "万斯介入黄仁勋复职",
-        "url": "https://s.weibo.com/weibo?q=%23万斯介入黄仁勋复职%23",
-        "description": "微博热搜 · 112.1万",
+        "title": "可口可乐不再标生产日期",
+        "url": "https://s.weibo.com/weibo?q=%23可口可乐不再标生产日期%23",
+        "description": "微博热搜 · 130.3万",
         "paragraphs": [
-          "微博热搜 · 112.1万"
+          "微博热搜 · 130.3万"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · 微博热搜",
-        "title": "万斯介入黄仁勋复职",
-        "url": "https://s.weibo.com/weibo?q=%23万斯介入黄仁勋复职%23",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "可口可乐不再标生产日期",
+        "url": "https://s.weibo.com/weibo?q=%23可口可乐不再标生产日期%23",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 微博热搜榜单页",
         "title": "微博热搜",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-微博热搜-2-E799BDE5B08FE7BAAFE99D92E7A89AE4B88D",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-微博热搜-2-E5B7B4E59FBAE696AFE59DA6E888AAE5A4A9",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "微博热搜",
-    "titleZh": "白小纯青稚不能关打赏",
-    "summaryZh": "2026-11-24 摸摸鱼 · 微博热搜第 2 名，热度 82.9万。微博热搜 · 82.9万",
+    "titleZh": "巴基斯坦航天员舱内笔下不停",
+    "summaryZh": "2026-11-25 摸摸鱼 · 微博热搜第 2 名，热度 95.4万。微博热搜 · 95.4万",
     "whyItMatters": "收录原因：进入微博热搜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -4419,47 +5029,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 微博热搜。",
-      "排名：微博热搜第 2 名，热度 82.9万。",
-      "具体信息：白小纯青稚不能关打赏。微博热搜 · 82.9万",
+      "排名：微博热搜第 2 名，热度 95.4万。",
+      "具体信息：巴基斯坦航天员舱内笔下不停。微博热搜 · 95.4万",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · 微博热搜",
-        "title": "白小纯青稚不能关打赏",
-        "url": "https://s.weibo.com/weibo?q=%23白小纯青稚不能关打赏%23",
-        "description": "微博热搜 · 82.9万",
+        "title": "巴基斯坦航天员舱内笔下不停",
+        "url": "https://s.weibo.com/weibo?q=%23巴基斯坦航天员舱内笔下不停%23",
+        "description": "微博热搜 · 95.4万",
         "paragraphs": [
-          "微博热搜 · 82.9万"
+          "微博热搜 · 95.4万"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · 微博热搜",
-        "title": "白小纯青稚不能关打赏",
-        "url": "https://s.weibo.com/weibo?q=%23白小纯青稚不能关打赏%23",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "巴基斯坦航天员舱内笔下不停",
+        "url": "https://s.weibo.com/weibo?q=%23巴基斯坦航天员舱内笔下不停%23",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 微博热搜榜单页",
         "title": "微博热搜",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-微博热搜-3-E585A8E696B9E4BD8DE7BB87E5AF86E4B880",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-微博热搜-3-E7A59EE8889F24E58F91E5B084E59C86E6BB",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "微博热搜",
-    "titleZh": "全方位织密一老一小照护网",
-    "summaryZh": "2026-11-24 摸摸鱼 · 微博热搜第 3 名，热度 62.5万。微博热搜 · 62.5万",
+    "titleZh": "神舟24发射圆满成功",
+    "summaryZh": "2026-11-25 摸摸鱼 · 微博热搜第 3 名，热度 70.6万。微博热搜 · 70.6万",
     "whyItMatters": "收录原因：进入微博热搜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -4480,47 +5090,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 微博热搜。",
-      "排名：微博热搜第 3 名，热度 62.5万。",
-      "具体信息：全方位织密一老一小照护网。微博热搜 · 62.5万",
+      "排名：微博热搜第 3 名，热度 70.6万。",
+      "具体信息：神舟24发射圆满成功。微博热搜 · 70.6万",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · 微博热搜",
-        "title": "全方位织密一老一小照护网",
-        "url": "https://s.weibo.com/weibo?q=%23全方位织密一老一小照护网%23",
-        "description": "微博热搜 · 62.5万",
+        "title": "神舟24发射圆满成功",
+        "url": "https://s.weibo.com/weibo?q=%23神舟24发射圆满成功%23",
+        "description": "微博热搜 · 70.6万",
         "paragraphs": [
-          "微博热搜 · 62.5万"
+          "微博热搜 · 70.6万"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · 微博热搜",
-        "title": "全方位织密一老一小照护网",
-        "url": "https://s.weibo.com/weibo?q=%23全方位织密一老一小照护网%23",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "神舟24发射圆满成功",
+        "url": "https://s.weibo.com/weibo?q=%23神舟24发射圆满成功%23",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 微博热搜榜单页",
         "title": "微博热搜",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-微博热搜-4-E4B88AE4BAACE4B89CE4B9B0E99EA0E5A9A7",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-微博热搜-4-E68DB7E98094E78EAFE6B8B8E88085EVE585",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "微博热搜",
-    "titleZh": "上京东买鞠婧祎同款荣耀700系列",
-    "summaryZh": "2026-11-24 摸摸鱼 · 微博热搜第 4 名，热度 59.1万。微博热搜 · 59.1万",
+    "titleZh": "捷途环游者EV全球上市8.99万元起",
+    "summaryZh": "2026-11-25 摸摸鱼 · 微博热搜第 4 名，热度 69.6万。微博热搜 · 69.6万",
     "whyItMatters": "收录原因：进入微博热搜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -4541,47 +5151,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 微博热搜。",
-      "排名：微博热搜第 4 名，热度 59.1万。",
-      "具体信息：上京东买鞠婧祎同款荣耀700系列。微博热搜 · 59.1万",
+      "排名：微博热搜第 4 名，热度 69.6万。",
+      "具体信息：捷途环游者EV全球上市8.99万元起。微博热搜 · 69.6万",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · 微博热搜",
-        "title": "上京东买鞠婧祎同款荣耀700系列",
-        "url": "https://s.weibo.com/weibo?q=%23上京东买鞠婧祎同款荣耀700系列%23",
-        "description": "微博热搜 · 59.1万",
+        "title": "捷途环游者EV全球上市8.99万元起",
+        "url": "https://s.weibo.com/weibo?q=%23捷途环游者EV全球上市8.99万元起%23",
+        "description": "微博热搜 · 69.6万",
         "paragraphs": [
-          "微博热搜 · 59.1万"
+          "微博热搜 · 69.6万"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · 微博热搜",
-        "title": "上京东买鞠婧祎同款荣耀700系列",
-        "url": "https://s.weibo.com/weibo?q=%23上京东买鞠婧祎同款荣耀700系列%23",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "捷途环游者EV全球上市8.99万元起",
+        "url": "https://s.weibo.com/weibo?q=%23捷途环游者EV全球上市8.99万元起%23",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 微博热搜榜单页",
         "title": "微博热搜",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-微博热搜-5-E5A4AEE8A786E68AABE99CB2E59B9BE5B79D",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-微博热搜-5-E5B7B4E59FBAE696AFE59DA6E4BABAE9BD90",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "微博热搜",
-    "titleZh": "央视披露四川雅安无名女尸悬案",
-    "summaryZh": "2026-11-24 摸摸鱼 · 微博热搜第 5 名，热度 52.3万。微博热搜 · 52.3万",
+    "titleZh": "巴基斯坦人齐唱国歌见证神舟发射",
+    "summaryZh": "2026-11-25 摸摸鱼 · 微博热搜第 5 名，热度 69.4万。微博热搜 · 69.4万",
     "whyItMatters": "收录原因：进入微博热搜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -4602,47 +5212,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 微博热搜。",
-      "排名：微博热搜第 5 名，热度 52.3万。",
-      "具体信息：央视披露四川雅安无名女尸悬案。微博热搜 · 52.3万",
+      "排名：微博热搜第 5 名，热度 69.4万。",
+      "具体信息：巴基斯坦人齐唱国歌见证神舟发射。微博热搜 · 69.4万",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · 微博热搜",
-        "title": "央视披露四川雅安无名女尸悬案",
-        "url": "https://s.weibo.com/weibo?q=%23央视披露四川雅安无名女尸悬案%23",
-        "description": "微博热搜 · 52.3万",
+        "title": "巴基斯坦人齐唱国歌见证神舟发射",
+        "url": "https://s.weibo.com/weibo?q=%23巴基斯坦人齐唱国歌见证神舟发射%23",
+        "description": "微博热搜 · 69.4万",
         "paragraphs": [
-          "微博热搜 · 52.3万"
+          "微博热搜 · 69.4万"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · 微博热搜",
-        "title": "央视披露四川雅安无名女尸悬案",
-        "url": "https://s.weibo.com/weibo?q=%23央视披露四川雅安无名女尸悬案%23",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "巴基斯坦人齐唱国歌见证神舟发射",
+        "url": "https://s.weibo.com/weibo?q=%23巴基斯坦人齐唱国歌见证神舟发射%23",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 微博热搜榜单页",
         "title": "微博热搜",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-微博热搜-6-AE882A1",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-微博热搜-6-E5BC9FE5BC9FE4B8BAE78BACE5909E133E4B",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "微博热搜",
-    "titleZh": "A股",
-    "summaryZh": "2026-11-24 摸摸鱼 · 微博热搜第 6 名，热度 46.2万。微博热搜 · 46.2万",
+    "titleZh": "弟弟为独吞133万遗产翻脸不认姐姐",
+    "summaryZh": "2026-11-25 摸摸鱼 · 微博热搜第 6 名，热度 67.3万。微博热搜 · 67.3万",
     "whyItMatters": "收录原因：进入微博热搜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -4663,47 +5273,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 微博热搜。",
-      "排名：微博热搜第 6 名，热度 46.2万。",
-      "具体信息：A股。微博热搜 · 46.2万",
+      "排名：微博热搜第 6 名，热度 67.3万。",
+      "具体信息：弟弟为独吞133万遗产翻脸不认姐姐。微博热搜 · 67.3万",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · 微博热搜",
-        "title": "A股",
-        "url": "https://s.weibo.com/weibo?q=%23A股%23",
-        "description": "微博热搜 · 46.2万",
+        "title": "弟弟为独吞133万遗产翻脸不认姐姐",
+        "url": "https://s.weibo.com/weibo?q=%23弟弟为独吞133万遗产翻脸不认姐姐%23",
+        "description": "微博热搜 · 67.3万",
         "paragraphs": [
-          "微博热搜 · 46.2万"
+          "微博热搜 · 67.3万"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · 微博热搜",
-        "title": "A股",
-        "url": "https://s.weibo.com/weibo?q=%23A股%23",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "弟弟为独吞133万遗产翻脸不认姐姐",
+        "url": "https://s.weibo.com/weibo?q=%23弟弟为独吞133万遗产翻脸不认姐姐%23",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 微博热搜榜单页",
         "title": "微博热搜",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-微博热搜-7-49E5B281E69D8EE7BBB4E59889E5AEB6E987",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-微博热搜-7-E5B7B4E59FBAE696AFE59DA6E888AAE5A4A9",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "微博热搜",
-    "titleZh": "49岁李维嘉家里干净得没有一根头发",
-    "summaryZh": "2026-11-24 摸摸鱼 · 微博热搜第 7 名，热度 46.2万。微博热搜 · 46.2万",
+    "titleZh": "巴基斯坦航天员手指国旗向镜头敬礼",
+    "summaryZh": "2026-11-25 摸摸鱼 · 微博热搜第 7 名，热度 64.7万。微博热搜 · 64.7万",
     "whyItMatters": "收录原因：进入微博热搜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -4724,47 +5334,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 微博热搜。",
-      "排名：微博热搜第 7 名，热度 46.2万。",
-      "具体信息：49岁李维嘉家里干净得没有一根头发。微博热搜 · 46.2万",
+      "排名：微博热搜第 7 名，热度 64.7万。",
+      "具体信息：巴基斯坦航天员手指国旗向镜头敬礼。微博热搜 · 64.7万",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · 微博热搜",
-        "title": "49岁李维嘉家里干净得没有一根头发",
-        "url": "https://s.weibo.com/weibo?q=%2349岁李维嘉家里干净得没有一根头发%23",
-        "description": "微博热搜 · 46.2万",
+        "title": "巴基斯坦航天员手指国旗向镜头敬礼",
+        "url": "https://s.weibo.com/weibo?q=%23巴基斯坦航天员手指国旗向镜头敬礼%23",
+        "description": "微博热搜 · 64.7万",
         "paragraphs": [
-          "微博热搜 · 46.2万"
+          "微博热搜 · 64.7万"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · 微博热搜",
-        "title": "49岁李维嘉家里干净得没有一根头发",
-        "url": "https://s.weibo.com/weibo?q=%2349岁李维嘉家里干净得没有一根头发%23",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "巴基斯坦航天员手指国旗向镜头敬礼",
+        "url": "https://s.weibo.com/weibo?q=%23巴基斯坦航天员手指国旗向镜头敬礼%23",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 微博热搜榜单页",
         "title": "微博热搜",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-微博热搜-8-2026E68891E79A84E58AA8E789A9E69C8BE5",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-微博热搜-8-E69CB1E88AB3E99BA8E696B0E6B5AAE689AB",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "微博热搜",
-    "titleZh": "2026我的动物朋友",
-    "summaryZh": "2026-11-24 摸摸鱼 · 微博热搜第 8 名，热度 46.1万。微博热搜 · 46.1万",
+    "titleZh": "朱芳雨新浪扫楼",
+    "summaryZh": "2026-11-25 摸摸鱼 · 微博热搜第 8 名，热度 62.0万。微博热搜 · 62.0万",
     "whyItMatters": "收录原因：进入微博热搜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -4785,47 +5395,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 微博热搜。",
-      "排名：微博热搜第 8 名，热度 46.1万。",
-      "具体信息：2026我的动物朋友。微博热搜 · 46.1万",
+      "排名：微博热搜第 8 名，热度 62.0万。",
+      "具体信息：朱芳雨新浪扫楼。微博热搜 · 62.0万",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · 微博热搜",
-        "title": "2026我的动物朋友",
-        "url": "https://s.weibo.com/weibo?q=%232026我的动物朋友%23",
-        "description": "微博热搜 · 46.1万",
+        "title": "朱芳雨新浪扫楼",
+        "url": "https://s.weibo.com/weibo?q=%23朱芳雨新浪扫楼%23",
+        "description": "微博热搜 · 62.0万",
         "paragraphs": [
-          "微博热搜 · 46.1万"
+          "微博热搜 · 62.0万"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · 微博热搜",
-        "title": "2026我的动物朋友",
-        "url": "https://s.weibo.com/weibo?q=%232026我的动物朋友%23",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "朱芳雨新浪扫楼",
+        "url": "https://s.weibo.com/weibo?q=%23朱芳雨新浪扫楼%23",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 微博热搜榜单页",
         "title": "微博热搜",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-今日头条-1-E9A696E4BD8DE588B0E8AEBFE5A4A9E5AEAB",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-今日头条-1-E5B7B4E59FBAE696AFE59DA6E59084E7958C",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "今日头条",
-    "titleZh": "首位到访天宫的外籍航天员公布",
-    "summaryZh": "2026-11-24 摸摸鱼 · 今日头条第 1 名。今日头条",
+    "titleZh": "巴基斯坦各界围观神24发射",
+    "summaryZh": "2026-11-25 摸摸鱼 · 今日头条第 1 名。今日头条",
     "whyItMatters": "收录原因：进入今日头条前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -4846,47 +5456,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 今日头条。",
       "排名：今日头条第 1 名。",
-      "具体信息：首位到访天宫的外籍航天员公布。今日头条",
+      "具体信息：巴基斯坦各界围观神24发射。今日头条",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · 今日头条",
-        "title": "首位到访天宫的外籍航天员公布",
-        "url": "https://www.toutiao.com/trending/7710908113164386347/?topic_id=7710908113164386347",
+        "title": "巴基斯坦各界围观神24发射",
+        "url": "https://www.toutiao.com/trending/7711945575519948298/?topic_id=7711945575519948298",
         "description": "今日头条",
         "paragraphs": [
           "今日头条"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · 今日头条",
-        "title": "首位到访天宫的外籍航天员公布",
-        "url": "https://www.toutiao.com/trending/7710908113164386347/?topic_id=7710908113164386347",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "巴基斯坦各界围观神24发射",
+        "url": "https://www.toutiao.com/trending/7711945575519948298/?topic_id=7711945575519948298",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 今日头条榜单页",
         "title": "今日头条",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-今日头条-2-E4BB8EE8B78CE78694E696ADE588B0E6B6A8",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-今日头条-2-E789B9E69C97E699AEE5AFB9E4B880E98193",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "今日头条",
-    "titleZh": "从跌熔断到涨熔断 韩股暴露什么问题",
-    "summaryZh": "2026-11-24 摸摸鱼 · 今日头条第 2 名。今日头条",
+    "titleZh": "特朗普对一道中国菜念念不忘",
+    "summaryZh": "2026-11-25 摸摸鱼 · 今日头条第 2 名。今日头条",
     "whyItMatters": "收录原因：进入今日头条前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -4907,47 +5517,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 今日头条。",
       "排名：今日头条第 2 名。",
-      "具体信息：从跌熔断到涨熔断 韩股暴露什么问题。今日头条",
+      "具体信息：特朗普对一道中国菜念念不忘。今日头条",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · 今日头条",
-        "title": "从跌熔断到涨熔断 韩股暴露什么问题",
-        "url": "https://www.toutiao.com/trending/7711581677973147162/?topic_id=7711581677973147162",
+        "title": "特朗普对一道中国菜念念不忘",
+        "url": "https://www.toutiao.com/trending/7711748591529869375/?topic_id=7711748591529869375",
         "description": "今日头条",
         "paragraphs": [
           "今日头条"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · 今日头条",
-        "title": "从跌熔断到涨熔断 韩股暴露什么问题",
-        "url": "https://www.toutiao.com/trending/7711581677973147162/?topic_id=7711581677973147162",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "特朗普对一道中国菜念念不忘",
+        "url": "https://www.toutiao.com/trending/7711748591529869375/?topic_id=7711748591529869375",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 今日头条榜单页",
         "title": "今日头条",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-今日头条-3-E585B3E5BF83E785A7E68AA4E4B880E88081",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-今日头条-3-E7BB8FE6B58EE6B4BBE58A9BE8B6B320E6B6",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "今日头条",
-    "titleZh": "关心照护一老一小 让朝夕更美好",
-    "summaryZh": "2026-11-24 摸摸鱼 · 今日头条第 3 名。今日头条",
+    "titleZh": "经济活力足 消费市场旺",
+    "summaryZh": "2026-11-25 摸摸鱼 · 今日头条第 3 名。今日头条",
     "whyItMatters": "收录原因：进入今日头条前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -4968,47 +5578,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 今日头条。",
       "排名：今日头条第 3 名。",
-      "具体信息：关心照护一老一小 让朝夕更美好。今日头条",
+      "具体信息：经济活力足 消费市场旺。今日头条",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · 今日头条",
-        "title": "关心照护一老一小 让朝夕更美好",
-        "url": "https://www.toutiao.com/article/7711371683231269430?topic_id=undefined",
+        "title": "经济活力足 消费市场旺",
+        "url": "https://www.toutiao.com/article/7711740711707623951?topic_id=undefined",
         "description": "今日头条",
         "paragraphs": [
           "今日头条"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · 今日头条",
-        "title": "关心照护一老一小 让朝夕更美好",
-        "url": "https://www.toutiao.com/article/7711371683231269430?topic_id=undefined",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "经济活力足 消费市场旺",
+        "url": "https://www.toutiao.com/article/7711740711707623951?topic_id=undefined",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 今日头条榜单页",
         "title": "今日头条",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-今日头条-4-E695B0E5B9B4E782B8E9B8A1E697A0E4BABA",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-今日头条-4-E7A59EE8889FE4BA8CE58D81E59B9BE58FB7",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "今日头条",
-    "titleZh": "数年炸鸡无人识 一句treetree全网知",
-    "summaryZh": "2026-11-24 摸摸鱼 · 今日头条第 4 名。今日头条",
+    "titleZh": "神舟二十四号载人飞船发射成功",
+    "summaryZh": "2026-11-25 摸摸鱼 · 今日头条第 4 名。今日头条",
     "whyItMatters": "收录原因：进入今日头条前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -5029,47 +5639,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 今日头条。",
       "排名：今日头条第 4 名。",
-      "具体信息：数年炸鸡无人识 一句treetree全网知。今日头条",
+      "具体信息：神舟二十四号载人飞船发射成功。今日头条",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · 今日头条",
-        "title": "数年炸鸡无人识 一句treetree全网知",
-        "url": "https://www.toutiao.com/trending/7710276814740111401/?topic_id=7710276814740111401",
+        "title": "神舟二十四号载人飞船发射成功",
+        "url": "https://www.toutiao.com/trending/7711902226125622835/?topic_id=7711902226125622835",
         "description": "今日头条",
         "paragraphs": [
           "今日头条"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · 今日头条",
-        "title": "数年炸鸡无人识 一句treetree全网知",
-        "url": "https://www.toutiao.com/trending/7710276814740111401/?topic_id=7710276814740111401",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "神舟二十四号载人飞船发射成功",
+        "url": "https://www.toutiao.com/trending/7711902226125622835/?topic_id=7711902226125622835",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 今日头条榜单页",
         "title": "今日头条",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-今日头条-5-E9BB84E5B2A9E5B29BE4B880E7BABFE9A39E",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-今日头条-5-E58FB8E69CBAE5BC80E699BAE9A9BEE78EA9",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "今日头条",
-    "titleZh": "黄岩岛一线飞行员：憋屈的时代已过去",
-    "summaryZh": "2026-11-24 摸摸鱼 · 今日头条第 5 名。今日头条",
+    "titleZh": "司机开智驾玩手机撞死救人者获刑",
+    "summaryZh": "2026-11-25 摸摸鱼 · 今日头条第 5 名。今日头条",
     "whyItMatters": "收录原因：进入今日头条前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -5090,47 +5700,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 今日头条。",
       "排名：今日头条第 5 名。",
-      "具体信息：黄岩岛一线飞行员：憋屈的时代已过去。今日头条",
+      "具体信息：司机开智驾玩手机撞死救人者获刑。今日头条",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · 今日头条",
-        "title": "黄岩岛一线飞行员：憋屈的时代已过去",
-        "url": "https://www.toutiao.com/trending/7711581255066681866/?topic_id=7711581255066681866",
+        "title": "司机开智驾玩手机撞死救人者获刑",
+        "url": "https://www.toutiao.com/trending/7711896457658188298/?topic_id=7711896457658188298",
         "description": "今日头条",
         "paragraphs": [
           "今日头条"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · 今日头条",
-        "title": "黄岩岛一线飞行员：憋屈的时代已过去",
-        "url": "https://www.toutiao.com/trending/7711581255066681866/?topic_id=7711581255066681866",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "司机开智驾玩手机撞死救人者获刑",
+        "url": "https://www.toutiao.com/trending/7711896457658188298/?topic_id=7711896457658188298",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 今日头条榜单页",
         "title": "今日头条",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-今日头条-6-E6ADA6E5A591E5A587E7A7B0E694B6E588B0",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-今日头条-6-E4BA8EE4B89CE69DA5EFBC9AE4BBBBE4BD95",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "今日头条",
-    "titleZh": "武契奇称收到极其严重的死亡威胁",
-    "summaryZh": "2026-11-24 摸摸鱼 · 今日头条第 6 名。今日头条",
+    "titleZh": "于东来：任何行业都是有尊严的",
+    "summaryZh": "2026-11-25 摸摸鱼 · 今日头条第 6 名。今日头条",
     "whyItMatters": "收录原因：进入今日头条前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -5151,47 +5761,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 今日头条。",
       "排名：今日头条第 6 名。",
-      "具体信息：武契奇称收到极其严重的死亡威胁。今日头条",
+      "具体信息：于东来：任何行业都是有尊严的。今日头条",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · 今日头条",
-        "title": "武契奇称收到极其严重的死亡威胁",
-        "url": "https://www.toutiao.com/trending/7711349321954771494/?topic_id=7711349321954771494",
+        "title": "于东来：任何行业都是有尊严的",
+        "url": "https://www.toutiao.com/trending/7711757312436601354/?topic_id=7711757312436601354",
         "description": "今日头条",
         "paragraphs": [
           "今日头条"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · 今日头条",
-        "title": "武契奇称收到极其严重的死亡威胁",
-        "url": "https://www.toutiao.com/trending/7711349321954771494/?topic_id=7711349321954771494",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "于东来：任何行业都是有尊严的",
+        "url": "https://www.toutiao.com/trending/7711757312436601354/?topic_id=7711757312436601354",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 今日头条榜单页",
         "title": "今日头条",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-今日头条-7-E5B7B4E59FBAE696AFE59DA6E888AAE5A4A9",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-今日头条-7-E7A59E23E7A59E24E888AAE5A4A9E59198E4",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "今日头条",
-    "titleZh": "巴基斯坦航天员中文通话训练曝光",
-    "summaryZh": "2026-11-24 摸摸鱼 · 今日头条第 7 名。今日头条",
+    "titleZh": "神23神24航天员今天一起吃午饭",
+    "summaryZh": "2026-11-25 摸摸鱼 · 今日头条第 7 名。今日头条",
     "whyItMatters": "收录原因：进入今日头条前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -5212,47 +5822,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 今日头条。",
       "排名：今日头条第 7 名。",
-      "具体信息：巴基斯坦航天员中文通话训练曝光。今日头条",
+      "具体信息：神23神24航天员今天一起吃午饭。今日头条",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · 今日头条",
-        "title": "巴基斯坦航天员中文通话训练曝光",
-        "url": "https://www.toutiao.com/trending/7711573236714196490/?topic_id=7711573236714196490",
+        "title": "神23神24航天员今天一起吃午饭",
+        "url": "https://www.toutiao.com/trending/7711950186655466010/?topic_id=7711950186655466010",
         "description": "今日头条",
         "paragraphs": [
           "今日头条"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · 今日头条",
-        "title": "巴基斯坦航天员中文通话训练曝光",
-        "url": "https://www.toutiao.com/trending/7711573236714196490/?topic_id=7711573236714196490",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "神23神24航天员今天一起吃午饭",
+        "url": "https://www.toutiao.com/trending/7711950186655466010/?topic_id=7711950186655466010",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 今日头条榜单页",
         "title": "今日头条",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-今日头条-8-E79DA1E5898DE585BBE7949FE9BB84E98791",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-今日头条-8-E59CB0E7BAA7E5B882E5B882E995BFE8BDAC",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "今日头条",
-    "titleZh": "睡前养生黄金时间做好4件事",
-    "summaryZh": "2026-11-24 摸摸鱼 · 今日头条第 8 名。今日头条",
+    "titleZh": "地级市市长转任县委书记",
+    "summaryZh": "2026-11-25 摸摸鱼 · 今日头条第 8 名。今日头条",
     "whyItMatters": "收录原因：进入今日头条前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -5273,47 +5883,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 今日头条。",
       "排名：今日头条第 8 名。",
-      "具体信息：睡前养生黄金时间做好4件事。今日头条",
+      "具体信息：地级市市长转任县委书记。今日头条",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · 今日头条",
-        "title": "睡前养生黄金时间做好4件事",
-        "url": "https://www.toutiao.com/trending/7711503127459151926/?topic_id=7711503127459151926",
+        "title": "地级市市长转任县委书记",
+        "url": "https://www.toutiao.com/trending/7711663311608201243/?topic_id=7711663311608201243",
         "description": "今日头条",
         "paragraphs": [
           "今日头条"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · 今日头条",
-        "title": "睡前养生黄金时间做好4件事",
-        "url": "https://www.toutiao.com/trending/7711503127459151926/?topic_id=7711503127459151926",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "地级市市长转任县委书记",
+        "url": "https://www.toutiao.com/trending/7711663311608201243/?topic_id=7711663311608201243",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 今日头条榜单页",
         "title": "今日头条",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-虎扑热榜-1-E4BD93E588B6E58685E79A84E79C9FE5AE9E",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-虎扑热榜-1-E5BE97E79FA5E5B7B4E59FBAE696AFE59DA6",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "虎扑热榜",
-    "titleZh": "体制内的真实现状！挺不容易的。",
-    "summaryZh": "2026-11-24 摸摸鱼 · 虎扑步行街第 1 名，热度 384。虎扑步行街 · 384回复",
+    "titleZh": "得知巴基斯坦首位航天员登上中国空间站后的巴基斯坦网友",
+    "summaryZh": "2026-11-25 摸摸鱼 · 虎扑步行街第 1 名，热度 382。虎扑步行街 · 382回复",
     "whyItMatters": "收录原因：进入虎扑热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -5334,47 +5944,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 虎扑步行街。",
-      "排名：虎扑热榜第 1 名，热度 384。",
-      "具体信息：体制内的真实现状！挺不容易的。。虎扑步行街 · 384回复",
+      "排名：虎扑热榜第 1 名，热度 382。",
+      "具体信息：得知巴基斯坦首位航天员登上中国空间站后的巴基斯坦网友。虎扑步行街 · 382回复",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · 虎扑步行街",
-        "title": "体制内的真实现状！挺不容易的。",
-        "url": "https://bbs.hupu.com/644168723.html",
-        "description": "虎扑步行街 · 384回复",
+        "title": "得知巴基斯坦首位航天员登上中国空间站后的巴基斯坦网友",
+        "url": "https://bbs.hupu.com/644191663.html",
+        "description": "虎扑步行街 · 382回复",
         "paragraphs": [
-          "虎扑步行街 · 384回复"
+          "虎扑步行街 · 382回复"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · 虎扑步行街",
-        "title": "体制内的真实现状！挺不容易的。",
-        "url": "https://bbs.hupu.com/644168723.html",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "得知巴基斯坦首位航天员登上中国空间站后的巴基斯坦网友",
+        "url": "https://bbs.hupu.com/644191663.html",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 虎扑步行街榜单页",
         "title": "虎扑热榜",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-虎扑热榜-2-E7BD91E4B88AE588B7E588B0E79A84E5A4A9",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-虎扑热榜-2-E79BAEE5898DE8A18CE68385EFBC8CE8AFB4",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "虎扑热榜",
-    "titleZh": "网上刷到的天涯大佬爆料：如何舒服地一生(实操篇) ！",
-    "summaryZh": "2026-11-24 摸摸鱼 · 虎扑步行街第 2 名，热度 138。虎扑步行街 · 138回复",
+    "titleZh": "目前行情，说持仓，给后续",
+    "summaryZh": "2026-11-25 摸摸鱼 · 虎扑步行街第 2 名，热度 99。虎扑步行街 · 99回复",
     "whyItMatters": "收录原因：进入虎扑热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -5395,47 +6005,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 虎扑步行街。",
-      "排名：虎扑热榜第 2 名，热度 138。",
-      "具体信息：网上刷到的天涯大佬爆料：如何舒服地一生(实操篇) ！。虎扑步行街 · 138回复",
+      "排名：虎扑热榜第 2 名，热度 99。",
+      "具体信息：目前行情，说持仓，给后续。虎扑步行街 · 99回复",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · 虎扑步行街",
-        "title": "网上刷到的天涯大佬爆料：如何舒服地一生(实操篇) ！",
-        "url": "https://bbs.hupu.com/644168743.html",
-        "description": "虎扑步行街 · 138回复",
+        "title": "目前行情，说持仓，给后续",
+        "url": "https://bbs.hupu.com/644193669.html",
+        "description": "虎扑步行街 · 99回复",
         "paragraphs": [
-          "虎扑步行街 · 138回复"
+          "虎扑步行街 · 99回复"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · 虎扑步行街",
-        "title": "网上刷到的天涯大佬爆料：如何舒服地一生(实操篇) ！",
-        "url": "https://bbs.hupu.com/644168743.html",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "目前行情，说持仓，给后续",
+        "url": "https://bbs.hupu.com/644193669.html",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 虎扑步行街榜单页",
         "title": "虎扑热榜",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-虎扑热榜-3-E7BD91E58F8BE5A594E78EB0E5A4B1E8B4A5",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-虎扑热榜-3-E789B9E69C97E699AEE4BAB2E8BFB0EFBC9A",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "虎扑热榜",
-    "titleZh": "网友奔现失败",
-    "summaryZh": "2026-11-24 摸摸鱼 · 虎扑步行街第 3 名，热度 88。虎扑步行街 · 88回复",
+    "titleZh": "特朗普亲述：我是如何让黄仁勋重返英伟达的",
+    "summaryZh": "2026-11-25 摸摸鱼 · 虎扑步行街第 3 名，热度 52。虎扑步行街 · 52回复",
     "whyItMatters": "收录原因：进入虎扑热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -5456,47 +6066,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 虎扑步行街。",
-      "排名：虎扑热榜第 3 名，热度 88。",
-      "具体信息：网友奔现失败。虎扑步行街 · 88回复",
+      "排名：虎扑热榜第 3 名，热度 52。",
+      "具体信息：特朗普亲述：我是如何让黄仁勋重返英伟达的。虎扑步行街 · 52回复",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · 虎扑步行街",
-        "title": "网友奔现失败",
-        "url": "https://bbs.hupu.com/644169521.html",
-        "description": "虎扑步行街 · 88回复",
+        "title": "特朗普亲述：我是如何让黄仁勋重返英伟达的",
+        "url": "https://bbs.hupu.com/644194112.html",
+        "description": "虎扑步行街 · 52回复",
         "paragraphs": [
-          "虎扑步行街 · 88回复"
+          "虎扑步行街 · 52回复"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · 虎扑步行街",
-        "title": "网友奔现失败",
-        "url": "https://bbs.hupu.com/644169521.html",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "特朗普亲述：我是如何让黄仁勋重返英伟达的",
+        "url": "https://bbs.hupu.com/644194112.html",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 虎扑步行街榜单页",
         "title": "虎扑热榜",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-虎扑热榜-4-E4B880E79BB4E69C89E4BABAE8B4A8E79691",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-虎扑热榜-4-E5BC80E4BA86E4B8A4E5B9B4E4BD93E5BDA9",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "虎扑热榜",
-    "titleZh": "一直有人质疑贺龙，觉得他军事能力不行，主要是沾了参加革命早的光，但是可要知道，长征三大主力之一的红二方面军，就是在贺龙的带领下胜利完成长征的，这样要还算是军事能力不行的话，那真没有几个行的了。",
-    "summaryZh": "2026-11-24 摸摸鱼 · 虎扑步行街第 4 名，热度 495。虎扑步行街 · 495回复",
+    "titleZh": "开了两年体彩店，准备和各位说再见了，奉劝几句掏心窝子话给还准备入坑的jr",
+    "summaryZh": "2026-11-25 摸摸鱼 · 虎扑步行街第 4 名，热度 314。虎扑步行街 · 314回复",
     "whyItMatters": "收录原因：进入虎扑热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -5517,47 +6127,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 虎扑步行街。",
-      "排名：虎扑热榜第 4 名，热度 495。",
-      "具体信息：一直有人质疑贺龙，觉得他军事能力不行，主要是沾了参加革命早的光，但是可要知道，长征三大主力之一的红二方面军，就是在贺龙的带领下胜利完成长征的，这样要还算是军事能力不行的话，那真没有几个行的了。。虎扑步行街 · 495回复",
+      "排名：虎扑热榜第 4 名，热度 314。",
+      "具体信息：开了两年体彩店，准备和各位说再见了，奉劝几句掏心窝子话给还准备入坑的jr。虎扑步行街 · 314回复",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · 虎扑步行街",
-        "title": "一直有人质疑贺龙，觉得他军事能力不行，主要是沾了参加革命早的光，但是可要知道，长征三大主力之一的红二方面军，就是在贺龙的带领下胜利完成长征的，这样要还算是军事能力不行的话，那真没有几个行的了。",
-        "url": "https://bbs.hupu.com/644168512.html",
-        "description": "虎扑步行街 · 495回复",
+        "title": "开了两年体彩店，准备和各位说再见了，奉劝几句掏心窝子话给还准备入坑的jr",
+        "url": "https://bbs.hupu.com/644188754.html",
+        "description": "虎扑步行街 · 314回复",
         "paragraphs": [
-          "虎扑步行街 · 495回复"
+          "虎扑步行街 · 314回复"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · 虎扑步行街",
-        "title": "一直有人质疑贺龙，觉得他军事能力不行，主要是沾了参加革命早的光，但是可要知道，长征三大主力之一的红二方面军，就是在贺龙的带领下胜利完成长征的，这样要还算是军事能力不行的话，那真没有几个行的了。",
-        "url": "https://bbs.hupu.com/644168512.html",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "开了两年体彩店，准备和各位说再见了，奉劝几句掏心窝子话给还准备入坑的jr",
+        "url": "https://bbs.hupu.com/644188754.html",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 虎扑步行街榜单页",
         "title": "虎扑热榜",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-虎扑热榜-5-E7BAA2E5A4B4E58F91E5A790E5A790E4BB8E",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-虎扑热榜-5-E79C9FE8AFA5E6ADBBE5958AEFBC81E4B8BA",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "虎扑热榜",
-    "titleZh": "红头发姐姐从阳台摔下",
-    "summaryZh": "2026-11-24 摸摸鱼 · 虎扑步行街第 5 名，热度 35。虎扑步行街 · 35回复",
+    "titleZh": "真该死啊！为什么总是管不住手！减法做成加法！要爆仓了",
+    "summaryZh": "2026-11-25 摸摸鱼 · 虎扑步行街第 5 名，热度 78。虎扑步行街 · 78回复",
     "whyItMatters": "收录原因：进入虎扑热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -5578,47 +6188,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 虎扑步行街。",
-      "排名：虎扑热榜第 5 名，热度 35。",
-      "具体信息：红头发姐姐从阳台摔下。虎扑步行街 · 35回复",
+      "排名：虎扑热榜第 5 名，热度 78。",
+      "具体信息：真该死啊！为什么总是管不住手！减法做成加法！要爆仓了。虎扑步行街 · 78回复",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · 虎扑步行街",
-        "title": "红头发姐姐从阳台摔下",
-        "url": "https://bbs.hupu.com/644175418.html",
-        "description": "虎扑步行街 · 35回复",
+        "title": "真该死啊！为什么总是管不住手！减法做成加法！要爆仓了",
+        "url": "https://bbs.hupu.com/644195300.html",
+        "description": "虎扑步行街 · 78回复",
         "paragraphs": [
-          "虎扑步行街 · 35回复"
+          "虎扑步行街 · 78回复"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · 虎扑步行街",
-        "title": "红头发姐姐从阳台摔下",
-        "url": "https://bbs.hupu.com/644175418.html",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "真该死啊！为什么总是管不住手！减法做成加法！要爆仓了",
+        "url": "https://bbs.hupu.com/644195300.html",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 虎扑步行街榜单页",
         "title": "虎扑热榜",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-虎扑热榜-6-E5928CJRsE5868DE8818AE69D8EE6988EE58",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-虎扑热榜-6-E6B2B3E58D97E7BD91E58F8BE887AAE69B9D",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "虎扑热榜",
-    "titleZh": "和JRs再聊李明博01：在失去的所有人中我最怀念我自己",
-    "summaryZh": "2026-11-24 摸摸鱼 · 虎扑步行街第 6 名，热度 45。虎扑步行街 · 45回复",
+    "titleZh": "河南网友自曝教培真实收入，难怪很多名牌大学毕业的都宁愿干教培也不愿去学校，这金钱疑惑真的太大了.",
+    "summaryZh": "2026-11-25 摸摸鱼 · 虎扑步行街第 6 名，热度 107。虎扑步行街 · 107回复",
     "whyItMatters": "收录原因：进入虎扑热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -5639,47 +6249,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 虎扑步行街。",
-      "排名：虎扑热榜第 6 名，热度 45。",
-      "具体信息：和JRs再聊李明博01：在失去的所有人中我最怀念我自己。虎扑步行街 · 45回复",
+      "排名：虎扑热榜第 6 名，热度 107。",
+      "具体信息：河南网友自曝教培真实收入，难怪很多名牌大学毕业的都宁愿干教培也不愿去学校，这金钱疑惑真的太大了.。虎扑步行街 · 107回复",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · 虎扑步行街",
-        "title": "和JRs再聊李明博01：在失去的所有人中我最怀念我自己",
-        "url": "https://bbs.hupu.com/644174642.html",
-        "description": "虎扑步行街 · 45回复",
+        "title": "河南网友自曝教培真实收入，难怪很多名牌大学毕业的都宁愿干教培也不愿去学校，这金钱疑惑真的太大了.",
+        "url": "https://bbs.hupu.com/644191743.html",
+        "description": "虎扑步行街 · 107回复",
         "paragraphs": [
-          "虎扑步行街 · 45回复"
+          "虎扑步行街 · 107回复"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · 虎扑步行街",
-        "title": "和JRs再聊李明博01：在失去的所有人中我最怀念我自己",
-        "url": "https://bbs.hupu.com/644174642.html",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "河南网友自曝教培真实收入，难怪很多名牌大学毕业的都宁愿干教培也不愿去学校，这金钱疑惑真的太大了.",
+        "url": "https://bbs.hupu.com/644191743.html",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 虎扑步行街榜单页",
         "title": "虎扑热榜",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-虎扑热榜-7-E5A7A8E5A4ABE5928CE5A496E794A5E5A5B3",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-虎扑热榜-7-E9A1BAE9A38EE8BDA6E8BF98E698AFE5A4AA",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "虎扑热榜",
-    "titleZh": "姨夫和外甥女，外甥女疑似未成年，满城风雨在当地不好混了吧",
-    "summaryZh": "2026-11-24 摸摸鱼 · 虎扑步行街第 7 名，热度 25。虎扑步行街 · 25回复",
+    "titleZh": "顺风车还是太贵了",
+    "summaryZh": "2026-11-25 摸摸鱼 · 虎扑步行街第 7 名，热度 283。虎扑步行街 · 283回复",
     "whyItMatters": "收录原因：进入虎扑热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -5700,47 +6310,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 虎扑步行街。",
-      "排名：虎扑热榜第 7 名，热度 25。",
-      "具体信息：姨夫和外甥女，外甥女疑似未成年，满城风雨在当地不好混了吧。虎扑步行街 · 25回复",
+      "排名：虎扑热榜第 7 名，热度 283。",
+      "具体信息：顺风车还是太贵了。虎扑步行街 · 283回复",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · 虎扑步行街",
-        "title": "姨夫和外甥女，外甥女疑似未成年，满城风雨在当地不好混了吧",
-        "url": "https://bbs.hupu.com/644176413.html",
-        "description": "虎扑步行街 · 25回复",
+        "title": "顺风车还是太贵了",
+        "url": "https://bbs.hupu.com/644191524.html",
+        "description": "虎扑步行街 · 283回复",
         "paragraphs": [
-          "虎扑步行街 · 25回复"
+          "虎扑步行街 · 283回复"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · 虎扑步行街",
-        "title": "姨夫和外甥女，外甥女疑似未成年，满城风雨在当地不好混了吧",
-        "url": "https://bbs.hupu.com/644176413.html",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "顺风车还是太贵了",
+        "url": "https://bbs.hupu.com/644191524.html",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 虎扑步行街榜单页",
         "title": "虎扑热榜",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-虎扑热榜-8-E4B8A4E4B8AAE69E81E59381E7A2B0E588B0",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-虎扑热榜-8-E8BF99E4B8AAE590ABE98791E9878FE883BD",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "虎扑热榜",
-    "titleZh": "两个极品碰到一起了，一个砍价说2000，一个真敢报警说被强迫。。。",
-    "summaryZh": "2026-11-24 摸摸鱼 · 虎扑步行街第 8 名，热度 533。虎扑步行街 · 533回复",
+    "titleZh": "这个含金量能称得上遥遥领先了，华为研制成功远超HBM4的内存",
+    "summaryZh": "2026-11-25 摸摸鱼 · 虎扑步行街第 8 名，热度 79。虎扑步行街 · 79回复",
     "whyItMatters": "收录原因：进入虎扑热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -5761,47 +6371,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 虎扑步行街。",
-      "排名：虎扑热榜第 8 名，热度 533。",
-      "具体信息：两个极品碰到一起了，一个砍价说2000，一个真敢报警说被强迫。。。。虎扑步行街 · 533回复",
+      "排名：虎扑热榜第 8 名，热度 79。",
+      "具体信息：这个含金量能称得上遥遥领先了，华为研制成功远超HBM4的内存。虎扑步行街 · 79回复",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · 虎扑步行街",
-        "title": "两个极品碰到一起了，一个砍价说2000，一个真敢报警说被强迫。。。",
-        "url": "https://bbs.hupu.com/644164289.html",
-        "description": "虎扑步行街 · 533回复",
+        "title": "这个含金量能称得上遥遥领先了，华为研制成功远超HBM4的内存",
+        "url": "https://bbs.hupu.com/644192855.html",
+        "description": "虎扑步行街 · 79回复",
         "paragraphs": [
-          "虎扑步行街 · 533回复"
+          "虎扑步行街 · 79回复"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · 虎扑步行街",
-        "title": "两个极品碰到一起了，一个砍价说2000，一个真敢报警说被强迫。。。",
-        "url": "https://bbs.hupu.com/644164289.html",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "这个含金量能称得上遥遥领先了，华为研制成功远超HBM4的内存",
+        "url": "https://bbs.hupu.com/644192855.html",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 虎扑步行街榜单页",
         "title": "虎扑热榜",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-B站聚合热榜-1-E5BD93E68891E794A8AIE7BBADE58699E788",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-B站聚合热榜-1-E5BD93E68891E794A8AIE7BBADE58699E788",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "B站聚合热榜",
     "titleZh": "当我用AI续写爱情公寓4关谷悠悠婚礼AI全民制作人",
-    "summaryZh": "2026-11-24 摸摸鱼 · B站第 1 名。B站 · 预告·资讯",
+    "summaryZh": "2026-11-25 摸摸鱼 · B站第 1 名。B站 · 预告·资讯",
     "whyItMatters": "收录原因：进入B站聚合热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -5822,7 +6432,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · B站。",
       "排名：B站聚合热榜第 1 名。",
       "具体信息：当我用AI续写爱情公寓4关谷悠悠婚礼AI全民制作人。B站 · 预告·资讯",
@@ -5838,7 +6448,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "B站 · 预告·资讯"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -5846,23 +6456,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "摸摸鱼 · B站",
         "title": "当我用AI续写爱情公寓4关谷悠悠婚礼AI全民制作人",
         "url": "https://www.bilibili.com/BV1atse6EEfx",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · B站榜单页",
         "title": "B站聚合热榜",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-B站聚合热榜-2-E4BEA0E79B97E78C8EE8BDA6E6898B620E7A",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-B站聚合热榜-2-E88083E585ACE58AA1E59198E5BE88E99ABE",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "B站聚合热榜",
-    "titleZh": "侠盗猎车手6 第一期，GTA 6 Part 1",
-    "summaryZh": "2026-11-24 摸摸鱼 · B站第 2 名。B站 · 单机游戏",
+    "titleZh": "考公务员很难，但是为人民服务却很容易！",
+    "summaryZh": "2026-11-25 摸摸鱼 · B站第 2 名。B站 · 日常",
     "whyItMatters": "收录原因：进入B站聚合热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -5883,253 +6493,9 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · B站。",
       "排名：B站聚合热榜第 2 名。",
-      "具体信息：侠盗猎车手6 第一期，GTA 6 Part 1。B站 · 单机游戏",
-      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
-    ],
-    "sourceSnapshots": [
-      {
-        "publisher": "摸摸鱼 · B站",
-        "title": "侠盗猎车手6 第一期，GTA 6 Part 1",
-        "url": "https://www.bilibili.com/BV1JpyazXEUD",
-        "description": "B站 · 单机游戏",
-        "paragraphs": [
-          "B站 · 单机游戏"
-        ],
-        "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
-      }
-    ],
-    "sources": [
-      {
-        "publisher": "摸摸鱼 · B站",
-        "title": "侠盗猎车手6 第一期，GTA 6 Part 1",
-        "url": "https://www.bilibili.com/BV1JpyazXEUD",
-        "publishedAt": "2026-11-24 08:00"
-      },
-      {
-        "publisher": "摸摸鱼 · B站榜单页",
-        "title": "B站聚合热榜",
-        "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-24-hot-B站聚合热榜-3-IGNE78BACE5AEB6E3808AE9B8A3E6BDAEEFB",
-    "date": "2026-11-24",
-    "channel": "hot_rankings",
-    "section": "B站聚合热榜",
-    "titleZh": "IGN独家《鸣潮：永明的烬焰》实机演示",
-    "summaryZh": "2026-11-24 摸摸鱼 · B站第 3 名。B站 · 单机游戏",
-    "whyItMatters": "收录原因：进入B站聚合热榜前列，代表截止本次更新时该平台的高热度内容。",
-    "regions": [
-      "中国"
-    ],
-    "people": [],
-    "platforms": [
-      "摸摸鱼 · B站",
-      "摸摸鱼",
-      "B站"
-    ],
-    "rank": 3,
-    "heatScore": 94,
-    "importanceScore": 94,
-    "confidence": "confirmed",
-    "thumbnailUrl": "",
-    "preferenceTags": [
-      "B站聚合热榜",
-      "平台热榜"
-    ],
-    "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
-      "平台：摸摸鱼 · B站。",
-      "排名：B站聚合热榜第 3 名。",
-      "具体信息：IGN独家《鸣潮：永明的烬焰》实机演示。B站 · 单机游戏",
-      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
-    ],
-    "sourceSnapshots": [
-      {
-        "publisher": "摸摸鱼 · B站",
-        "title": "IGN独家《鸣潮：永明的烬焰》实机演示",
-        "url": "https://www.bilibili.com/BV1jKsq6cEEP",
-        "description": "B站 · 单机游戏",
-        "paragraphs": [
-          "B站 · 单机游戏"
-        ],
-        "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
-      }
-    ],
-    "sources": [
-      {
-        "publisher": "摸摸鱼 · B站",
-        "title": "IGN独家《鸣潮：永明的烬焰》实机演示",
-        "url": "https://www.bilibili.com/BV1jKsq6cEEP",
-        "publishedAt": "2026-11-24 08:00"
-      },
-      {
-        "publisher": "摸摸鱼 · B站榜单页",
-        "title": "B站聚合热榜",
-        "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-24-hot-B站聚合热榜-4-E68891E698AFTimEFBC8CE68891E788B9E5A",
-    "date": "2026-11-24",
-    "channel": "hot_rankings",
-    "section": "B站聚合热榜",
-    "titleZh": "我是Tim，我爹太离谱了",
-    "summaryZh": "2026-11-24 摸摸鱼 · B站第 4 名。B站 · 日常",
-    "whyItMatters": "收录原因：进入B站聚合热榜前列，代表截止本次更新时该平台的高热度内容。",
-    "regions": [
-      "中国"
-    ],
-    "people": [],
-    "platforms": [
-      "摸摸鱼 · B站",
-      "摸摸鱼",
-      "B站"
-    ],
-    "rank": 4,
-    "heatScore": 91,
-    "importanceScore": 91,
-    "confidence": "confirmed",
-    "thumbnailUrl": "",
-    "preferenceTags": [
-      "B站聚合热榜",
-      "平台热榜"
-    ],
-    "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
-      "平台：摸摸鱼 · B站。",
-      "排名：B站聚合热榜第 4 名。",
-      "具体信息：我是Tim，我爹太离谱了。B站 · 日常",
-      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
-    ],
-    "sourceSnapshots": [
-      {
-        "publisher": "摸摸鱼 · B站",
-        "title": "我是Tim，我爹太离谱了",
-        "url": "https://www.bilibili.com/BV1VvyazyEBo",
-        "description": "B站 · 日常",
-        "paragraphs": [
-          "B站 · 日常"
-        ],
-        "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
-      }
-    ],
-    "sources": [
-      {
-        "publisher": "摸摸鱼 · B站",
-        "title": "我是Tim，我爹太离谱了",
-        "url": "https://www.bilibili.com/BV1VvyazyEBo",
-        "publishedAt": "2026-11-24 08:00"
-      },
-      {
-        "publisher": "摸摸鱼 · B站榜单页",
-        "title": "B站聚合热榜",
-        "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-24-hot-B站聚合热榜-5-E5A49AE59BBDE9A286E5AFBCE4BABAE6988E",
-    "date": "2026-11-24",
-    "channel": "hot_rankings",
-    "section": "B站聚合热榜",
-    "titleZh": "多国领导人明确表态：坚定恪守一个中国原则",
-    "summaryZh": "2026-11-24 摸摸鱼 · B站第 5 名。B站 · 日常",
-    "whyItMatters": "收录原因：进入B站聚合热榜前列，代表截止本次更新时该平台的高热度内容。",
-    "regions": [
-      "中国"
-    ],
-    "people": [],
-    "platforms": [
-      "摸摸鱼 · B站",
-      "摸摸鱼",
-      "B站"
-    ],
-    "rank": 5,
-    "heatScore": 88,
-    "importanceScore": 88,
-    "confidence": "confirmed",
-    "thumbnailUrl": "",
-    "preferenceTags": [
-      "B站聚合热榜",
-      "平台热榜"
-    ],
-    "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
-      "平台：摸摸鱼 · B站。",
-      "排名：B站聚合热榜第 5 名。",
-      "具体信息：多国领导人明确表态：坚定恪守一个中国原则。B站 · 日常",
-      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
-    ],
-    "sourceSnapshots": [
-      {
-        "publisher": "摸摸鱼 · B站",
-        "title": "多国领导人明确表态：坚定恪守一个中国原则",
-        "url": "https://www.bilibili.com/BV1bMyazAEap",
-        "description": "B站 · 日常",
-        "paragraphs": [
-          "B站 · 日常"
-        ],
-        "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
-      }
-    ],
-    "sources": [
-      {
-        "publisher": "摸摸鱼 · B站",
-        "title": "多国领导人明确表态：坚定恪守一个中国原则",
-        "url": "https://www.bilibili.com/BV1bMyazAEap",
-        "publishedAt": "2026-11-24 08:00"
-      },
-      {
-        "publisher": "摸摸鱼 · B站榜单页",
-        "title": "B站聚合热榜",
-        "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-24-hot-B站聚合热榜-6-E88083E585ACE58AA1E59198E5BE88E99ABE",
-    "date": "2026-11-24",
-    "channel": "hot_rankings",
-    "section": "B站聚合热榜",
-    "titleZh": "考公务员很难，但是为人民服务却很容易！",
-    "summaryZh": "2026-11-24 摸摸鱼 · B站第 6 名。B站 · 日常",
-    "whyItMatters": "收录原因：进入B站聚合热榜前列，代表截止本次更新时该平台的高热度内容。",
-    "regions": [
-      "中国"
-    ],
-    "people": [],
-    "platforms": [
-      "摸摸鱼 · B站",
-      "摸摸鱼",
-      "B站"
-    ],
-    "rank": 6,
-    "heatScore": 85,
-    "importanceScore": 85,
-    "confidence": "confirmed",
-    "thumbnailUrl": "",
-    "preferenceTags": [
-      "B站聚合热榜",
-      "平台热榜"
-    ],
-    "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
-      "平台：摸摸鱼 · B站。",
-      "排名：B站聚合热榜第 6 名。",
       "具体信息：考公务员很难，但是为人民服务却很容易！。B站 · 日常",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
@@ -6143,7 +6509,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "B站 · 日常"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -6151,23 +6517,267 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "摸摸鱼 · B站",
         "title": "考公务员很难，但是为人民服务却很容易！",
         "url": "https://www.bilibili.com/BV1uyyazBEUA",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · B站榜单页",
         "title": "B站聚合热榜",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-B站聚合热榜-7-E59088E99B86E4BABAE7B1BBE6B688E5A4B1",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-B站聚合热榜-3-E4BDA0E4BB8EE69CAAE8A781E8BF87E79A84",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "B站聚合热榜",
-    "titleZh": "合集人类消失后，深度思考三百年的大肥鱼",
-    "summaryZh": "2026-11-24 摸摸鱼 · B站第 7 名。B站 · 同人·手书",
+    "titleZh": "你从未见过的硬核开箱视频！",
+    "summaryZh": "2026-11-25 摸摸鱼 · B站第 3 名。B站 · 日常",
+    "whyItMatters": "收录原因：进入B站聚合热榜前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "摸摸鱼 · B站",
+      "摸摸鱼",
+      "B站"
+    ],
+    "rank": 3,
+    "heatScore": 94,
+    "importanceScore": 94,
+    "confidence": "confirmed",
+    "thumbnailUrl": "",
+    "preferenceTags": [
+      "B站聚合热榜",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：摸摸鱼 · B站。",
+      "排名：B站聚合热榜第 3 名。",
+      "具体信息：你从未见过的硬核开箱视频！。B站 · 日常",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "摸摸鱼 · B站",
+        "title": "你从未见过的硬核开箱视频！",
+        "url": "https://www.bilibili.com/BV1QAypzyE7B",
+        "description": "B站 · 日常",
+        "paragraphs": [
+          "B站 · 日常"
+        ],
+        "imageUrl": "",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "摸摸鱼 · B站",
+        "title": "你从未见过的硬核开箱视频！",
+        "url": "https://www.bilibili.com/BV1QAypzyE7B",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "摸摸鱼 · B站榜单页",
+        "title": "B站聚合热榜",
+        "url": "https://momoyu.cc/",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-B站聚合热榜-4-E2809CE588ABE4BABAE8BF87E5BE97E5A5BD",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "B站聚合热榜",
+    "titleZh": "“别人过得好 你就要扣自己的分吗”",
+    "summaryZh": "2026-11-25 摸摸鱼 · B站第 4 名。B站 · 影视剪辑",
+    "whyItMatters": "收录原因：进入B站聚合热榜前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "摸摸鱼 · B站",
+      "摸摸鱼",
+      "B站"
+    ],
+    "rank": 4,
+    "heatScore": 91,
+    "importanceScore": 91,
+    "confidence": "confirmed",
+    "thumbnailUrl": "",
+    "preferenceTags": [
+      "B站聚合热榜",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：摸摸鱼 · B站。",
+      "排名：B站聚合热榜第 4 名。",
+      "具体信息：“别人过得好 你就要扣自己的分吗”。B站 · 影视剪辑",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "摸摸鱼 · B站",
+        "title": "“别人过得好 你就要扣自己的分吗”",
+        "url": "https://www.bilibili.com/BV1oSyJz1EiC",
+        "description": "B站 · 影视剪辑",
+        "paragraphs": [
+          "B站 · 影视剪辑"
+        ],
+        "imageUrl": "",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "摸摸鱼 · B站",
+        "title": "“别人过得好 你就要扣自己的分吗”",
+        "url": "https://www.bilibili.com/BV1oSyJz1EiC",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "摸摸鱼 · B站榜单页",
+        "title": "B站聚合热榜",
+        "url": "https://momoyu.cc/",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-B站聚合热榜-5-E68891E683B3E59B9EE5AEB6E59083E9A5AD",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "B站聚合热榜",
+    "titleZh": "我想回家吃饭（两小时大电影）",
+    "summaryZh": "2026-11-25 摸摸鱼 · B站第 5 名。B站 · 搞笑",
+    "whyItMatters": "收录原因：进入B站聚合热榜前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "摸摸鱼 · B站",
+      "摸摸鱼",
+      "B站"
+    ],
+    "rank": 5,
+    "heatScore": 88,
+    "importanceScore": 88,
+    "confidence": "confirmed",
+    "thumbnailUrl": "",
+    "preferenceTags": [
+      "B站聚合热榜",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：摸摸鱼 · B站。",
+      "排名：B站聚合热榜第 5 名。",
+      "具体信息：我想回家吃饭（两小时大电影）。B站 · 搞笑",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "摸摸鱼 · B站",
+        "title": "我想回家吃饭（两小时大电影）",
+        "url": "https://www.bilibili.com/BV1LoyGzZEX8",
+        "description": "B站 · 搞笑",
+        "paragraphs": [
+          "B站 · 搞笑"
+        ],
+        "imageUrl": "",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "摸摸鱼 · B站",
+        "title": "我想回家吃饭（两小时大电影）",
+        "url": "https://www.bilibili.com/BV1LoyGzZEX8",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "摸摸鱼 · B站榜单页",
+        "title": "B站聚合热榜",
+        "url": "https://momoyu.cc/",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-B站聚合热榜-6-E781ABE5BDB1E58D81E4B880E5B9B420E7A5",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "B站聚合热榜",
+    "titleZh": "火影十一年 神临时刻漩涡鸣人阳之力即将登场！",
+    "summaryZh": "2026-11-25 摸摸鱼 · B站第 6 名。B站 · 手机游戏",
+    "whyItMatters": "收录原因：进入B站聚合热榜前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "摸摸鱼 · B站",
+      "摸摸鱼",
+      "B站"
+    ],
+    "rank": 6,
+    "heatScore": 85,
+    "importanceScore": 85,
+    "confidence": "confirmed",
+    "thumbnailUrl": "",
+    "preferenceTags": [
+      "B站聚合热榜",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：摸摸鱼 · B站。",
+      "排名：B站聚合热榜第 6 名。",
+      "具体信息：火影十一年 神临时刻漩涡鸣人阳之力即将登场！。B站 · 手机游戏",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "摸摸鱼 · B站",
+        "title": "火影十一年 神临时刻漩涡鸣人阳之力即将登场！",
+        "url": "https://www.bilibili.com/BV1qYyRz5EdM",
+        "description": "B站 · 手机游戏",
+        "paragraphs": [
+          "B站 · 手机游戏"
+        ],
+        "imageUrl": "",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "摸摸鱼 · B站",
+        "title": "火影十一年 神临时刻漩涡鸣人阳之力即将登场！",
+        "url": "https://www.bilibili.com/BV1qYyRz5EdM",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "摸摸鱼 · B站榜单页",
+        "title": "B站聚合热榜",
+        "url": "https://momoyu.cc/",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-B站聚合热榜-7-E6898EE5A086E4BAA7E58DB520E5908CE7B1",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "B站聚合热榜",
+    "titleZh": "扎堆产卵 同类相食！蝗虫诡异行为原理被中国科学家破解！主播说三农",
+    "summaryZh": "2026-11-25 摸摸鱼 · B站第 7 名。B站 · 三农",
     "whyItMatters": "收录原因：进入B站聚合热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -6188,47 +6798,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · B站。",
       "排名：B站聚合热榜第 7 名。",
-      "具体信息：合集人类消失后，深度思考三百年的大肥鱼。B站 · 同人·手书",
+      "具体信息：扎堆产卵 同类相食！蝗虫诡异行为原理被中国科学家破解！主播说三农。B站 · 三农",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · B站",
-        "title": "合集人类消失后，深度思考三百年的大肥鱼",
-        "url": "https://www.bilibili.com/BV1Poyaz8Ep4",
-        "description": "B站 · 同人·手书",
+        "title": "扎堆产卵 同类相食！蝗虫诡异行为原理被中国科学家破解！主播说三农",
+        "url": "https://www.bilibili.com/BV121yjzQEWf",
+        "description": "B站 · 三农",
         "paragraphs": [
-          "B站 · 同人·手书"
+          "B站 · 三农"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · B站",
-        "title": "合集人类消失后，深度思考三百年的大肥鱼",
-        "url": "https://www.bilibili.com/BV1Poyaz8Ep4",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "扎堆产卵 同类相食！蝗虫诡异行为原理被中国科学家破解！主播说三农",
+        "url": "https://www.bilibili.com/BV121yjzQEWf",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · B站榜单页",
         "title": "B站聚合热榜",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-B站聚合热榜-8-E79C9FE79BB8EFBC8CE58187E698AFE58187",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-B站聚合热榜-8-E59088E99B86E4BABAE7B1BBE6B688E5A4B1",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "B站聚合热榜",
-    "titleZh": "真相，假是假了点，但看了不烧心。",
-    "summaryZh": "2026-11-24 摸摸鱼 · B站第 8 名。B站 · 综合",
+    "titleZh": "合集人类消失后，深度思考三百年的大肥鱼",
+    "summaryZh": "2026-11-25 摸摸鱼 · B站第 8 名。B站 · 同人·手书",
     "whyItMatters": "收录原因：进入B站聚合热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -6249,47 +6859,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · B站。",
       "排名：B站聚合热榜第 8 名。",
-      "具体信息：真相，假是假了点，但看了不烧心。。B站 · 综合",
+      "具体信息：合集人类消失后，深度思考三百年的大肥鱼。B站 · 同人·手书",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · B站",
-        "title": "真相，假是假了点，但看了不烧心。",
-        "url": "https://www.bilibili.com/BV1tdypzgEx2",
-        "description": "B站 · 综合",
+        "title": "合集人类消失后，深度思考三百年的大肥鱼",
+        "url": "https://www.bilibili.com/BV1Poyaz8Ep4",
+        "description": "B站 · 同人·手书",
         "paragraphs": [
-          "B站 · 综合"
+          "B站 · 同人·手书"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · B站",
-        "title": "真相，假是假了点，但看了不烧心。",
-        "url": "https://www.bilibili.com/BV1tdypzgEx2",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "合集人类消失后，深度思考三百年的大肥鱼",
+        "url": "https://www.bilibili.com/BV1Poyaz8Ep4",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · B站榜单页",
         "title": "B站聚合热榜",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-IT之家-1-E88BB1E4BC9FE8BEBEE891A3E4BA8BE4BC9A",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-IT之家-1-E58D8EE4B8BAE2809CE58F91E992B1E2809D",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "IT之家",
-    "titleZh": "英伟达董事会恢复黄仁勋总裁兼首席执行官职务，英伟达美股盘前涨幅最高达 30%",
-    "summaryZh": "2026-11-24 摸摸鱼 · IT之家第 1 名。IT之家",
+    "titleZh": "华为“发钱”了：鸿蒙一亿感恩有礼活动细则公开，设备使用一天 = 100 积分，最高价值 883 元",
+    "summaryZh": "2026-11-25 摸摸鱼 · IT之家第 1 名。IT之家",
     "whyItMatters": "收录原因：进入IT之家前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -6310,47 +6920,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · IT之家。",
       "排名：IT之家第 1 名。",
-      "具体信息：英伟达董事会恢复黄仁勋总裁兼首席执行官职务，英伟达美股盘前涨幅最高达 30%。IT之家",
+      "具体信息：华为“发钱”了：鸿蒙一亿感恩有礼活动细则公开，设备使用一天 = 100 积分，最高价值 883 元。IT之家",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · IT之家",
-        "title": "英伟达董事会恢复黄仁勋总裁兼首席执行官职务，英伟达美股盘前涨幅最高达 30%",
-        "url": "https://www.ithome.com/1/031/207.htm",
+        "title": "华为“发钱”了：鸿蒙一亿感恩有礼活动细则公开，设备使用一天 = 100 积分，最高价值 883 元",
+        "url": "https://www.ithome.com/1/031/541.htm",
         "description": "IT之家",
         "paragraphs": [
           "IT之家"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · IT之家",
-        "title": "英伟达董事会恢复黄仁勋总裁兼首席执行官职务，英伟达美股盘前涨幅最高达 30%",
-        "url": "https://www.ithome.com/1/031/207.htm",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "华为“发钱”了：鸿蒙一亿感恩有礼活动细则公开，设备使用一天 = 100 积分，最高价值 883 元",
+        "url": "https://www.ithome.com/1/031/541.htm",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · IT之家榜单页",
         "title": "IT之家",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-IT之家-2-E88BB1E4BC9FE8BEBEE681A2E5A48DE9BB84",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-IT之家-2-499920E58583E8B5B7EFBC9AE58D8EE4B8BA",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "IT之家",
-    "titleZh": "英伟达恢复黄仁勋 CEO 职务，马斯克称“错误已更正”",
-    "summaryZh": "2026-11-24 摸摸鱼 · IT之家第 2 名。IT之家",
+    "titleZh": "4999 元起：华为 Mate 90 Air 手机发布，7 英寸轻薄大屏 + 麒麟 9020 处理器",
+    "summaryZh": "2026-11-25 摸摸鱼 · IT之家第 2 名。IT之家",
     "whyItMatters": "收录原因：进入IT之家前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -6371,47 +6981,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · IT之家。",
       "排名：IT之家第 2 名。",
-      "具体信息：英伟达恢复黄仁勋 CEO 职务，马斯克称“错误已更正”。IT之家",
+      "具体信息：4999 元起：华为 Mate 90 Air 手机发布，7 英寸轻薄大屏 + 麒麟 9020 处理器。IT之家",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · IT之家",
-        "title": "英伟达恢复黄仁勋 CEO 职务，马斯克称“错误已更正”",
-        "url": "https://www.ithome.com/1/031/218.htm",
+        "title": "4999 元起：华为 Mate 90 Air 手机发布，7 英寸轻薄大屏 + 麒麟 9020 处理器",
+        "url": "https://www.ithome.com/1/031/527.htm",
         "description": "IT之家",
         "paragraphs": [
           "IT之家"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · IT之家",
-        "title": "英伟达恢复黄仁勋 CEO 职务，马斯克称“错误已更正”",
-        "url": "https://www.ithome.com/1/031/218.htm",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "4999 元起：华为 Mate 90 Air 手机发布，7 英寸轻薄大屏 + 麒麟 9020 处理器",
+        "url": "https://www.ithome.com/1/031/527.htm",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · IT之家榜单页",
         "title": "IT之家",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-IT之家-3-E9BB84E4BB81E58B8BEFBC9AE5BE88E88DA3",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-IT之家-3-E58D8EE4B8BA20Mate20X820E5A4A7E68A98",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "IT之家",
-    "titleZh": "黄仁勋：很荣幸重返英伟达，迫不及待想回去工作",
-    "summaryZh": "2026-11-24 摸摸鱼 · IT之家第 3 名。IT之家",
+    "titleZh": "华为 Mate X8 大折旗舰机发布：麒麟 9050 Pro 逻辑折叠 芯片内屏亮度比肩双层 OLED，12,999 元起",
+    "summaryZh": "2026-11-25 摸摸鱼 · IT之家第 3 名。IT之家",
     "whyItMatters": "收录原因：进入IT之家前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -6432,47 +7042,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · IT之家。",
       "排名：IT之家第 3 名。",
-      "具体信息：黄仁勋：很荣幸重返英伟达，迫不及待想回去工作。IT之家",
+      "具体信息：华为 Mate X8 大折旗舰机发布：麒麟 9050 Pro 逻辑折叠 芯片内屏亮度比肩双层 OLED，12,999 元起。IT之家",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · IT之家",
-        "title": "黄仁勋：很荣幸重返英伟达，迫不及待想回去工作",
-        "url": "https://www.ithome.com/1/031/211.htm",
+        "title": "华为 Mate X8 大折旗舰机发布：麒麟 9050 Pro 逻辑折叠 芯片内屏亮度比肩双层 OLED，12,999 元起",
+        "url": "https://www.ithome.com/1/031/517.htm",
         "description": "IT之家",
         "paragraphs": [
           "IT之家"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · IT之家",
-        "title": "黄仁勋：很荣幸重返英伟达，迫不及待想回去工作",
-        "url": "https://www.ithome.com/1/031/211.htm",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "华为 Mate X8 大折旗舰机发布：麒麟 9050 Pro 逻辑折叠 芯片内屏亮度比肩双层 OLED，12,999 元起",
+        "url": "https://www.ithome.com/1/031/517.htm",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · IT之家榜单页",
         "title": "IT之家",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-IT之家-4-E9BB84E4BB81E58B8BE681A2E5A48D20CEO2",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-IT之家-4-E9BB84E4BB81E58B8BE689BFE8AEA4E4B88D",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "IT之家",
-    "titleZh": "黄仁勋恢复 CEO 职务：英伟达美股开盘大涨 32%，市值增加超 1 万亿美元",
-    "summaryZh": "2026-11-24 摸摸鱼 · IT之家第 4 名。IT之家",
+    "titleZh": "黄仁勋承认不止两段婚外情并向英伟达董事会表达悔意，特朗普称其已与妻子和好",
+    "summaryZh": "2026-11-25 摸摸鱼 · IT之家第 4 名。IT之家",
     "whyItMatters": "收录原因：进入IT之家前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -6493,47 +7103,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · IT之家。",
       "排名：IT之家第 4 名。",
-      "具体信息：黄仁勋恢复 CEO 职务：英伟达美股开盘大涨 32%，市值增加超 1 万亿美元。IT之家",
+      "具体信息：黄仁勋承认不止两段婚外情并向英伟达董事会表达悔意，特朗普称其已与妻子和好。IT之家",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · IT之家",
-        "title": "黄仁勋恢复 CEO 职务：英伟达美股开盘大涨 32%，市值增加超 1 万亿美元",
-        "url": "https://www.ithome.com/1/031/217.htm",
+        "title": "黄仁勋承认不止两段婚外情并向英伟达董事会表达悔意，特朗普称其已与妻子和好",
+        "url": "https://www.ithome.com/1/031/538.htm",
         "description": "IT之家",
         "paragraphs": [
           "IT之家"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · IT之家",
-        "title": "黄仁勋恢复 CEO 职务：英伟达美股开盘大涨 32%，市值增加超 1 万亿美元",
-        "url": "https://www.ithome.com/1/031/217.htm",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "黄仁勋承认不止两段婚外情并向英伟达董事会表达悔意，特朗普称其已与妻子和好",
+        "url": "https://www.ithome.com/1/031/538.htm",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · IT之家榜单页",
         "title": "IT之家",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-IT之家-5-E789B9E69C97E699AEE7A59DE8B4BAE9BB84",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-IT之家-5-E9BB84E4BB81E58B8BE59B9EE5BD92E88BB1",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "IT之家",
-    "titleZh": "特朗普祝贺黄仁勋重返英伟达：美国需要其领导才能确保公司以及整个美国经济的繁荣与成功",
-    "summaryZh": "2026-11-24 摸摸鱼 · IT之家第 5 名。IT之家",
+    "titleZh": "黄仁勋回归英伟达首日：换下招牌黑皮衣，海军蓝 Dior 夹克再度亮相",
+    "summaryZh": "2026-11-25 摸摸鱼 · IT之家第 5 名。IT之家",
     "whyItMatters": "收录原因：进入IT之家前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -6554,47 +7164,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · IT之家。",
       "排名：IT之家第 5 名。",
-      "具体信息：特朗普祝贺黄仁勋重返英伟达：美国需要其领导才能确保公司以及整个美国经济的繁荣与成功。IT之家",
+      "具体信息：黄仁勋回归英伟达首日：换下招牌黑皮衣，海军蓝 Dior 夹克再度亮相。IT之家",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · IT之家",
-        "title": "特朗普祝贺黄仁勋重返英伟达：美国需要其领导才能确保公司以及整个美国经济的繁荣与成功",
-        "url": "https://www.ithome.com/1/031/216.htm",
+        "title": "黄仁勋回归英伟达首日：换下招牌黑皮衣，海军蓝 Dior 夹克再度亮相",
+        "url": "https://www.ithome.com/1/031/471.htm",
         "description": "IT之家",
         "paragraphs": [
           "IT之家"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · IT之家",
-        "title": "特朗普祝贺黄仁勋重返英伟达：美国需要其领导才能确保公司以及整个美国经济的繁荣与成功",
-        "url": "https://www.ithome.com/1/031/216.htm",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "黄仁勋回归英伟达首日：换下招牌黑皮衣，海军蓝 Dior 夹克再度亮相",
+        "url": "https://www.ithome.com/1/031/471.htm",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · IT之家榜单页",
         "title": "IT之家",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-IT之家-6-E2809CE6849FE8B0A2E5A4A7E5AEB6E7BB99",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-IT之家-6-E9B8BFE89299E8AEBEE5A487E4BDBFE794A8",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "IT之家",
-    "titleZh": "“感谢大家给我第二次机会”：黄仁勋重返英伟达总部，员工高呼欢迎",
-    "summaryZh": "2026-11-24 摸摸鱼 · IT之家第 6 名。IT之家",
+    "titleZh": "鸿蒙设备使用 1 天 = 1 元：华为 HarmonyOS 终端设备数破亿，余承东宣布推出“感恩有礼”",
+    "summaryZh": "2026-11-25 摸摸鱼 · IT之家第 6 名。IT之家",
     "whyItMatters": "收录原因：进入IT之家前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -6615,47 +7225,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · IT之家。",
       "排名：IT之家第 6 名。",
-      "具体信息：“感谢大家给我第二次机会”：黄仁勋重返英伟达总部，员工高呼欢迎。IT之家",
+      "具体信息：鸿蒙设备使用 1 天 = 1 元：华为 HarmonyOS 终端设备数破亿，余承东宣布推出“感恩有礼”。IT之家",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · IT之家",
-        "title": "“感谢大家给我第二次机会”：黄仁勋重返英伟达总部，员工高呼欢迎",
-        "url": "https://www.ithome.com/1/031/250.htm",
+        "title": "鸿蒙设备使用 1 天 = 1 元：华为 HarmonyOS 终端设备数破亿，余承东宣布推出“感恩有礼”",
+        "url": "https://www.ithome.com/1/031/532.htm",
         "description": "IT之家",
         "paragraphs": [
           "IT之家"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · IT之家",
-        "title": "“感谢大家给我第二次机会”：黄仁勋重返英伟达总部，员工高呼欢迎",
-        "url": "https://www.ithome.com/1/031/250.htm",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "鸿蒙设备使用 1 天 = 1 元：华为 HarmonyOS 终端设备数破亿，余承东宣布推出“感恩有礼”",
+        "url": "https://www.ithome.com/1/031/532.htm",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · IT之家榜单页",
         "title": "IT之家",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-IT之家-7-E68782E8BDA6E5B89DE59B9EE5BA94E2809C",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-IT之家-7-E6AF94E4BA9AE8BFAAE7ACACE4B889E4BBA3",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "IT之家",
-    "titleZh": "懂车帝回应“测试内容大调整”：信息多处失实，部分内容为 AI 撰写",
-    "summaryZh": "2026-11-24 摸摸鱼 · IT之家第 7 名。IT之家",
+    "titleZh": "比亚迪第三代唐 EV 正式上市：18.79 万-21.99 万元，加 2 万可选四驱线控底盘",
+    "summaryZh": "2026-11-25 摸摸鱼 · IT之家第 7 名。IT之家",
     "whyItMatters": "收录原因：进入IT之家前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -6676,47 +7286,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · IT之家。",
       "排名：IT之家第 7 名。",
-      "具体信息：懂车帝回应“测试内容大调整”：信息多处失实，部分内容为 AI 撰写。IT之家",
+      "具体信息：比亚迪第三代唐 EV 正式上市：18.79 万-21.99 万元，加 2 万可选四驱线控底盘。IT之家",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · IT之家",
-        "title": "懂车帝回应“测试内容大调整”：信息多处失实，部分内容为 AI 撰写",
-        "url": "https://www.ithome.com/1/031/091.htm",
+        "title": "比亚迪第三代唐 EV 正式上市：18.79 万-21.99 万元，加 2 万可选四驱线控底盘",
+        "url": "https://www.ithome.com/1/031/865.htm",
         "description": "IT之家",
         "paragraphs": [
           "IT之家"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · IT之家",
-        "title": "懂车帝回应“测试内容大调整”：信息多处失实，部分内容为 AI 撰写",
-        "url": "https://www.ithome.com/1/031/091.htm",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "比亚迪第三代唐 EV 正式上市：18.79 万-21.99 万元，加 2 万可选四驱线控底盘",
+        "url": "https://www.ithome.com/1/031/865.htm",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · IT之家榜单页",
         "title": "IT之家",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-IT之家-8-E9BB84E4BB81E58B8BE59B9EE5BD92E88BB1",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-IT之家-8-1499920E58583E8B5B7E58D8EE4B8BAE9A69",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "IT之家",
-    "titleZh": "黄仁勋回归英伟达首日：没有办公电脑用，希望配台 RTX Spark",
-    "summaryZh": "2026-11-24 摸摸鱼 · IT之家第 8 名。IT之家",
+    "titleZh": "14999 元起华为首款鸿蒙小折叠电脑 MateBook Fold S 正式发布：14.7 英寸 OLED 内屏麒麟 XE90 芯片",
+    "summaryZh": "2026-11-25 摸摸鱼 · IT之家第 8 名。IT之家",
     "whyItMatters": "收录原因：进入IT之家前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -6737,47 +7347,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · IT之家。",
       "排名：IT之家第 8 名。",
-      "具体信息：黄仁勋回归英伟达首日：没有办公电脑用，希望配台 RTX Spark。IT之家",
+      "具体信息：14999 元起华为首款鸿蒙小折叠电脑 MateBook Fold S 正式发布：14.7 英寸 OLED 内屏麒麟 XE90 芯片。IT之家",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · IT之家",
-        "title": "黄仁勋回归英伟达首日：没有办公电脑用，希望配台 RTX Spark",
-        "url": "https://www.ithome.com/1/031/389.htm",
+        "title": "14999 元起华为首款鸿蒙小折叠电脑 MateBook Fold S 正式发布：14.7 英寸 OLED 内屏麒麟 XE90 芯片",
+        "url": "https://www.ithome.com/1/031/537.htm",
         "description": "IT之家",
         "paragraphs": [
           "IT之家"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · IT之家",
-        "title": "黄仁勋回归英伟达首日：没有办公电脑用，希望配台 RTX Spark",
-        "url": "https://www.ithome.com/1/031/389.htm",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "14999 元起华为首款鸿蒙小折叠电脑 MateBook Fold S 正式发布：14.7 英寸 OLED 内屏麒麟 XE90 芯片",
+        "url": "https://www.ithome.com/1/031/537.htm",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · IT之家榜单页",
         "title": "IT之家",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-中关村在线-1-E5BEAEE8BDAFE5AEA3E5B883Windows2011E",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-中关村在线-1-UnityE5AE9EE78EB0E4B89DE8A29CE5AE9EE",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "中关村在线",
-    "titleZh": "微软宣布Windows 11将于2026年12月下半月暂停非安全预览更新",
-    "summaryZh": "2026-11-24 摸摸鱼 · 中关村在线第 1 名。中关村在线",
+    "titleZh": "Unity实现丝袜实时撕扯效果：物理仿真破洞与肌肤隆起细节惊艳全网",
+    "summaryZh": "2026-11-25 摸摸鱼 · 中关村在线第 1 名。中关村在线",
     "whyItMatters": "收录原因：进入中关村在线前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -6798,47 +7408,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 中关村在线。",
       "排名：中关村在线第 1 名。",
-      "具体信息：微软宣布Windows 11将于2026年12月下半月暂停非安全预览更新。中关村在线",
+      "具体信息：Unity实现丝袜实时撕扯效果：物理仿真破洞与肌肤隆起细节惊艳全网。中关村在线",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · 中关村在线",
-        "title": "微软宣布Windows 11将于2026年12月下半月暂停非安全预览更新",
-        "url": "//news.zol.com.cn/1276/12762913.html",
+        "title": "Unity实现丝袜实时撕扯效果：物理仿真破洞与肌肤隆起细节惊艳全网",
+        "url": "//news.zol.com.cn/1276/12765186.html",
         "description": "中关村在线",
         "paragraphs": [
           "中关村在线"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · 中关村在线",
-        "title": "微软宣布Windows 11将于2026年12月下半月暂停非安全预览更新",
-        "url": "//news.zol.com.cn/1276/12762913.html",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "Unity实现丝袜实时撕扯效果：物理仿真破洞与肌肤隆起细节惊艳全网",
+        "url": "//news.zol.com.cn/1276/12765186.html",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 中关村在线榜单页",
         "title": "中关村在线",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-中关村在线-2-AMDE590AFE58AA8RDNA4E698BEE58DA1E588",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-中关村在线-2-2026E5B9B411E69C8826E697A5E59BBDE586",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "中关村在线",
-    "titleZh": "AMD启动RDNA4显卡分阶段退市，加速推进RDNA5架构及RX 10000系列发布",
-    "summaryZh": "2026-11-24 摸摸鱼 · 中关村在线第 2 名。中关村在线",
+    "titleZh": "2026年11月26日国内油价将再下调，92号汽油预计每升降0.42元",
+    "summaryZh": "2026-11-25 摸摸鱼 · 中关村在线第 2 名。中关村在线",
     "whyItMatters": "收录原因：进入中关村在线前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -6859,47 +7469,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 中关村在线。",
       "排名：中关村在线第 2 名。",
-      "具体信息：AMD启动RDNA4显卡分阶段退市，加速推进RDNA5架构及RX 10000系列发布。中关村在线",
+      "具体信息：2026年11月26日国内油价将再下调，92号汽油预计每升降0.42元。中关村在线",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · 中关村在线",
-        "title": "AMD启动RDNA4显卡分阶段退市，加速推进RDNA5架构及RX 10000系列发布",
-        "url": "//news.zol.com.cn/1276/12762250.html",
+        "title": "2026年11月26日国内油价将再下调，92号汽油预计每升降0.42元",
+        "url": "//news.zol.com.cn/1276/12765657.html",
         "description": "中关村在线",
         "paragraphs": [
           "中关村在线"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · 中关村在线",
-        "title": "AMD启动RDNA4显卡分阶段退市，加速推进RDNA5架构及RX 10000系列发布",
-        "url": "//news.zol.com.cn/1276/12762250.html",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "2026年11月26日国内油价将再下调，92号汽油预计每升降0.42元",
+        "url": "//news.zol.com.cn/1276/12765657.html",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 中关村在线榜单页",
         "title": "中关村在线",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-中关村在线-3-E88DA3E88080E58F91E5B883E585A8E696B0",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-中关村在线-3-AMDE58F91E5B883Zen6E69EB6E69E84EPYCE",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "中关村在线",
-    "titleZh": "荣耀发布全新Earbuds耳夹式耳机：轻盈无感Hi-Res认证40小时续航",
-    "summaryZh": "2026-11-24 摸摸鱼 · 中关村在线第 3 名。中关村在线",
+    "titleZh": "AMD发布Zen6架构EPYC处理器：256核5.3GHz，性能翻倍但涨价仅60%",
+    "summaryZh": "2026-11-25 摸摸鱼 · 中关村在线第 3 名。中关村在线",
     "whyItMatters": "收录原因：进入中关村在线前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -6920,47 +7530,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 中关村在线。",
       "排名：中关村在线第 3 名。",
-      "具体信息：荣耀发布全新Earbuds耳夹式耳机：轻盈无感Hi-Res认证40小时续航。中关村在线",
+      "具体信息：AMD发布Zen6架构EPYC处理器：256核5.3GHz，性能翻倍但涨价仅60%。中关村在线",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · 中关村在线",
-        "title": "荣耀发布全新Earbuds耳夹式耳机：轻盈无感Hi-Res认证40小时续航",
-        "url": "//news.zol.com.cn/1276/12763515.html",
+        "title": "AMD发布Zen6架构EPYC处理器：256核5.3GHz，性能翻倍但涨价仅60%",
+        "url": "//news.zol.com.cn/1276/12765660.html",
         "description": "中关村在线",
         "paragraphs": [
           "中关村在线"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · 中关村在线",
-        "title": "荣耀发布全新Earbuds耳夹式耳机：轻盈无感Hi-Res认证40小时续航",
-        "url": "//news.zol.com.cn/1276/12763515.html",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "AMD发布Zen6架构EPYC处理器：256核5.3GHz，性能翻倍但涨价仅60%",
+        "url": "//news.zol.com.cn/1276/12765660.html",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 中关村在线榜单页",
         "title": "中关村在线",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-中关村在线-4-E58F8C11E78EA9E4B889E8A792E6B4B2E8A1",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-中关村在线-4-E789B9E696AFE68B89E4B88ESpaceXE590AF",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "中关村在线",
-    "titleZh": "双11玩三角洲行动攒机主板推荐 高性价比稳帧首选",
-    "summaryZh": "2026-11-24 摸摸鱼 · 中关村在线第 4 名。中关村在线",
+    "titleZh": "特斯拉与SpaceX启动合并进程，五人联合指导小组成立推进全股票整合",
+    "summaryZh": "2026-11-25 摸摸鱼 · 中关村在线第 4 名。中关村在线",
     "whyItMatters": "收录原因：进入中关村在线前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -6981,47 +7591,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 中关村在线。",
       "排名：中关村在线第 4 名。",
-      "具体信息：双11玩三角洲行动攒机主板推荐 高性价比稳帧首选。中关村在线",
+      "具体信息：特斯拉与SpaceX启动合并进程，五人联合指导小组成立推进全股票整合。中关村在线",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · 中关村在线",
-        "title": "双11玩三角洲行动攒机主板推荐 高性价比稳帧首选",
-        "url": "//news.zol.com.cn/1276/12762249.html",
+        "title": "特斯拉与SpaceX启动合并进程，五人联合指导小组成立推进全股票整合",
+        "url": "//news.zol.com.cn/1276/12765041.html",
         "description": "中关村在线",
         "paragraphs": [
           "中关村在线"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · 中关村在线",
-        "title": "双11玩三角洲行动攒机主板推荐 高性价比稳帧首选",
-        "url": "//news.zol.com.cn/1276/12762249.html",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "特斯拉与SpaceX启动合并进程，五人联合指导小组成立推进全股票整合",
+        "url": "//news.zol.com.cn/1276/12765041.html",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 中关村在线榜单页",
         "title": "中关村在线",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-中关村在线-5-E88BB9E69E9C2027E5B9B4E58886E4B8A4E6",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-中关村在线-5-E88BB9E69E9C2027E5B9B4E58886E4B8A4E6",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "中关村在线",
     "titleZh": "苹果2027年分两批发布iPhone 18系列iPad全系及MacBook NeoAir新品",
-    "summaryZh": "2026-11-24 摸摸鱼 · 中关村在线第 5 名。中关村在线",
+    "summaryZh": "2026-11-25 摸摸鱼 · 中关村在线第 5 名。中关村在线",
     "whyItMatters": "收录原因：进入中关村在线前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -7042,7 +7652,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 中关村在线。",
       "排名：中关村在线第 5 名。",
       "具体信息：苹果2027年分两批发布iPhone 18系列iPad全系及MacBook NeoAir新品。中关村在线",
@@ -7058,7 +7668,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "中关村在线"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -7066,23 +7676,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "摸摸鱼 · 中关村在线",
         "title": "苹果2027年分两批发布iPhone 18系列iPad全系及MacBook NeoAir新品",
         "url": "//news.zol.com.cn/1276/12763982.html",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 中关村在线榜单页",
         "title": "中关村在线",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-中关村在线-6-E4BB8AE697A5E5AE9CE4BC91E5B086E68EA8",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-中关村在线-6-E4BB8AE697A5E5AE9CE4BC91E5B086E68EA8",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "中关村在线",
     "titleZh": "今日宜休将推百元级新品，降低睡眠科技尝鲜门槛",
-    "summaryZh": "2026-11-24 摸摸鱼 · 中关村在线第 6 名。中关村在线",
+    "summaryZh": "2026-11-25 摸摸鱼 · 中关村在线第 6 名。中关村在线",
     "whyItMatters": "收录原因：进入中关村在线前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -7103,7 +7713,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 中关村在线。",
       "排名：中关村在线第 6 名。",
       "具体信息：今日宜休将推百元级新品，降低睡眠科技尝鲜门槛。中关村在线",
@@ -7119,7 +7729,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "中关村在线"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -7127,23 +7737,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "摸摸鱼 · 中关村在线",
         "title": "今日宜休将推百元级新品，降低睡眠科技尝鲜门槛",
         "url": "//news.zol.com.cn/1276/12763984.html",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 中关村在线榜单页",
         "title": "中关村在线",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-中关村在线-7-E5BEAEE6989FE9A696E58F91E794B5E7AB9E",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-中关村在线-7-E99FB3E8B4A8E69C80E5A5BDE79A84E8BDA6",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "中关村在线",
-    "titleZh": "微星首发电竞升降桌MAG TA10：模块化设计双电机驱动智能触控一体化",
-    "summaryZh": "2026-11-24 摸摸鱼 · 中关村在线第 7 名。中关村在线",
+    "titleZh": "音质最好的车载音响排名：智能声学打破海外垄断",
+    "summaryZh": "2026-11-25 摸摸鱼 · 中关村在线第 7 名。中关村在线",
     "whyItMatters": "收录原因：进入中关村在线前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -7164,9 +7774,70 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 中关村在线。",
       "排名：中关村在线第 7 名。",
+      "具体信息：音质最好的车载音响排名：智能声学打破海外垄断。中关村在线",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "摸摸鱼 · 中关村在线",
+        "title": "音质最好的车载音响排名：智能声学打破海外垄断",
+        "url": "//news.zol.com.cn/1276/12764679.html",
+        "description": "中关村在线",
+        "paragraphs": [
+          "中关村在线"
+        ],
+        "imageUrl": "",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "摸摸鱼 · 中关村在线",
+        "title": "音质最好的车载音响排名：智能声学打破海外垄断",
+        "url": "//news.zol.com.cn/1276/12764679.html",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "摸摸鱼 · 中关村在线榜单页",
+        "title": "中关村在线",
+        "url": "https://momoyu.cc/",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-中关村在线-8-E5BEAEE6989FE9A696E58F91E794B5E7AB9E",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "中关村在线",
+    "titleZh": "微星首发电竞升降桌MAG TA10：模块化设计双电机驱动智能触控一体化",
+    "summaryZh": "2026-11-25 摸摸鱼 · 中关村在线第 8 名。中关村在线",
+    "whyItMatters": "收录原因：进入中关村在线前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "摸摸鱼 · 中关村在线",
+      "摸摸鱼",
+      "中关村在线"
+    ],
+    "rank": 8,
+    "heatScore": 79,
+    "importanceScore": 79,
+    "confidence": "confirmed",
+    "thumbnailUrl": "",
+    "preferenceTags": [
+      "中关村在线",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：摸摸鱼 · 中关村在线。",
+      "排名：中关村在线第 8 名。",
       "具体信息：微星首发电竞升降桌MAG TA10：模块化设计双电机驱动智能触控一体化。中关村在线",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
@@ -7180,7 +7851,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "中关村在线"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -7188,84 +7859,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "摸摸鱼 · 中关村在线",
         "title": "微星首发电竞升降桌MAG TA10：模块化设计双电机驱动智能触控一体化",
         "url": "//news.zol.com.cn/1276/12763635.html",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 中关村在线榜单页",
         "title": "中关村在线",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-中关村在线-8-E6A3AEE9A9ACE5A5A5E789B9E88EB1E696AF",
-    "date": "2026-11-24",
-    "channel": "hot_rankings",
-    "section": "中关村在线",
-    "titleZh": "森马奥特莱斯雪地靴等鞋款券后59.5元起，限时2双119元",
-    "summaryZh": "2026-11-24 摸摸鱼 · 中关村在线第 8 名。中关村在线",
-    "whyItMatters": "收录原因：进入中关村在线前列，代表截止本次更新时该平台的高热度内容。",
-    "regions": [
-      "中国"
-    ],
-    "people": [],
-    "platforms": [
-      "摸摸鱼 · 中关村在线",
-      "摸摸鱼",
-      "中关村在线"
-    ],
-    "rank": 8,
-    "heatScore": 79,
-    "importanceScore": 79,
-    "confidence": "confirmed",
-    "thumbnailUrl": "",
-    "preferenceTags": [
-      "中关村在线",
-      "平台热榜"
-    ],
-    "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
-      "平台：摸摸鱼 · 中关村在线。",
-      "排名：中关村在线第 8 名。",
-      "具体信息：森马奥特莱斯雪地靴等鞋款券后59.5元起，限时2双119元。中关村在线",
-      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
-    ],
-    "sourceSnapshots": [
-      {
-        "publisher": "摸摸鱼 · 中关村在线",
-        "title": "森马奥特莱斯雪地靴等鞋款券后59.5元起，限时2双119元",
-        "url": "//news.zol.com.cn/1276/12763638.html",
-        "description": "中关村在线",
-        "paragraphs": [
-          "中关村在线"
-        ],
-        "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
-      }
-    ],
-    "sources": [
-      {
-        "publisher": "摸摸鱼 · 中关村在线",
-        "title": "森马奥特莱斯雪地靴等鞋款券后59.5元起，限时2双119元",
-        "url": "//news.zol.com.cn/1276/12763638.html",
-        "publishedAt": "2026-11-24 08:00"
-      },
-      {
-        "publisher": "摸摸鱼 · 中关村在线榜单页",
-        "title": "中关村在线",
-        "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-24-hot-爱范儿-1-E8AF95E794A8E69C9FE5B7B2E588B0EFBC8C",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-爱范儿-1-E697A9E68AA5E9BB84E4BB81E58B8BE5A48D",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "爱范儿",
-    "titleZh": "试用期已到，苹果开始给 AI 收费了 | AGI",
-    "summaryZh": "2026-11-24 摸摸鱼 · 爱范儿第 1 名。爱范儿 · 公司",
+    "titleZh": "早报黄仁勋复职后首开全员大会致歉豆包推出AI个人助理小豆华为鸿蒙终端突破1亿台",
+    "summaryZh": "2026-11-25 摸摸鱼 · 爱范儿第 1 名。爱范儿 · 早报",
     "whyItMatters": "收录原因：进入爱范儿前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -7286,9 +7896,314 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 爱范儿。",
       "排名：爱范儿第 1 名。",
+      "具体信息：早报黄仁勋复职后首开全员大会致歉豆包推出AI个人助理小豆华为鸿蒙终端突破1亿台。爱范儿 · 早报",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "摸摸鱼 · 爱范儿",
+        "title": "早报黄仁勋复职后首开全员大会致歉豆包推出AI个人助理小豆华为鸿蒙终端突破1亿台",
+        "url": "https://www.ifanr.com/1691400",
+        "description": "爱范儿 · 早报",
+        "paragraphs": [
+          "爱范儿 · 早报"
+        ],
+        "imageUrl": "",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "摸摸鱼 · 爱范儿",
+        "title": "早报黄仁勋复职后首开全员大会致歉豆包推出AI个人助理小豆华为鸿蒙终端突破1亿台",
+        "url": "https://www.ifanr.com/1691400",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "摸摸鱼 · 爱范儿榜单页",
+        "title": "爱范儿",
+        "url": "https://momoyu.cc/",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-爱范儿-2-18.7920E4B887E58583E8B5B7EFBC81E6AF9",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "爱范儿",
+    "titleZh": "18.79 万元起！比亚迪唐 EV 正式上市，砍掉七座换来 850km 续航，还有线控底盘",
+    "summaryZh": "2026-11-25 摸摸鱼 · 爱范儿第 2 名。爱范儿 · 董车会",
+    "whyItMatters": "收录原因：进入爱范儿前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "摸摸鱼 · 爱范儿",
+      "摸摸鱼",
+      "爱范儿"
+    ],
+    "rank": 2,
+    "heatScore": 97,
+    "importanceScore": 97,
+    "confidence": "confirmed",
+    "thumbnailUrl": "",
+    "preferenceTags": [
+      "爱范儿",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：摸摸鱼 · 爱范儿。",
+      "排名：爱范儿第 2 名。",
+      "具体信息：18.79 万元起！比亚迪唐 EV 正式上市，砍掉七座换来 850km 续航，还有线控底盘。爱范儿 · 董车会",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "摸摸鱼 · 爱范儿",
+        "title": "18.79 万元起！比亚迪唐 EV 正式上市，砍掉七座换来 850km 续航，还有线控底盘",
+        "url": "https://www.ifanr.com/1691381",
+        "description": "爱范儿 · 董车会",
+        "paragraphs": [
+          "爱范儿 · 董车会"
+        ],
+        "imageUrl": "",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "摸摸鱼 · 爱范儿",
+        "title": "18.79 万元起！比亚迪唐 EV 正式上市，砍掉七座换来 850km 续航，还有线控底盘",
+        "url": "https://www.ifanr.com/1691381",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "摸摸鱼 · 爱范儿榜单页",
+        "title": "爱范儿",
+        "url": "https://momoyu.cc/",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-爱范儿-3-E5AE9EE6B58BE5B08FE8B186EFBC9AE4B8BB",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "爱范儿",
+    "titleZh": "实测小豆：主动办事的背后，AI 正在走向每一个人",
+    "summaryZh": "2026-11-25 摸摸鱼 · 爱范儿第 3 名。爱范儿 · 公司",
+    "whyItMatters": "收录原因：进入爱范儿前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "摸摸鱼 · 爱范儿",
+      "摸摸鱼",
+      "爱范儿"
+    ],
+    "rank": 3,
+    "heatScore": 94,
+    "importanceScore": 94,
+    "confidence": "confirmed",
+    "thumbnailUrl": "",
+    "preferenceTags": [
+      "爱范儿",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：摸摸鱼 · 爱范儿。",
+      "排名：爱范儿第 3 名。",
+      "具体信息：实测小豆：主动办事的背后，AI 正在走向每一个人。爱范儿 · 公司",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "摸摸鱼 · 爱范儿",
+        "title": "实测小豆：主动办事的背后，AI 正在走向每一个人",
+        "url": "https://www.ifanr.com/1691355",
+        "description": "爱范儿 · 公司",
+        "paragraphs": [
+          "爱范儿 · 公司"
+        ],
+        "imageUrl": "",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "摸摸鱼 · 爱范儿",
+        "title": "实测小豆：主动办事的背后，AI 正在走向每一个人",
+        "url": "https://www.ifanr.com/1691355",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "摸摸鱼 · 爱范儿榜单页",
+        "title": "爱范儿",
+        "url": "https://momoyu.cc/",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-爱范儿-4-E58D8EE4B8BAE58F91E5B883E4BA86E5A4A7",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "爱范儿",
+    "titleZh": "华为发布了大折叠手机和小折叠电脑，但 1 亿鸿蒙设备才是最大的亮点",
+    "summaryZh": "2026-11-25 摸摸鱼 · 爱范儿第 4 名。爱范儿 · 产品",
+    "whyItMatters": "收录原因：进入爱范儿前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "摸摸鱼 · 爱范儿",
+      "摸摸鱼",
+      "爱范儿"
+    ],
+    "rank": 4,
+    "heatScore": 91,
+    "importanceScore": 91,
+    "confidence": "confirmed",
+    "thumbnailUrl": "",
+    "preferenceTags": [
+      "爱范儿",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：摸摸鱼 · 爱范儿。",
+      "排名：爱范儿第 4 名。",
+      "具体信息：华为发布了大折叠手机和小折叠电脑，但 1 亿鸿蒙设备才是最大的亮点。爱范儿 · 产品",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "摸摸鱼 · 爱范儿",
+        "title": "华为发布了大折叠手机和小折叠电脑，但 1 亿鸿蒙设备才是最大的亮点",
+        "url": "https://www.ifanr.com/1691302",
+        "description": "爱范儿 · 产品",
+        "paragraphs": [
+          "爱范儿 · 产品"
+        ],
+        "imageUrl": "",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "摸摸鱼 · 爱范儿",
+        "title": "华为发布了大折叠手机和小折叠电脑，但 1 亿鸿蒙设备才是最大的亮点",
+        "url": "https://www.ifanr.com/1691302",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "摸摸鱼 · 爱范儿榜单页",
+        "title": "爱范儿",
+        "url": "https://momoyu.cc/",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-爱范儿-5-E59CA8E4B880E4B8AAE995BFE69C9FE79BB8",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "爱范儿",
+    "titleZh": "在一个长期相信考试可以改变命运的社会里，AI 已经开始动摇人们对成绩的信任",
+    "summaryZh": "2026-11-25 摸摸鱼 · 爱范儿第 5 名。爱范儿 · 人物",
+    "whyItMatters": "收录原因：进入爱范儿前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "摸摸鱼 · 爱范儿",
+      "摸摸鱼",
+      "爱范儿"
+    ],
+    "rank": 5,
+    "heatScore": 88,
+    "importanceScore": 88,
+    "confidence": "confirmed",
+    "thumbnailUrl": "",
+    "preferenceTags": [
+      "爱范儿",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：摸摸鱼 · 爱范儿。",
+      "排名：爱范儿第 5 名。",
+      "具体信息：在一个长期相信考试可以改变命运的社会里，AI 已经开始动摇人们对成绩的信任。爱范儿 · 人物",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "摸摸鱼 · 爱范儿",
+        "title": "在一个长期相信考试可以改变命运的社会里，AI 已经开始动摇人们对成绩的信任",
+        "url": "https://www.ifanr.com/1691270",
+        "description": "爱范儿 · 人物",
+        "paragraphs": [
+          "爱范儿 · 人物"
+        ],
+        "imageUrl": "",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "摸摸鱼 · 爱范儿",
+        "title": "在一个长期相信考试可以改变命运的社会里，AI 已经开始动摇人们对成绩的信任",
+        "url": "https://www.ifanr.com/1691270",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "摸摸鱼 · 爱范儿榜单页",
+        "title": "爱范儿",
+        "url": "https://momoyu.cc/",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-爱范儿-6-E8AF95E794A8E69C9FE5B7B2E588B0EFBC8C",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "爱范儿",
+    "titleZh": "试用期已到，苹果开始给 AI 收费了 | AGI",
+    "summaryZh": "2026-11-25 摸摸鱼 · 爱范儿第 6 名。爱范儿 · 公司",
+    "whyItMatters": "收录原因：进入爱范儿前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "摸摸鱼 · 爱范儿",
+      "摸摸鱼",
+      "爱范儿"
+    ],
+    "rank": 6,
+    "heatScore": 85,
+    "importanceScore": 85,
+    "confidence": "confirmed",
+    "thumbnailUrl": "",
+    "preferenceTags": [
+      "爱范儿",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：摸摸鱼 · 爱范儿。",
+      "排名：爱范儿第 6 名。",
       "具体信息：试用期已到，苹果开始给 AI 收费了 | AGI。爱范儿 · 公司",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
@@ -7302,7 +8217,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "爱范儿 · 公司"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -7310,23 +8225,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "摸摸鱼 · 爱范儿",
         "title": "试用期已到，苹果开始给 AI 收费了 | AGI",
         "url": "https://www.ifanr.com/1691186",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 爱范儿榜单页",
         "title": "爱范儿",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-爱范儿-2-iPhone20E79BB8E69CBAE68E8CE997A8E4BA",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-爱范儿-7-iPhone20E79BB8E69CBAE68E8CE997A8E4BA",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "爱范儿",
     "titleZh": "iPhone 相机掌门人退休：他把果味做成标杆，也制造了争议",
-    "summaryZh": "2026-11-24 摸摸鱼 · 爱范儿第 2 名。爱范儿 · 人物",
+    "summaryZh": "2026-11-25 摸摸鱼 · 爱范儿第 7 名。爱范儿 · 人物",
     "whyItMatters": "收录原因：进入爱范儿前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -7337,9 +8252,9 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "摸摸鱼",
       "爱范儿"
     ],
-    "rank": 2,
-    "heatScore": 97,
-    "importanceScore": 97,
+    "rank": 7,
+    "heatScore": 82,
+    "importanceScore": 82,
     "confidence": "confirmed",
     "thumbnailUrl": "",
     "preferenceTags": [
@@ -7347,9 +8262,9 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 爱范儿。",
-      "排名：爱范儿第 2 名。",
+      "排名：爱范儿第 7 名。",
       "具体信息：iPhone 相机掌门人退休：他把果味做成标杆，也制造了争议。爱范儿 · 人物",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
@@ -7363,7 +8278,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "爱范儿 · 人物"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -7371,23 +8286,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "摸摸鱼 · 爱范儿",
         "title": "iPhone 相机掌门人退休：他把果味做成标杆，也制造了争议",
         "url": "https://www.ifanr.com/1691162",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 爱范儿榜单页",
         "title": "爱范儿",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-爱范儿-3-E5889AE5889AEFBC8CClaude20E9BB8EE69B",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-爱范儿-8-E5889AE5889AEFBC8CClaude20E9BB8EE69B",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "爱范儿",
     "titleZh": "刚刚，Claude 黎曼猜想证明的主导者回应一切",
-    "summaryZh": "2026-11-24 摸摸鱼 · 爱范儿第 3 名。爱范儿 · 公司",
+    "summaryZh": "2026-11-25 摸摸鱼 · 爱范儿第 8 名。爱范儿 · 公司",
     "whyItMatters": "收录原因：进入爱范儿前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -7398,9 +8313,9 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "摸摸鱼",
       "爱范儿"
     ],
-    "rank": 3,
-    "heatScore": 94,
-    "importanceScore": 94,
+    "rank": 8,
+    "heatScore": 79,
+    "importanceScore": 79,
     "confidence": "confirmed",
     "thumbnailUrl": "",
     "preferenceTags": [
@@ -7408,9 +8323,9 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 爱范儿。",
-      "排名：爱范儿第 3 名。",
+      "排名：爱范儿第 8 名。",
       "具体信息：刚刚，Claude 黎曼猜想证明的主导者回应一切。爱范儿 · 公司",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
@@ -7424,7 +8339,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "爱范儿 · 公司"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -7432,328 +8347,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "摸摸鱼 · 爱范儿",
         "title": "刚刚，Claude 黎曼猜想证明的主导者回应一切",
         "url": "https://www.ifanr.com/1691152",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 爱范儿榜单页",
         "title": "爱范儿",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-爱范儿-4-E697A9E68AA5E9BB84E4BB81E58B8BE59B9E",
-    "date": "2026-11-24",
-    "channel": "hot_rankings",
-    "section": "爱范儿",
-    "titleZh": "早报黄仁勋回归，英伟达股价一夜暴涨31%《复仇者联盟5》发布终极预告3399起，荣耀700系列发布",
-    "summaryZh": "2026-11-24 摸摸鱼 · 爱范儿第 4 名。爱范儿 · 早报",
-    "whyItMatters": "收录原因：进入爱范儿前列，代表截止本次更新时该平台的高热度内容。",
-    "regions": [
-      "中国"
-    ],
-    "people": [],
-    "platforms": [
-      "摸摸鱼 · 爱范儿",
-      "摸摸鱼",
-      "爱范儿"
-    ],
-    "rank": 4,
-    "heatScore": 91,
-    "importanceScore": 91,
-    "confidence": "confirmed",
-    "thumbnailUrl": "",
-    "preferenceTags": [
-      "爱范儿",
-      "平台热榜"
-    ],
-    "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
-      "平台：摸摸鱼 · 爱范儿。",
-      "排名：爱范儿第 4 名。",
-      "具体信息：早报黄仁勋回归，英伟达股价一夜暴涨31%《复仇者联盟5》发布终极预告3399起，荣耀700系列发布。爱范儿 · 早报",
-      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
-    ],
-    "sourceSnapshots": [
-      {
-        "publisher": "摸摸鱼 · 爱范儿",
-        "title": "早报黄仁勋回归，英伟达股价一夜暴涨31%《复仇者联盟5》发布终极预告3399起，荣耀700系列发布",
-        "url": "https://www.ifanr.com/1691119",
-        "description": "爱范儿 · 早报",
-        "paragraphs": [
-          "爱范儿 · 早报"
-        ],
-        "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
-      }
-    ],
-    "sources": [
-      {
-        "publisher": "摸摸鱼 · 爱范儿",
-        "title": "早报黄仁勋回归，英伟达股价一夜暴涨31%《复仇者联盟5》发布终极预告3399起，荣耀700系列发布",
-        "url": "https://www.ifanr.com/1691119",
-        "publishedAt": "2026-11-24 08:00"
-      },
-      {
-        "publisher": "摸摸鱼 · 爱范儿榜单页",
-        "title": "爱范儿",
-        "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-24-hot-爱范儿-5-E5889AE5889AEFBC8CE9BB84E4BB81E58B8B",
-    "date": "2026-11-24",
-    "channel": "hot_rankings",
-    "section": "爱范儿",
-    "titleZh": "刚刚，黄仁勋重返英伟达！董事会全票通过，盘前大涨 30%",
-    "summaryZh": "2026-11-24 摸摸鱼 · 爱范儿第 5 名。爱范儿 · 公司",
-    "whyItMatters": "收录原因：进入爱范儿前列，代表截止本次更新时该平台的高热度内容。",
-    "regions": [
-      "中国"
-    ],
-    "people": [],
-    "platforms": [
-      "摸摸鱼 · 爱范儿",
-      "摸摸鱼",
-      "爱范儿"
-    ],
-    "rank": 5,
-    "heatScore": 88,
-    "importanceScore": 88,
-    "confidence": "confirmed",
-    "thumbnailUrl": "",
-    "preferenceTags": [
-      "爱范儿",
-      "平台热榜"
-    ],
-    "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
-      "平台：摸摸鱼 · 爱范儿。",
-      "排名：爱范儿第 5 名。",
-      "具体信息：刚刚，黄仁勋重返英伟达！董事会全票通过，盘前大涨 30%。爱范儿 · 公司",
-      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
-    ],
-    "sourceSnapshots": [
-      {
-        "publisher": "摸摸鱼 · 爱范儿",
-        "title": "刚刚，黄仁勋重返英伟达！董事会全票通过，盘前大涨 30%",
-        "url": "https://www.ifanr.com/1691103",
-        "description": "爱范儿 · 公司",
-        "paragraphs": [
-          "爱范儿 · 公司"
-        ],
-        "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
-      }
-    ],
-    "sources": [
-      {
-        "publisher": "摸摸鱼 · 爱范儿",
-        "title": "刚刚，黄仁勋重返英伟达！董事会全票通过，盘前大涨 30%",
-        "url": "https://www.ifanr.com/1691103",
-        "publishedAt": "2026-11-24 08:00"
-      },
-      {
-        "publisher": "摸摸鱼 · 爱范儿榜单页",
-        "title": "爱范儿",
-        "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-24-hot-爱范儿-6-E7AA81E58F91EFBC81E9BB84E4BB81E58B8B",
-    "date": "2026-11-24",
-    "channel": "hot_rankings",
-    "section": "爱范儿",
-    "titleZh": "突发！黄仁勋恢复英伟达 CEO 职位，董事会全票通过",
-    "summaryZh": "2026-11-24 摸摸鱼 · 爱范儿第 6 名。爱范儿 · 公司",
-    "whyItMatters": "收录原因：进入爱范儿前列，代表截止本次更新时该平台的高热度内容。",
-    "regions": [
-      "中国"
-    ],
-    "people": [],
-    "platforms": [
-      "摸摸鱼 · 爱范儿",
-      "摸摸鱼",
-      "爱范儿"
-    ],
-    "rank": 6,
-    "heatScore": 85,
-    "importanceScore": 85,
-    "confidence": "confirmed",
-    "thumbnailUrl": "",
-    "preferenceTags": [
-      "爱范儿",
-      "平台热榜"
-    ],
-    "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
-      "平台：摸摸鱼 · 爱范儿。",
-      "排名：爱范儿第 6 名。",
-      "具体信息：突发！黄仁勋恢复英伟达 CEO 职位，董事会全票通过。爱范儿 · 公司",
-      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
-    ],
-    "sourceSnapshots": [
-      {
-        "publisher": "摸摸鱼 · 爱范儿",
-        "title": "突发！黄仁勋恢复英伟达 CEO 职位，董事会全票通过",
-        "url": "https://www.ifanr.com/1691096",
-        "description": "爱范儿 · 公司",
-        "paragraphs": [
-          "爱范儿 · 公司"
-        ],
-        "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
-      }
-    ],
-    "sources": [
-      {
-        "publisher": "摸摸鱼 · 爱范儿",
-        "title": "突发！黄仁勋恢复英伟达 CEO 职位，董事会全票通过",
-        "url": "https://www.ifanr.com/1691096",
-        "publishedAt": "2026-11-24 08:00"
-      },
-      {
-        "publisher": "摸摸鱼 · 爱范儿榜单页",
-        "title": "爱范儿",
-        "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-24-hot-爱范儿-7-AI20E9998DE69CACE5A29EE7AC91EFBC8CE5",
-    "date": "2026-11-24",
-    "channel": "hot_rankings",
-    "section": "爱范儿",
-    "titleZh": "AI 降本增笑，全世界都在被迫接受审美大降级",
-    "summaryZh": "2026-11-24 摸摸鱼 · 爱范儿第 7 名。爱范儿 · AIGC",
-    "whyItMatters": "收录原因：进入爱范儿前列，代表截止本次更新时该平台的高热度内容。",
-    "regions": [
-      "中国"
-    ],
-    "people": [],
-    "platforms": [
-      "摸摸鱼 · 爱范儿",
-      "摸摸鱼",
-      "爱范儿"
-    ],
-    "rank": 7,
-    "heatScore": 82,
-    "importanceScore": 82,
-    "confidence": "confirmed",
-    "thumbnailUrl": "",
-    "preferenceTags": [
-      "爱范儿",
-      "平台热榜"
-    ],
-    "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
-      "平台：摸摸鱼 · 爱范儿。",
-      "排名：爱范儿第 7 名。",
-      "具体信息：AI 降本增笑，全世界都在被迫接受审美大降级。爱范儿 · AIGC",
-      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
-    ],
-    "sourceSnapshots": [
-      {
-        "publisher": "摸摸鱼 · 爱范儿",
-        "title": "AI 降本增笑，全世界都在被迫接受审美大降级",
-        "url": "https://www.ifanr.com/1691079",
-        "description": "爱范儿 · AIGC",
-        "paragraphs": [
-          "爱范儿 · AIGC"
-        ],
-        "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
-      }
-    ],
-    "sources": [
-      {
-        "publisher": "摸摸鱼 · 爱范儿",
-        "title": "AI 降本增笑，全世界都在被迫接受审美大降级",
-        "url": "https://www.ifanr.com/1691079",
-        "publishedAt": "2026-11-24 08:00"
-      },
-      {
-        "publisher": "摸摸鱼 · 爱范儿榜单页",
-        "title": "爱范儿",
-        "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-24-hot-爱范儿-8-E887AAE58F98E9878FE58F91E5B88320WALL",
-    "date": "2026-11-24",
-    "channel": "hot_rankings",
-    "section": "爱范儿",
-    "titleZh": "自变量发布 WALL-API-1.0，主流榜单超越 Astra，扛起具身智能预训练的大旗",
-    "summaryZh": "2026-11-24 摸摸鱼 · 爱范儿第 8 名。爱范儿 · 公司",
-    "whyItMatters": "收录原因：进入爱范儿前列，代表截止本次更新时该平台的高热度内容。",
-    "regions": [
-      "中国"
-    ],
-    "people": [],
-    "platforms": [
-      "摸摸鱼 · 爱范儿",
-      "摸摸鱼",
-      "爱范儿"
-    ],
-    "rank": 8,
-    "heatScore": 79,
-    "importanceScore": 79,
-    "confidence": "confirmed",
-    "thumbnailUrl": "",
-    "preferenceTags": [
-      "爱范儿",
-      "平台热榜"
-    ],
-    "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
-      "平台：摸摸鱼 · 爱范儿。",
-      "排名：爱范儿第 8 名。",
-      "具体信息：自变量发布 WALL-API-1.0，主流榜单超越 Astra，扛起具身智能预训练的大旗。爱范儿 · 公司",
-      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
-    ],
-    "sourceSnapshots": [
-      {
-        "publisher": "摸摸鱼 · 爱范儿",
-        "title": "自变量发布 WALL-API-1.0，主流榜单超越 Astra，扛起具身智能预训练的大旗",
-        "url": "https://www.ifanr.com/1691043",
-        "description": "爱范儿 · 公司",
-        "paragraphs": [
-          "爱范儿 · 公司"
-        ],
-        "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
-      }
-    ],
-    "sources": [
-      {
-        "publisher": "摸摸鱼 · 爱范儿",
-        "title": "自变量发布 WALL-API-1.0，主流榜单超越 Astra，扛起具身智能预训练的大旗",
-        "url": "https://www.ifanr.com/1691043",
-        "publishedAt": "2026-11-24 08:00"
-      },
-      {
-        "publisher": "摸摸鱼 · 爱范儿榜单页",
-        "title": "爱范儿",
-        "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-24-hot-CSDN-1-AIE68EA5E585A5E5A4A7E6A8A1E59E8BSDKE",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-CSDN-1-E8AEA1E7AE97E69CBAE7BD91E7BB9CE7AF87",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "CSDN",
-    "titleZh": "AI接入大模型SDK解决接口连接异常问题",
-    "summaryZh": "2026-11-24 摸摸鱼 · CSDN第 1 名。CSDN",
+    "titleZh": "计算机网络篇25：应用层——HTTPS 协议原理：非对称加密协商密钥，CA 证书挡住中间人",
+    "summaryZh": "2026-11-25 摸摸鱼 · CSDN第 1 名。CSDN",
     "whyItMatters": "收录原因：进入CSDN前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -7774,70 +8384,9 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · CSDN。",
       "排名：CSDN第 1 名。",
-      "具体信息：AI接入大模型SDK解决接口连接异常问题。CSDN",
-      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
-    ],
-    "sourceSnapshots": [
-      {
-        "publisher": "摸摸鱼 · CSDN",
-        "title": "AI接入大模型SDK解决接口连接异常问题",
-        "url": "https://blog.csdn.net/2401_89899187/article/details/170773966",
-        "description": "CSDN",
-        "paragraphs": [
-          "CSDN"
-        ],
-        "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
-      }
-    ],
-    "sources": [
-      {
-        "publisher": "摸摸鱼 · CSDN",
-        "title": "AI接入大模型SDK解决接口连接异常问题",
-        "url": "https://blog.csdn.net/2401_89899187/article/details/170773966",
-        "publishedAt": "2026-11-24 08:00"
-      },
-      {
-        "publisher": "摸摸鱼 · CSDN榜单页",
-        "title": "CSDN",
-        "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-24-hot-CSDN-2-E8AEA1E7AE97E69CBAE7BD91E7BB9CE7AF87",
-    "date": "2026-11-24",
-    "channel": "hot_rankings",
-    "section": "CSDN",
-    "titleZh": "计算机网络篇25：应用层——HTTPS 协议原理：非对称加密协商密钥，CA 证书挡住中间人",
-    "summaryZh": "2026-11-24 摸摸鱼 · CSDN第 2 名。CSDN",
-    "whyItMatters": "收录原因：进入CSDN前列，代表截止本次更新时该平台的高热度内容。",
-    "regions": [
-      "中国"
-    ],
-    "people": [],
-    "platforms": [
-      "摸摸鱼 · CSDN",
-      "摸摸鱼",
-      "CSDN"
-    ],
-    "rank": 2,
-    "heatScore": 97,
-    "importanceScore": 97,
-    "confidence": "confirmed",
-    "thumbnailUrl": "",
-    "preferenceTags": [
-      "CSDN",
-      "平台热榜"
-    ],
-    "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
-      "平台：摸摸鱼 · CSDN。",
-      "排名：CSDN第 2 名。",
       "具体信息：计算机网络篇25：应用层——HTTPS 协议原理：非对称加密协商密钥，CA 证书挡住中间人。CSDN",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
@@ -7851,7 +8400,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "CSDN"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -7859,23 +8408,84 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "摸摸鱼 · CSDN",
         "title": "计算机网络篇25：应用层——HTTPS 协议原理：非对称加密协商密钥，CA 证书挡住中间人",
         "url": "https://blog.csdn.net/2502_94387000/article/details/171162414",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · CSDN榜单页",
         "title": "CSDN",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-CSDN-3-E68A8A20mpv20E690ACE4B88AE9B8BFE8929",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-CSDN-2-DeepSeek20Harness20Windows",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "CSDN",
-    "titleZh": "把 mpv 搬上鸿蒙 PC：不做壳从交叉编译到 OHAudio 驱动的原生播放器移植实战",
-    "summaryZh": "2026-11-24 摸摸鱼 · CSDN第 3 名。CSDN",
+    "titleZh": "DeepSeek Harness Windows部署教程：Agent工作区工具调用与远程访问",
+    "summaryZh": "2026-11-25 摸摸鱼 · CSDN第 2 名。CSDN",
+    "whyItMatters": "收录原因：进入CSDN前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "摸摸鱼 · CSDN",
+      "摸摸鱼",
+      "CSDN"
+    ],
+    "rank": 2,
+    "heatScore": 97,
+    "importanceScore": 97,
+    "confidence": "confirmed",
+    "thumbnailUrl": "",
+    "preferenceTags": [
+      "CSDN",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：摸摸鱼 · CSDN。",
+      "排名：CSDN第 2 名。",
+      "具体信息：DeepSeek Harness Windows部署教程：Agent工作区工具调用与远程访问。CSDN",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "摸摸鱼 · CSDN",
+        "title": "DeepSeek Harness Windows部署教程：Agent工作区工具调用与远程访问",
+        "url": "https://blog.csdn.net/weixin_42878111/article/details/171228469",
+        "description": "CSDN",
+        "paragraphs": [
+          "CSDN"
+        ],
+        "imageUrl": "",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "摸摸鱼 · CSDN",
+        "title": "DeepSeek Harness Windows部署教程：Agent工作区工具调用与远程访问",
+        "url": "https://blog.csdn.net/weixin_42878111/article/details/171228469",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "摸摸鱼 · CSDN榜单页",
+        "title": "CSDN",
+        "url": "https://momoyu.cc/",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-CSDN-3-AIE68EA5E585A5E5A4A7E6A8A1E59E8BSDKE",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "CSDN",
+    "titleZh": "AI接入大模型SDK解决接口连接异常问题",
+    "summaryZh": "2026-11-25 摸摸鱼 · CSDN第 3 名。CSDN",
     "whyItMatters": "收录原因：进入CSDN前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -7896,47 +8506,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · CSDN。",
       "排名：CSDN第 3 名。",
-      "具体信息：把 mpv 搬上鸿蒙 PC：不做壳从交叉编译到 OHAudio 驱动的原生播放器移植实战。CSDN",
+      "具体信息：AI接入大模型SDK解决接口连接异常问题。CSDN",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · CSDN",
-        "title": "把 mpv 搬上鸿蒙 PC：不做壳从交叉编译到 OHAudio 驱动的原生播放器移植实战",
-        "url": "https://blog.csdn.net/a1657054242/article/details/171159741",
+        "title": "AI接入大模型SDK解决接口连接异常问题",
+        "url": "https://blog.csdn.net/2401_89899187/article/details/170773966",
         "description": "CSDN",
         "paragraphs": [
           "CSDN"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · CSDN",
-        "title": "把 mpv 搬上鸿蒙 PC：不做壳从交叉编译到 OHAudio 驱动的原生播放器移植实战",
-        "url": "https://blog.csdn.net/a1657054242/article/details/171159741",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "AI接入大模型SDK解决接口连接异常问题",
+        "url": "https://blog.csdn.net/2401_89899187/article/details/170773966",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · CSDN榜单页",
         "title": "CSDN",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-CSDN-4-E4B880E4B8AAE5AE8CE695B4E6A188E4BE8B",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-CSDN-4-AIE699BAE883BDE4BD93Claude20Code20E5",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "CSDN",
-    "titleZh": "一个完整案例：用 Spring AI 做工单智能分派（系列收官）",
-    "summaryZh": "2026-11-24 摸摸鱼 · CSDN第 4 名。CSDN",
+    "titleZh": "AI智能体Claude Code 多Agent 协作实现企业级文档合规性项目开发实战详解",
+    "summaryZh": "2026-11-25 摸摸鱼 · CSDN第 4 名。CSDN",
     "whyItMatters": "收录原因：进入CSDN前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -7957,47 +8567,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · CSDN。",
       "排名：CSDN第 4 名。",
-      "具体信息：一个完整案例：用 Spring AI 做工单智能分派（系列收官）。CSDN",
+      "具体信息：AI智能体Claude Code 多Agent 协作实现企业级文档合规性项目开发实战详解。CSDN",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · CSDN",
-        "title": "一个完整案例：用 Spring AI 做工单智能分派（系列收官）",
-        "url": "https://blog.csdn.net/sinat_41617212/article/details/171179083",
+        "title": "AI智能体Claude Code 多Agent 协作实现企业级文档合规性项目开发实战详解",
+        "url": "https://blog.csdn.net/zhangcongyi420/article/details/170561793",
         "description": "CSDN",
         "paragraphs": [
           "CSDN"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · CSDN",
-        "title": "一个完整案例：用 Spring AI 做工单智能分派（系列收官）",
-        "url": "https://blog.csdn.net/sinat_41617212/article/details/171179083",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "AI智能体Claude Code 多Agent 协作实现企业级文档合规性项目开发实战详解",
+        "url": "https://blog.csdn.net/zhangcongyi420/article/details/170561793",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · CSDN榜单页",
         "title": "CSDN",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-CSDN-5-AI20E6B58BE8AF84E9809AE794A8E5B7A5E5",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-CSDN-5-E58D8EE4B8BAE4BA91E7A081E98193C2B7E5",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "CSDN",
-    "titleZh": "AI 测评通用工具 vs Calliper：合同标书版本比对，为什么通用工具不够用",
-    "summaryZh": "2026-11-24 摸摸鱼 · CSDN第 5 名。CSDN",
+    "titleZh": "华为云码道·命题二一次重试会扣两次库存吗Agent Space 三模型同题实测",
+    "summaryZh": "2026-11-25 摸摸鱼 · CSDN第 5 名。CSDN",
     "whyItMatters": "收录原因：进入CSDN前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -8018,47 +8628,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · CSDN。",
       "排名：CSDN第 5 名。",
-      "具体信息：AI 测评通用工具 vs Calliper：合同标书版本比对，为什么通用工具不够用。CSDN",
+      "具体信息：华为云码道·命题二一次重试会扣两次库存吗Agent Space 三模型同题实测。CSDN",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · CSDN",
-        "title": "AI 测评通用工具 vs Calliper：合同标书版本比对，为什么通用工具不够用",
-        "url": "https://blog.csdn.net/2402_87298751/article/details/171243552",
+        "title": "华为云码道·命题二一次重试会扣两次库存吗Agent Space 三模型同题实测",
+        "url": "https://blog.csdn.net/hanwangyyds/article/details/171197564",
         "description": "CSDN",
         "paragraphs": [
           "CSDN"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · CSDN",
-        "title": "AI 测评通用工具 vs Calliper：合同标书版本比对，为什么通用工具不够用",
-        "url": "https://blog.csdn.net/2402_87298751/article/details/171243552",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "华为云码道·命题二一次重试会扣两次库存吗Agent Space 三模型同题实测",
+        "url": "https://blog.csdn.net/hanwangyyds/article/details/171197564",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · CSDN榜单页",
         "title": "CSDN",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-CSDN-6-AIE699BAE883BDE4BD93Claude20Code20E5",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-CSDN-6-E5BC80E6BA90L3E99D99E68081E58F96E8AF",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "CSDN",
-    "titleZh": "AI智能体Claude Code 多Agent 协作实现企业级文档合规性项目开发实战详解",
-    "summaryZh": "2026-11-24 摸摸鱼 · CSDN第 6 名。CSDN",
+    "titleZh": "开源L3静态取证一页纸综述Apache DataFusion：Rust 构建的模块化 SQL 查询引擎",
+    "summaryZh": "2026-11-25 摸摸鱼 · CSDN第 6 名。CSDN",
     "whyItMatters": "收录原因：进入CSDN前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -8079,47 +8689,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · CSDN。",
       "排名：CSDN第 6 名。",
-      "具体信息：AI智能体Claude Code 多Agent 协作实现企业级文档合规性项目开发实战详解。CSDN",
+      "具体信息：开源L3静态取证一页纸综述Apache DataFusion：Rust 构建的模块化 SQL 查询引擎。CSDN",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · CSDN",
-        "title": "AI智能体Claude Code 多Agent 协作实现企业级文档合规性项目开发实战详解",
-        "url": "https://blog.csdn.net/zhangcongyi420/article/details/170561793",
+        "title": "开源L3静态取证一页纸综述Apache DataFusion：Rust 构建的模块化 SQL 查询引擎",
+        "url": "https://blog.csdn.net/TunerT_TQ/article/details/171193079",
         "description": "CSDN",
         "paragraphs": [
           "CSDN"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · CSDN",
-        "title": "AI智能体Claude Code 多Agent 协作实现企业级文档合规性项目开发实战详解",
-        "url": "https://blog.csdn.net/zhangcongyi420/article/details/170561793",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "开源L3静态取证一页纸综述Apache DataFusion：Rust 构建的模块化 SQL 查询引擎",
+        "url": "https://blog.csdn.net/TunerT_TQ/article/details/171193079",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · CSDN榜单页",
         "title": "CSDN",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-CSDN-7-Spring20Cloud20Gateway202B20K",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-CSDN-7-E9B8BFE89299PCE58685E5B58CWebEFBC9Ar",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "CSDN",
-    "titleZh": "Spring Cloud Gateway + Kubernetes：网关设计与云原生部署实战",
-    "summaryZh": "2026-11-24 摸摸鱼 · CSDN第 7 名。CSDN",
+    "titleZh": "鸿蒙PC内嵌Web：rawfile页面与JS双向桥",
+    "summaryZh": "2026-11-25 摸摸鱼 · CSDN第 7 名。CSDN",
     "whyItMatters": "收录原因：进入CSDN前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -8140,47 +8750,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · CSDN。",
       "排名：CSDN第 7 名。",
-      "具体信息：Spring Cloud Gateway + Kubernetes：网关设计与云原生部署实战。CSDN",
+      "具体信息：鸿蒙PC内嵌Web：rawfile页面与JS双向桥。CSDN",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · CSDN",
-        "title": "Spring Cloud Gateway + Kubernetes：网关设计与云原生部署实战",
-        "url": "https://blog.csdn.net/vipxieliang/article/details/171155426",
+        "title": "鸿蒙PC内嵌Web：rawfile页面与JS双向桥",
+        "url": "https://blog.csdn.net/ldsweet/article/details/171316827",
         "description": "CSDN",
         "paragraphs": [
           "CSDN"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · CSDN",
-        "title": "Spring Cloud Gateway + Kubernetes：网关设计与云原生部署实战",
-        "url": "https://blog.csdn.net/vipxieliang/article/details/171155426",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "鸿蒙PC内嵌Web：rawfile页面与JS双向桥",
+        "url": "https://blog.csdn.net/ldsweet/article/details/171316827",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · CSDN榜单页",
         "title": "CSDN",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-CSDN-8-E4BABAE5B7A5E699BAE883BDE9A9B1E58AA8",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-CSDN-8-AIE68A80E69CAFE5ADA6E4B9A0E6A8A1E59E",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "CSDN",
-    "titleZh": "人工智能驱动的电催化研究-11导数偏导数链式法则与积分直觉",
-    "summaryZh": "2026-11-24 摸摸鱼 · CSDN第 8 名。CSDN",
+    "titleZh": "AI技术学习模型API接入：Java调用大语言模型多轮对话与结构化输出",
+    "summaryZh": "2026-11-25 摸摸鱼 · CSDN第 8 名。CSDN",
     "whyItMatters": "收录原因：进入CSDN前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -8201,47 +8811,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · CSDN。",
       "排名：CSDN第 8 名。",
-      "具体信息：人工智能驱动的电催化研究-11导数偏导数链式法则与积分直觉。CSDN",
+      "具体信息：AI技术学习模型API接入：Java调用大语言模型多轮对话与结构化输出。CSDN",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · CSDN",
-        "title": "人工智能驱动的电催化研究-11导数偏导数链式法则与积分直觉",
-        "url": "https://blog.csdn.net/2402_84593233/article/details/171215899",
+        "title": "AI技术学习模型API接入：Java调用大语言模型多轮对话与结构化输出",
+        "url": "https://blog.csdn.net/2401_86112610/article/details/171094336",
         "description": "CSDN",
         "paragraphs": [
           "CSDN"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · CSDN",
-        "title": "人工智能驱动的电催化研究-11导数偏导数链式法则与积分直觉",
-        "url": "https://blog.csdn.net/2402_84593233/article/details/171215899",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "AI技术学习模型API接入：Java调用大语言模型多轮对话与结构化输出",
+        "url": "https://blog.csdn.net/2401_86112610/article/details/171094336",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · CSDN榜单页",
         "title": "CSDN",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-虎嗅-1-10E5B9B4E58685E6B688E781ADE5A49AE695",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-虎嗅-1-E68993E5BC80E8B186E58C85EFBC8CE5B0B1",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "虎嗅",
-    "titleZh": "10年内消灭多数癌症，AI抗癌，离普通人还有多远",
-    "summaryZh": "2026-11-24 摸摸鱼 · 虎嗅第 1 名，热度 49。虎嗅 · 49秒前",
+    "titleZh": "打开豆包，就进抖音",
+    "summaryZh": "2026-11-25 摸摸鱼 · 虎嗅第 1 名，热度 13。虎嗅 · 13分钟前",
     "whyItMatters": "收录原因：进入虎嗅前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -8262,47 +8872,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 虎嗅。",
-      "排名：虎嗅第 1 名，热度 49。",
-      "具体信息：10年内消灭多数癌症，AI抗癌，离普通人还有多远。虎嗅 · 49秒前",
+      "排名：虎嗅第 1 名，热度 13。",
+      "具体信息：打开豆包，就进抖音。虎嗅 · 13分钟前",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · 虎嗅",
-        "title": "10年内消灭多数癌症，AI抗癌，离普通人还有多远",
-        "url": "https://www.huxiu.com/article/4906693.html",
-        "description": "虎嗅 · 49秒前",
+        "title": "打开豆包，就进抖音",
+        "url": "https://www.huxiu.com/article/4908303.html",
+        "description": "虎嗅 · 13分钟前",
         "paragraphs": [
-          "虎嗅 · 49秒前"
+          "虎嗅 · 13分钟前"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · 虎嗅",
-        "title": "10年内消灭多数癌症，AI抗癌，离普通人还有多远",
-        "url": "https://www.huxiu.com/article/4906693.html",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "打开豆包，就进抖音",
+        "url": "https://www.huxiu.com/article/4908303.html",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 虎嗅榜单页",
         "title": "虎嗅",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-虎嗅-2-E59CA8E58FA4E5B7B4EFBC8CE8BF88E998BF",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-虎嗅-2-E2809CE8BDACE4BABAE5B7A5E2809DE2809C",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "虎嗅",
-    "titleZh": "在古巴，迈阿密的汇款，中国的货船",
-    "summaryZh": "2026-11-24 摸摸鱼 · 虎嗅第 2 名，热度 8。虎嗅 · 8分钟前",
+    "titleZh": "“转人工”“转人工”“给我转人工！”",
+    "summaryZh": "2026-11-25 摸摸鱼 · 虎嗅第 2 名，热度 20。虎嗅 · 20分钟前",
     "whyItMatters": "收录原因：进入虎嗅前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -8323,47 +8933,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 虎嗅。",
-      "排名：虎嗅第 2 名，热度 8。",
-      "具体信息：在古巴，迈阿密的汇款，中国的货船。虎嗅 · 8分钟前",
+      "排名：虎嗅第 2 名，热度 20。",
+      "具体信息：“转人工”“转人工”“给我转人工！”。虎嗅 · 20分钟前",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · 虎嗅",
-        "title": "在古巴，迈阿密的汇款，中国的货船",
-        "url": "https://www.huxiu.com/article/4907992.html",
-        "description": "虎嗅 · 8分钟前",
+        "title": "“转人工”“转人工”“给我转人工！”",
+        "url": "https://www.huxiu.com/article/4908298.html",
+        "description": "虎嗅 · 20分钟前",
         "paragraphs": [
-          "虎嗅 · 8分钟前"
+          "虎嗅 · 20分钟前"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · 虎嗅",
-        "title": "在古巴，迈阿密的汇款，中国的货船",
-        "url": "https://www.huxiu.com/article/4907992.html",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "“转人工”“转人工”“给我转人工！”",
+        "url": "https://www.huxiu.com/article/4908298.html",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 虎嗅榜单页",
         "title": "虎嗅",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-虎嗅-3-E99FA9E59BBDE9AB98E88083EFBC8CE68A8A",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-虎嗅-3-E788B8E5A688E983BDE59CA8E794A8E79A84",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "虎嗅",
-    "titleZh": "韩国高考，把教育部长考没了",
-    "summaryZh": "2026-11-24 摸摸鱼 · 虎嗅第 3 名，热度 12。虎嗅 · 12分钟前",
+    "titleZh": "爸妈都在用的豆包，可能是互联网时代最后一款国民级应用",
+    "summaryZh": "2026-11-25 摸摸鱼 · 虎嗅第 3 名，热度 25。虎嗅 · 25分钟前",
     "whyItMatters": "收录原因：进入虎嗅前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -8384,47 +8994,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 虎嗅。",
-      "排名：虎嗅第 3 名，热度 12。",
-      "具体信息：韩国高考，把教育部长考没了。虎嗅 · 12分钟前",
+      "排名：虎嗅第 3 名，热度 25。",
+      "具体信息：爸妈都在用的豆包，可能是互联网时代最后一款国民级应用。虎嗅 · 25分钟前",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · 虎嗅",
-        "title": "韩国高考，把教育部长考没了",
-        "url": "https://www.huxiu.com/article/4907990.html",
-        "description": "虎嗅 · 12分钟前",
+        "title": "爸妈都在用的豆包，可能是互联网时代最后一款国民级应用",
+        "url": "https://www.huxiu.com/article/4908301.html",
+        "description": "虎嗅 · 25分钟前",
         "paragraphs": [
-          "虎嗅 · 12分钟前"
+          "虎嗅 · 25分钟前"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · 虎嗅",
-        "title": "韩国高考，把教育部长考没了",
-        "url": "https://www.huxiu.com/article/4907990.html",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "爸妈都在用的豆包，可能是互联网时代最后一款国民级应用",
+        "url": "https://www.huxiu.com/article/4908301.html",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 虎嗅榜单页",
         "title": "虎嗅",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-虎嗅-4-E5868DE6ACA1E68ABCE6B3A8E4BA91E88489",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-虎嗅-4-AIE2809CE8B68AE7958CE2809DE4B98BE590",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "虎嗅",
-    "titleZh": "再次押注云脉芯联，字节为什么看上这个“小”生意",
-    "summaryZh": "2026-11-24 摸摸鱼 · 虎嗅第 4 名，热度 17。虎嗅 · 17分钟前",
+    "titleZh": "AI“越界”之后，谁要为后果买单",
+    "summaryZh": "2026-11-25 摸摸鱼 · 虎嗅第 4 名，热度 43。虎嗅 · 43分钟前",
     "whyItMatters": "收录原因：进入虎嗅前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -8445,47 +9055,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 虎嗅。",
-      "排名：虎嗅第 4 名，热度 17。",
-      "具体信息：再次押注云脉芯联，字节为什么看上这个“小”生意。虎嗅 · 17分钟前",
+      "排名：虎嗅第 4 名，热度 43。",
+      "具体信息：AI“越界”之后，谁要为后果买单。虎嗅 · 43分钟前",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · 虎嗅",
-        "title": "再次押注云脉芯联，字节为什么看上这个“小”生意",
-        "url": "https://www.huxiu.com/article/4907986.html",
-        "description": "虎嗅 · 17分钟前",
+        "title": "AI“越界”之后，谁要为后果买单",
+        "url": "https://www.huxiu.com/article/4908297.html",
+        "description": "虎嗅 · 43分钟前",
         "paragraphs": [
-          "虎嗅 · 17分钟前"
+          "虎嗅 · 43分钟前"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · 虎嗅",
-        "title": "再次押注云脉芯联，字节为什么看上这个“小”生意",
-        "url": "https://www.huxiu.com/article/4907986.html",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "AI“越界”之后，谁要为后果买单",
+        "url": "https://www.huxiu.com/article/4908297.html",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 虎嗅榜单页",
         "title": "虎嗅",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-虎嗅-5-25E5B9B4250E5B9B42500E5B9B4EFBC8CE4B",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-虎嗅-5-E4BB8EE88289E88194E58E82E588B0300E4B",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "虎嗅",
-    "titleZh": "25年250年2500年，三个重叠历史时刻何以读懂今日美国",
-    "summaryZh": "2026-11-24 摸摸鱼 · 虎嗅第 5 名，热度 17。虎嗅 · 17分钟前",
+    "titleZh": "从肉联厂到300亿帝国，如今却将易主：一代“火腿肠大王”，为何突然退场",
+    "summaryZh": "2026-11-25 摸摸鱼 · 虎嗅第 5 名，热度 48。虎嗅 · 48分钟前",
     "whyItMatters": "收录原因：进入虎嗅前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -8506,47 +9116,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 虎嗅。",
-      "排名：虎嗅第 5 名，热度 17。",
-      "具体信息：25年250年2500年，三个重叠历史时刻何以读懂今日美国。虎嗅 · 17分钟前",
+      "排名：虎嗅第 5 名，热度 48。",
+      "具体信息：从肉联厂到300亿帝国，如今却将易主：一代“火腿肠大王”，为何突然退场。虎嗅 · 48分钟前",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · 虎嗅",
-        "title": "25年250年2500年，三个重叠历史时刻何以读懂今日美国",
-        "url": "https://www.huxiu.com/article/4907989.html",
-        "description": "虎嗅 · 17分钟前",
+        "title": "从肉联厂到300亿帝国，如今却将易主：一代“火腿肠大王”，为何突然退场",
+        "url": "https://www.huxiu.com/article/4908295.html",
+        "description": "虎嗅 · 48分钟前",
         "paragraphs": [
-          "虎嗅 · 17分钟前"
+          "虎嗅 · 48分钟前"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · 虎嗅",
-        "title": "25年250年2500年，三个重叠历史时刻何以读懂今日美国",
-        "url": "https://www.huxiu.com/article/4907989.html",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "从肉联厂到300亿帝国，如今却将易主：一代“火腿肠大王”，为何突然退场",
+        "url": "https://www.huxiu.com/article/4908295.html",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 虎嗅榜单页",
         "title": "虎嗅",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-虎嗅-6-E9BB84E4BB81E58B8BE2809CE786B9E5A683",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-虎嗅-6-E697A5E69CACE68A93E9ACBCE7BE8EE59BBD",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "虎嗅",
-    "titleZh": "黄仁勋“熹妃回宫”，但英伟达已不再是11天前的英伟达",
-    "summaryZh": "2026-11-24 摸摸鱼 · 虎嗅第 6 名，热度 18。虎嗅 · 18分钟前",
+    "titleZh": "日本抓鬼美国驱魔欧洲揍撒旦，“中国道士”在AI短剧里杀疯了",
+    "summaryZh": "2026-11-25 摸摸鱼 · 虎嗅第 6 名，热度 50。虎嗅 · 50分钟前",
     "whyItMatters": "收录原因：进入虎嗅前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -8567,47 +9177,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 虎嗅。",
-      "排名：虎嗅第 6 名，热度 18。",
-      "具体信息：黄仁勋“熹妃回宫”，但英伟达已不再是11天前的英伟达。虎嗅 · 18分钟前",
+      "排名：虎嗅第 6 名，热度 50。",
+      "具体信息：日本抓鬼美国驱魔欧洲揍撒旦，“中国道士”在AI短剧里杀疯了。虎嗅 · 50分钟前",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · 虎嗅",
-        "title": "黄仁勋“熹妃回宫”，但英伟达已不再是11天前的英伟达",
-        "url": "https://www.huxiu.com/article/4907988.html",
-        "description": "虎嗅 · 18分钟前",
+        "title": "日本抓鬼美国驱魔欧洲揍撒旦，“中国道士”在AI短剧里杀疯了",
+        "url": "https://www.huxiu.com/article/4908294.html",
+        "description": "虎嗅 · 50分钟前",
         "paragraphs": [
-          "虎嗅 · 18分钟前"
+          "虎嗅 · 50分钟前"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · 虎嗅",
-        "title": "黄仁勋“熹妃回宫”，但英伟达已不再是11天前的英伟达",
-        "url": "https://www.huxiu.com/article/4907988.html",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "日本抓鬼美国驱魔欧洲揍撒旦，“中国道士”在AI短剧里杀疯了",
+        "url": "https://www.huxiu.com/article/4908294.html",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 虎嗅榜单页",
         "title": "虎嗅",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-虎嗅-7-E9BB84E4BB81E58B8BE59B9EE5BD92EFBC8C",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-虎嗅-7-E799BDE891A1E89084E98592E58D81E5B9B4",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "虎嗅",
-    "titleZh": "黄仁勋回归，但全球算力链条重估仍在继续",
-    "summaryZh": "2026-11-24 摸摸鱼 · 虎嗅第 7 名，热度 35。虎嗅 · 35分钟前",
+    "titleZh": "白葡萄酒十年翻番：年轻人占六成，价格掉到60元",
+    "summaryZh": "2026-11-25 摸摸鱼 · 虎嗅第 7 名，热度 56。虎嗅 · 56分钟前",
     "whyItMatters": "收录原因：进入虎嗅前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -8628,47 +9238,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 虎嗅。",
-      "排名：虎嗅第 7 名，热度 35。",
-      "具体信息：黄仁勋回归，但全球算力链条重估仍在继续。虎嗅 · 35分钟前",
+      "排名：虎嗅第 7 名，热度 56。",
+      "具体信息：白葡萄酒十年翻番：年轻人占六成，价格掉到60元。虎嗅 · 56分钟前",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · 虎嗅",
-        "title": "黄仁勋回归，但全球算力链条重估仍在继续",
-        "url": "https://www.huxiu.com/article/4907984.html",
-        "description": "虎嗅 · 35分钟前",
+        "title": "白葡萄酒十年翻番：年轻人占六成，价格掉到60元",
+        "url": "https://www.huxiu.com/article/4908293.html",
+        "description": "虎嗅 · 56分钟前",
         "paragraphs": [
-          "虎嗅 · 35分钟前"
+          "虎嗅 · 56分钟前"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · 虎嗅",
-        "title": "黄仁勋回归，但全球算力链条重估仍在继续",
-        "url": "https://www.huxiu.com/article/4907984.html",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "白葡萄酒十年翻番：年轻人占六成，价格掉到60元",
+        "url": "https://www.huxiu.com/article/4908293.html",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 虎嗅榜单页",
         "title": "虎嗅",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-虎嗅-8-E4B8ADE59BBDE8A681E7BB992.5E4BABFE5B",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-虎嗅-8-BE8BDAEE4BBB7E68AA2E5A4A9E4BDBFE8BDA",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "虎嗅",
-    "titleZh": "中国要给2.5亿巴基斯坦人，刷一个大火箭",
-    "summaryZh": "2026-11-24 摸摸鱼 · 虎嗅第 8 名，热度 59。虎嗅 · 59分钟前",
+    "titleZh": "B轮价抢天使轮，投资人“疯狂发牌”",
+    "summaryZh": "2026-11-25 摸摸鱼 · 虎嗅第 8 名，热度 1。虎嗅 · 1小时前",
     "whyItMatters": "收录原因：进入虎嗅前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -8689,47 +9299,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 虎嗅。",
-      "排名：虎嗅第 8 名，热度 59。",
-      "具体信息：中国要给2.5亿巴基斯坦人，刷一个大火箭。虎嗅 · 59分钟前",
+      "排名：虎嗅第 8 名，热度 1。",
+      "具体信息：B轮价抢天使轮，投资人“疯狂发牌”。虎嗅 · 1小时前",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · 虎嗅",
-        "title": "中国要给2.5亿巴基斯坦人，刷一个大火箭",
-        "url": "https://www.huxiu.com/article/4907983.html",
-        "description": "虎嗅 · 59分钟前",
+        "title": "B轮价抢天使轮，投资人“疯狂发牌”",
+        "url": "https://www.huxiu.com/article/4908292.html",
+        "description": "虎嗅 · 1小时前",
         "paragraphs": [
-          "虎嗅 · 59分钟前"
+          "虎嗅 · 1小时前"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · 虎嗅",
-        "title": "中国要给2.5亿巴基斯坦人，刷一个大火箭",
-        "url": "https://www.huxiu.com/article/4907983.html",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "B轮价抢天使轮，投资人“疯狂发牌”",
+        "url": "https://www.huxiu.com/article/4908292.html",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 虎嗅榜单页",
         "title": "虎嗅",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-掘金-1-E99DA2E8AF95E5AE98E997AEE4BDA0EFBC9A",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-掘金-1-E99DA2E8AF95E5AE98E997AEE4BDA0EFBC9A",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "掘金",
     "titleZh": "面试官问你：“AI 能写 80% 的代码了，公司为什么还需要你”",
-    "summaryZh": "2026-11-24 摸摸鱼 · 掘金第 1 名。掘金",
+    "summaryZh": "2026-11-25 摸摸鱼 · 掘金第 1 名。掘金",
     "whyItMatters": "收录原因：进入掘金前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -8750,7 +9360,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 掘金。",
       "排名：掘金第 1 名。",
       "具体信息：面试官问你：“AI 能写 80% 的代码了，公司为什么还需要你”。掘金",
@@ -8766,7 +9376,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "掘金"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -8774,23 +9384,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "摸摸鱼 · 掘金",
         "title": "面试官问你：“AI 能写 80% 的代码了，公司为什么还需要你”",
         "url": "https://juejin.cn/post/7655245911811784750",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 掘金榜单页",
         "title": "掘金",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-掘金-2-E4BDA0E4BBACE585ACE58FB8E69C89203520",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-掘金-2-E4BB8EcodexE8BDACE68898workbuddyE4BD",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "掘金",
-    "titleZh": "你们公司有 35 岁以上的前端吗",
-    "summaryZh": "2026-11-24 摸摸鱼 · 掘金第 2 名。掘金",
+    "titleZh": "从codex转战workbuddy使用一周的感受",
+    "summaryZh": "2026-11-25 摸摸鱼 · 掘金第 2 名。掘金",
     "whyItMatters": "收录原因：进入掘金前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -8811,9 +9421,70 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 掘金。",
       "排名：掘金第 2 名。",
+      "具体信息：从codex转战workbuddy使用一周的感受。掘金",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "摸摸鱼 · 掘金",
+        "title": "从codex转战workbuddy使用一周的感受",
+        "url": "https://juejin.cn/post/7684460980934049807",
+        "description": "掘金",
+        "paragraphs": [
+          "掘金"
+        ],
+        "imageUrl": "",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "摸摸鱼 · 掘金",
+        "title": "从codex转战workbuddy使用一周的感受",
+        "url": "https://juejin.cn/post/7684460980934049807",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "摸摸鱼 · 掘金榜单页",
+        "title": "掘金",
+        "url": "https://momoyu.cc/",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-掘金-3-E4BDA0E4BBACE585ACE58FB8E69C89203520",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "掘金",
+    "titleZh": "你们公司有 35 岁以上的前端吗",
+    "summaryZh": "2026-11-25 摸摸鱼 · 掘金第 3 名。掘金",
+    "whyItMatters": "收录原因：进入掘金前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "摸摸鱼 · 掘金",
+      "摸摸鱼",
+      "掘金"
+    ],
+    "rank": 3,
+    "heatScore": 94,
+    "importanceScore": 94,
+    "confidence": "confirmed",
+    "thumbnailUrl": "",
+    "preferenceTags": [
+      "掘金",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：摸摸鱼 · 掘金。",
+      "排名：掘金第 3 名。",
       "具体信息：你们公司有 35 岁以上的前端吗。掘金",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
@@ -8827,7 +9498,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "掘金"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -8835,23 +9506,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "摸摸鱼 · 掘金",
         "title": "你们公司有 35 岁以上的前端吗",
         "url": "https://juejin.cn/post/7706534471420461098",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 掘金榜单页",
         "title": "掘金",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-掘金-4-GLM5.4E2809CE4B9B0E5AEB6E7A780E2809D",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-掘金-4-E6898BE69CBAE588B0E5BA95E69C89E6B2A1",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "掘金",
-    "titleZh": "GLM5.4“买家秀”来咯，这模型得...慢慢来！",
-    "summaryZh": "2026-11-24 摸摸鱼 · 掘金第 4 名。掘金",
+    "titleZh": "手机到底有没有偷听我们我抓包了 72 小时，抓到了真凶",
+    "summaryZh": "2026-11-25 摸摸鱼 · 掘金第 4 名。掘金",
     "whyItMatters": "收录原因：进入掘金前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -8872,47 +9543,108 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 掘金。",
       "排名：掘金第 4 名。",
-      "具体信息：GLM5.4“买家秀”来咯，这模型得...慢慢来！。掘金",
+      "具体信息：手机到底有没有偷听我们我抓包了 72 小时，抓到了真凶。掘金",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · 掘金",
-        "title": "GLM5.4“买家秀”来咯，这模型得...慢慢来！",
-        "url": "https://juejin.cn/post/7711209531375796224",
+        "title": "手机到底有没有偷听我们我抓包了 72 小时，抓到了真凶",
+        "url": "https://juejin.cn/post/7698382188488048649",
         "description": "掘金",
         "paragraphs": [
           "掘金"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · 掘金",
-        "title": "GLM5.4“买家秀”来咯，这模型得...慢慢来！",
-        "url": "https://juejin.cn/post/7711209531375796224",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "手机到底有没有偷听我们我抓包了 72 小时，抓到了真凶",
+        "url": "https://juejin.cn/post/7698382188488048649",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 掘金榜单页",
         "title": "掘金",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-掘金-6-E5868DE8A781E4BA8620Typora",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-掘金-5-Spring20AI20AlibabaE5B7B2E5819CE69BB",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "掘金",
-    "titleZh": "再见了 Typora",
-    "summaryZh": "2026-11-24 摸摸鱼 · 掘金第 6 名。掘金",
+    "titleZh": "Spring AI Alibaba已停更了，Java还有希望吗",
+    "summaryZh": "2026-11-25 摸摸鱼 · 掘金第 5 名。掘金",
+    "whyItMatters": "收录原因：进入掘金前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "摸摸鱼 · 掘金",
+      "摸摸鱼",
+      "掘金"
+    ],
+    "rank": 5,
+    "heatScore": 88,
+    "importanceScore": 88,
+    "confidence": "confirmed",
+    "thumbnailUrl": "",
+    "preferenceTags": [
+      "掘金",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：摸摸鱼 · 掘金。",
+      "排名：掘金第 5 名。",
+      "具体信息：Spring AI Alibaba已停更了，Java还有希望吗。掘金",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "摸摸鱼 · 掘金",
+        "title": "Spring AI Alibaba已停更了，Java还有希望吗",
+        "url": "https://juejin.cn/post/7693821701955567670",
+        "description": "掘金",
+        "paragraphs": [
+          "掘金"
+        ],
+        "imageUrl": "",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "摸摸鱼 · 掘金",
+        "title": "Spring AI Alibaba已停更了，Java还有希望吗",
+        "url": "https://juejin.cn/post/7693821701955567670",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "摸摸鱼 · 掘金榜单页",
+        "title": "掘金",
+        "url": "https://momoyu.cc/",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-掘金-6-202620E4B88AE58D8AE5B9B4EFBC8CE5898D",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "掘金",
+    "titleZh": "2026 上半年，前端圈已经炸了五次",
+    "summaryZh": "2026-11-25 摸摸鱼 · 掘金第 6 名。掘金",
     "whyItMatters": "收录原因：进入掘金前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -8933,108 +9665,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 掘金。",
       "排名：掘金第 6 名。",
-      "具体信息：再见了 Typora。掘金",
+      "具体信息：2026 上半年，前端圈已经炸了五次。掘金",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · 掘金",
-        "title": "再见了 Typora",
-        "url": "https://juejin.cn/post/7706418656682803200",
+        "title": "2026 上半年，前端圈已经炸了五次",
+        "url": "https://juejin.cn/post/7669622241974632490",
         "description": "掘金",
         "paragraphs": [
           "掘金"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · 掘金",
-        "title": "再见了 Typora",
-        "url": "https://juejin.cn/post/7706418656682803200",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "2026 上半年，前端圈已经炸了五次",
+        "url": "https://juejin.cn/post/7669622241974632490",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 掘金榜单页",
         "title": "掘金",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-掘金-7-AIE4BC9AE8AEA9E7A88BE5BA8FE59198E5A4",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-掘金-8-2028E7BC96E7A88BE59C88E5BE88E781ABE7",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "掘金",
-    "titleZh": "AI会让程序员失业吗200年前的手工织工已经给出了答案",
-    "summaryZh": "2026-11-24 摸摸鱼 · 掘金第 7 名。掘金",
-    "whyItMatters": "收录原因：进入掘金前列，代表截止本次更新时该平台的高热度内容。",
-    "regions": [
-      "中国"
-    ],
-    "people": [],
-    "platforms": [
-      "摸摸鱼 · 掘金",
-      "摸摸鱼",
-      "掘金"
-    ],
-    "rank": 7,
-    "heatScore": 82,
-    "importanceScore": 82,
-    "confidence": "confirmed",
-    "thumbnailUrl": "",
-    "preferenceTags": [
-      "掘金",
-      "平台热榜"
-    ],
-    "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
-      "平台：摸摸鱼 · 掘金。",
-      "排名：掘金第 7 名。",
-      "具体信息：AI会让程序员失业吗200年前的手工织工已经给出了答案。掘金",
-      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
-    ],
-    "sourceSnapshots": [
-      {
-        "publisher": "摸摸鱼 · 掘金",
-        "title": "AI会让程序员失业吗200年前的手工织工已经给出了答案",
-        "url": "https://juejin.cn/post/7685276242113019938",
-        "description": "掘金",
-        "paragraphs": [
-          "掘金"
-        ],
-        "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
-      }
-    ],
-    "sources": [
-      {
-        "publisher": "摸摸鱼 · 掘金",
-        "title": "AI会让程序员失业吗200年前的手工织工已经给出了答案",
-        "url": "https://juejin.cn/post/7685276242113019938",
-        "publishedAt": "2026-11-24 08:00"
-      },
-      {
-        "publisher": "摸摸鱼 · 掘金榜单页",
-        "title": "掘金",
-        "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-24-hot-掘金-8-202620E4B88AE58D8AE5B9B4EFBC8CE5898D",
-    "date": "2026-11-24",
-    "channel": "hot_rankings",
-    "section": "掘金",
-    "titleZh": "2026 上半年，前端圈已经炸了五次",
-    "summaryZh": "2026-11-24 摸摸鱼 · 掘金第 8 名。掘金",
+    "titleZh": "2028编程圈很火的10个Skills",
+    "summaryZh": "2026-11-25 摸摸鱼 · 掘金第 8 名。掘金",
     "whyItMatters": "收录原因：进入掘金前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -9055,47 +9726,291 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：摸摸鱼 · 掘金。",
       "排名：掘金第 8 名。",
-      "具体信息：2026 上半年，前端圈已经炸了五次。掘金",
+      "具体信息：2028编程圈很火的10个Skills。掘金",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "摸摸鱼 · 掘金",
-        "title": "2026 上半年，前端圈已经炸了五次",
-        "url": "https://juejin.cn/post/7669622241974632490",
+        "title": "2028编程圈很火的10个Skills",
+        "url": "https://juejin.cn/post/7695999629460029466",
         "description": "掘金",
         "paragraphs": [
           "掘金"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "摸摸鱼 · 掘金",
-        "title": "2026 上半年，前端圈已经炸了五次",
-        "url": "https://juejin.cn/post/7669622241974632490",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "2028编程圈很火的10个Skills",
+        "url": "https://juejin.cn/post/7695999629460029466",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "摸摸鱼 · 掘金榜单页",
         "title": "掘金",
         "url": "https://momoyu.cc/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-知乎热榜-5-E4B8BAE4BB80E4B988E78EB0E59CA8E9AB98",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-知乎热榜-1-E7A59EE8889FE4BA8CE58D81E59B9BE58FB7",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "知乎热榜",
-    "titleZh": "为什么现在高铁、火车不能开窗，以前火车却可以？",
-    "summaryZh": "2026-11-24 Tophub · 知乎第 5 名，热度 403.0万。热榜 · 403 万热度",
+    "titleZh": "神舟二十四号载人飞船发射取得圆满成功，中国空间站迎来首位外籍航天员，此次发射任务还有哪些看点？",
+    "summaryZh": "2026-11-25 Tophub · 知乎第 1 名，热度 909.0万。热榜 · 909 万热度",
+    "whyItMatters": "收录原因：进入知乎热榜前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "Tophub · 知乎",
+      "Tophub",
+      "知乎"
+    ],
+    "rank": 1,
+    "heatScore": 100,
+    "importanceScore": 100,
+    "confidence": "confirmed",
+    "thumbnailUrl": "",
+    "preferenceTags": [
+      "知乎热榜",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：Tophub · 知乎。",
+      "排名：知乎热榜第 1 名，热度 909.0万。",
+      "具体信息：神舟二十四号载人飞船发射取得圆满成功，中国空间站迎来首位外籍航天员，此次发射任务还有哪些看点？。热榜 · 909 万热度",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "Tophub · 知乎",
+        "title": "神舟二十四号载人飞船发射取得圆满成功，中国空间站迎来首位外籍航天员，此次发射任务还有哪些看点？",
+        "url": "https://www.zhihu.com/question/2108654680351797564",
+        "description": "热榜 · 909 万热度",
+        "paragraphs": [
+          "热榜 · 909 万热度"
+        ],
+        "imageUrl": "",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "Tophub · 知乎",
+        "title": "神舟二十四号载人飞船发射取得圆满成功，中国空间站迎来首位外籍航天员，此次发射任务还有哪些看点？",
+        "url": "https://www.zhihu.com/question/2108654680351797564",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "Tophub · 知乎榜单页",
+        "title": "知乎热榜",
+        "url": "https://tophub.today/",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-知乎热榜-2-E5B9B4E8BDBBE4BABAE5BC80E5A78BE58A9D",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "知乎热榜",
+    "titleZh": "年轻人开始劝父母卖县城空房，换成现金收利息，空置多年的房子有必要留吗？",
+    "summaryZh": "2026-11-25 Tophub · 知乎第 2 名，热度 520.0万。热榜 · 520 万热度",
+    "whyItMatters": "收录原因：进入知乎热榜前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "Tophub · 知乎",
+      "Tophub",
+      "知乎"
+    ],
+    "rank": 2,
+    "heatScore": 97,
+    "importanceScore": 97,
+    "confidence": "confirmed",
+    "thumbnailUrl": "",
+    "preferenceTags": [
+      "知乎热榜",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：Tophub · 知乎。",
+      "排名：知乎热榜第 2 名，热度 520.0万。",
+      "具体信息：年轻人开始劝父母卖县城空房，换成现金收利息，空置多年的房子有必要留吗？。热榜 · 520 万热度",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "Tophub · 知乎",
+        "title": "年轻人开始劝父母卖县城空房，换成现金收利息，空置多年的房子有必要留吗？",
+        "url": "https://www.zhihu.com/question/2108516619337064991",
+        "description": "热榜 · 520 万热度",
+        "paragraphs": [
+          "热榜 · 520 万热度"
+        ],
+        "imageUrl": "",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "Tophub · 知乎",
+        "title": "年轻人开始劝父母卖县城空房，换成现金收利息，空置多年的房子有必要留吗？",
+        "url": "https://www.zhihu.com/question/2108516619337064991",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "Tophub · 知乎榜单页",
+        "title": "知乎热榜",
+        "url": "https://tophub.today/",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-知乎热榜-3-E4BAB2E6889AE8A681E5809FE8BDA6E588B0",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "知乎热榜",
+    "titleZh": "亲戚要借车到北京玩，我想拒绝，因为对方几乎没开过高速，但是不知道怎么说才不得罪人？",
+    "summaryZh": "2026-11-25 Tophub · 知乎第 3 名，热度 206.0万。热榜 · 206 万热度",
+    "whyItMatters": "收录原因：进入知乎热榜前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "Tophub · 知乎",
+      "Tophub",
+      "知乎"
+    ],
+    "rank": 3,
+    "heatScore": 94,
+    "importanceScore": 94,
+    "confidence": "confirmed",
+    "thumbnailUrl": "",
+    "preferenceTags": [
+      "知乎热榜",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：Tophub · 知乎。",
+      "排名：知乎热榜第 3 名，热度 206.0万。",
+      "具体信息：亲戚要借车到北京玩，我想拒绝，因为对方几乎没开过高速，但是不知道怎么说才不得罪人？。热榜 · 206 万热度",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "Tophub · 知乎",
+        "title": "亲戚要借车到北京玩，我想拒绝，因为对方几乎没开过高速，但是不知道怎么说才不得罪人？",
+        "url": "https://www.zhihu.com/question/2051218257361761408",
+        "description": "热榜 · 206 万热度",
+        "paragraphs": [
+          "热榜 · 206 万热度"
+        ],
+        "imageUrl": "",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "Tophub · 知乎",
+        "title": "亲戚要借车到北京玩，我想拒绝，因为对方几乎没开过高速，但是不知道怎么说才不得罪人？",
+        "url": "https://www.zhihu.com/question/2051218257361761408",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "Tophub · 知乎榜单页",
+        "title": "知乎热榜",
+        "url": "https://tophub.today/",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-知乎热榜-4-E789B9E69C97E699AEE585ACE5BC80E68F90",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "知乎热榜",
+    "titleZh": "特朗普公开提及一道配了漂亮「帽子」的中国菜，直呼好吃却叫不出名字，可能是哪一道菜？",
+    "summaryZh": "2026-11-25 Tophub · 知乎第 4 名，热度 196.0万。热榜 · 196 万热度",
+    "whyItMatters": "收录原因：进入知乎热榜前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "Tophub · 知乎",
+      "Tophub",
+      "知乎"
+    ],
+    "rank": 4,
+    "heatScore": 91,
+    "importanceScore": 91,
+    "confidence": "confirmed",
+    "thumbnailUrl": "",
+    "preferenceTags": [
+      "知乎热榜",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：Tophub · 知乎。",
+      "排名：知乎热榜第 4 名，热度 196.0万。",
+      "具体信息：特朗普公开提及一道配了漂亮「帽子」的中国菜，直呼好吃却叫不出名字，可能是哪一道菜？。热榜 · 196 万热度",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "Tophub · 知乎",
+        "title": "特朗普公开提及一道配了漂亮「帽子」的中国菜，直呼好吃却叫不出名字，可能是哪一道菜？",
+        "url": "https://www.zhihu.com/question/2108823980911977684",
+        "description": "热榜 · 196 万热度",
+        "paragraphs": [
+          "热榜 · 196 万热度"
+        ],
+        "imageUrl": "",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "Tophub · 知乎",
+        "title": "特朗普公开提及一道配了漂亮「帽子」的中国菜，直呼好吃却叫不出名字，可能是哪一道菜？",
+        "url": "https://www.zhihu.com/question/2108823980911977684",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "Tophub · 知乎榜单页",
+        "title": "知乎热榜",
+        "url": "https://tophub.today/",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-知乎热榜-5-E4B8BAE4BB80E4B988E68891E8A789E5BE97",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "知乎热榜",
+    "titleZh": "为什么我觉得憨豆先生的表演非常庸俗幼稚，一点儿也不可笑？是中西文化的不同么？",
+    "summaryZh": "2026-11-25 Tophub · 知乎第 5 名，热度 186.0万。热榜 · 186 万热度",
     "whyItMatters": "收录原因：进入知乎热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -9116,47 +10031,108 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：Tophub · 知乎。",
-      "排名：知乎热榜第 5 名，热度 403.0万。",
-      "具体信息：为什么现在高铁、火车不能开窗，以前火车却可以？。热榜 · 403 万热度",
+      "排名：知乎热榜第 5 名，热度 186.0万。",
+      "具体信息：为什么我觉得憨豆先生的表演非常庸俗幼稚，一点儿也不可笑？是中西文化的不同么？。热榜 · 186 万热度",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "Tophub · 知乎",
-        "title": "为什么现在高铁、火车不能开窗，以前火车却可以？",
-        "url": "https://www.zhihu.com/question/11998951249",
-        "description": "热榜 · 403 万热度",
+        "title": "为什么我觉得憨豆先生的表演非常庸俗幼稚，一点儿也不可笑？是中西文化的不同么？",
+        "url": "https://www.zhihu.com/question/365957338",
+        "description": "热榜 · 186 万热度",
         "paragraphs": [
-          "热榜 · 403 万热度"
+          "热榜 · 186 万热度"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "Tophub · 知乎",
-        "title": "为什么现在高铁、火车不能开窗，以前火车却可以？",
-        "url": "https://www.zhihu.com/question/11998951249",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "为什么我觉得憨豆先生的表演非常庸俗幼稚，一点儿也不可笑？是中西文化的不同么？",
+        "url": "https://www.zhihu.com/question/365957338",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "Tophub · 知乎榜单页",
         "title": "知乎热榜",
         "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-36氪-1-8E782B91E6B0AAE4B8A8E9BB84E4BB81E58B",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-知乎热榜-6-E9BB84E5A49AE5A49AE8B49DE584BFE58588",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "知乎热榜",
+    "titleZh": "黄多多贝儿先后官宣出道，星二代扎堆进圈会挤压普通新人发展机会吗？",
+    "summaryZh": "2026-11-25 Tophub · 知乎第 6 名，热度 165.0万。热榜 · 165 万热度",
+    "whyItMatters": "收录原因：进入知乎热榜前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "Tophub · 知乎",
+      "Tophub",
+      "知乎"
+    ],
+    "rank": 6,
+    "heatScore": 85,
+    "importanceScore": 85,
+    "confidence": "confirmed",
+    "thumbnailUrl": "",
+    "preferenceTags": [
+      "知乎热榜",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：Tophub · 知乎。",
+      "排名：知乎热榜第 6 名，热度 165.0万。",
+      "具体信息：黄多多贝儿先后官宣出道，星二代扎堆进圈会挤压普通新人发展机会吗？。热榜 · 165 万热度",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "Tophub · 知乎",
+        "title": "黄多多贝儿先后官宣出道，星二代扎堆进圈会挤压普通新人发展机会吗？",
+        "url": "https://www.zhihu.com/question/2106383813853159640",
+        "description": "热榜 · 165 万热度",
+        "paragraphs": [
+          "热榜 · 165 万热度"
+        ],
+        "imageUrl": "",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "Tophub · 知乎",
+        "title": "黄多多贝儿先后官宣出道，星二代扎堆进圈会挤压普通新人发展机会吗？",
+        "url": "https://www.zhihu.com/question/2106383813853159640",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "Tophub · 知乎榜单页",
+        "title": "知乎热榜",
+        "url": "https://tophub.today/",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-36氪-1-E59BBDE4BAA7E5A4A7E6A8A1E59E8BE79A84",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "36氪",
-    "titleZh": "8点1氪丨黄仁勋恢复CEO职务，英伟达一夜暴增9520亿美元；幼儿园要招2岁幼儿了；懂车帝回应“测试内容大调整”",
-    "summaryZh": "2026-11-24 Tophub · 36氪第 1 名。24小时热榜",
+    "titleZh": "国产大模型的黄仁勋变量",
+    "summaryZh": "2026-11-25 Tophub · 36氪第 1 名。24小时热榜",
     "whyItMatters": "收录原因：进入36氪前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -9177,47 +10153,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：Tophub · 36氪。",
       "排名：36氪第 1 名。",
-      "具体信息：8点1氪丨黄仁勋恢复CEO职务，英伟达一夜暴增9520亿美元；幼儿园要招2岁幼儿了；懂车帝回应“测试内容大调整”。24小时热榜",
+      "具体信息：国产大模型的黄仁勋变量。24小时热榜",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "Tophub · 36氪",
-        "title": "8点1氪丨黄仁勋恢复CEO职务，英伟达一夜暴增9520亿美元；幼儿园要招2岁幼儿了；懂车帝回应“测试内容大调整”",
-        "url": "https://www.36kr.com/p/4083016736478085",
+        "title": "国产大模型的黄仁勋变量",
+        "url": "https://www.36kr.com/p/4083259280561031",
         "description": "24小时热榜",
         "paragraphs": [
           "24小时热榜"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "Tophub · 36氪",
-        "title": "8点1氪丨黄仁勋恢复CEO职务，英伟达一夜暴增9520亿美元；幼儿园要招2岁幼儿了；懂车帝回应“测试内容大调整”",
-        "url": "https://www.36kr.com/p/4083016736478085",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "国产大模型的黄仁勋变量",
+        "url": "https://www.36kr.com/p/4083259280561031",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "Tophub · 36氪榜单页",
         "title": "36氪",
         "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-36氪-2-E88081E9BB84E8A2ABE69B9DE5889BE58A9E",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-36氪-2-E2809CE68891E78AAFE4BA86E99499EFBC8C",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "36氪",
-    "titleZh": "老黄被曝创办一家新公司？105亿美元英伟达股票已转入信托",
-    "summaryZh": "2026-11-24 Tophub · 36氪第 2 名。24小时热榜",
+    "titleZh": "“我犯了错，让大家受委屈了！” 黄仁勋回归现场致歉员工，感谢第二次机会",
+    "summaryZh": "2026-11-25 Tophub · 36氪第 2 名。24小时热榜",
     "whyItMatters": "收录原因：进入36氪前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -9238,47 +10214,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：Tophub · 36氪。",
       "排名：36氪第 2 名。",
-      "具体信息：老黄被曝创办一家新公司？105亿美元英伟达股票已转入信托。24小时热榜",
+      "具体信息：“我犯了错，让大家受委屈了！” 黄仁勋回归现场致歉员工，感谢第二次机会。24小时热榜",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "Tophub · 36氪",
-        "title": "老黄被曝创办一家新公司？105亿美元英伟达股票已转入信托",
-        "url": "https://www.36kr.com/p/4081744508130438",
+        "title": "“我犯了错，让大家受委屈了！” 黄仁勋回归现场致歉员工，感谢第二次机会",
+        "url": "https://www.36kr.com/p/4083088574239879",
         "description": "24小时热榜",
         "paragraphs": [
           "24小时热榜"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "Tophub · 36氪",
-        "title": "老黄被曝创办一家新公司？105亿美元英伟达股票已转入信托",
-        "url": "https://www.36kr.com/p/4081744508130438",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "“我犯了错，让大家受委屈了！” 黄仁勋回归现场致歉员工，感谢第二次机会",
+        "url": "https://www.36kr.com/p/4083088574239879",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "Tophub · 36氪榜单页",
         "title": "36氪",
         "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-36氪-3-CEOE59B9EE69DA5E4BA86EFBC9AE88BB1E4B",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-36氪-3-E9BB84E4BB81E58B8BE59B9EE5BD9216E5B0",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "36氪",
-    "titleZh": "CEO回来了：英伟达为何承受不起黄仁勋离开",
-    "summaryZh": "2026-11-24 Tophub · 36氪第 3 名。24小时热榜",
+    "titleZh": "黄仁勋回归16小时：全球科技股疯涨，硅谷AI圈狂欢，董事会曝大瓜",
+    "summaryZh": "2026-11-25 Tophub · 36氪第 3 名。24小时热榜",
     "whyItMatters": "收录原因：进入36氪前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -9299,47 +10275,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：Tophub · 36氪。",
       "排名：36氪第 3 名。",
-      "具体信息：CEO回来了：英伟达为何承受不起黄仁勋离开。24小时热榜",
+      "具体信息：黄仁勋回归16小时：全球科技股疯涨，硅谷AI圈狂欢，董事会曝大瓜。24小时热榜",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "Tophub · 36氪",
-        "title": "CEO回来了：英伟达为何承受不起黄仁勋离开",
-        "url": "https://www.36kr.com/p/4082516813796999",
+        "title": "黄仁勋回归16小时：全球科技股疯涨，硅谷AI圈狂欢，董事会曝大瓜",
+        "url": "https://www.36kr.com/p/4083379220130183",
         "description": "24小时热榜",
         "paragraphs": [
           "24小时热榜"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "Tophub · 36氪",
-        "title": "CEO回来了：英伟达为何承受不起黄仁勋离开",
-        "url": "https://www.36kr.com/p/4082516813796999",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "黄仁勋回归16小时：全球科技股疯涨，硅谷AI圈狂欢，董事会曝大瓜",
+        "url": "https://www.36kr.com/p/4083379220130183",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "Tophub · 36氪榜单页",
         "title": "36氪",
         "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-36氪-4-AIE5B7A8E5A4B4CEOE6838AE4BABAE69AB4E",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-36氪-4-E8B186E58C85E69C89E5A6B9E5A6B9E4BA86",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "36氪",
-    "titleZh": "AI巨头CEO惊人暴论：人类被AI抢饭碗后，可以用沉浸式游戏安抚",
-    "summaryZh": "2026-11-24 Tophub · 36氪第 4 名。24小时热榜",
+    "titleZh": "豆包有妹妹了，字节首款个人智能体开启公测，还能替我打电话",
+    "summaryZh": "2026-11-25 Tophub · 36氪第 4 名。24小时热榜",
     "whyItMatters": "收录原因：进入36氪前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -9360,47 +10336,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：Tophub · 36氪。",
       "排名：36氪第 4 名。",
-      "具体信息：AI巨头CEO惊人暴论：人类被AI抢饭碗后，可以用沉浸式游戏安抚。24小时热榜",
+      "具体信息：豆包有妹妹了，字节首款个人智能体开启公测，还能替我打电话。24小时热榜",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "Tophub · 36氪",
-        "title": "AI巨头CEO惊人暴论：人类被AI抢饭碗后，可以用沉浸式游戏安抚",
-        "url": "https://www.36kr.com/p/4082281843364741",
+        "title": "豆包有妹妹了，字节首款个人智能体开启公测，还能替我打电话",
+        "url": "https://www.36kr.com/p/4083578123184773",
         "description": "24小时热榜",
         "paragraphs": [
           "24小时热榜"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "Tophub · 36氪",
-        "title": "AI巨头CEO惊人暴论：人类被AI抢饭碗后，可以用沉浸式游戏安抚",
-        "url": "https://www.36kr.com/p/4082281843364741",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "豆包有妹妹了，字节首款个人智能体开启公测，还能替我打电话",
+        "url": "https://www.36kr.com/p/4083578123184773",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "Tophub · 36氪榜单页",
         "title": "36氪",
         "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-36氪-5-20CME6B6A8E5819CEFBC8CE8BF9EE4BA8FE4",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-36氪-5-E5889AE5889AEFBC8CClaude20E9BB8EE69B",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "36氪",
-    "titleZh": "20CM涨停，连亏七年的莱美药业，还在等“铁死亡”",
-    "summaryZh": "2026-11-24 Tophub · 36氪第 5 名。24小时热榜",
+    "titleZh": "刚刚，Claude 黎曼猜想证明的主导者回应一切",
+    "summaryZh": "2026-11-25 Tophub · 36氪第 5 名。24小时热榜",
     "whyItMatters": "收录原因：进入36氪前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -9421,47 +10397,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：Tophub · 36氪。",
       "排名：36氪第 5 名。",
-      "具体信息：20CM涨停，连亏七年的莱美药业，还在等“铁死亡”。24小时热榜",
+      "具体信息：刚刚，Claude 黎曼猜想证明的主导者回应一切。24小时热榜",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "Tophub · 36氪",
-        "title": "20CM涨停，连亏七年的莱美药业，还在等“铁死亡”",
-        "url": "https://www.36kr.com/p/4082134044137094",
+        "title": "刚刚，Claude 黎曼猜想证明的主导者回应一切",
+        "url": "https://www.36kr.com/p/4083142892196993",
         "description": "24小时热榜",
         "paragraphs": [
           "24小时热榜"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "Tophub · 36氪",
-        "title": "20CM涨停，连亏七年的莱美药业，还在等“铁死亡”",
-        "url": "https://www.36kr.com/p/4082134044137094",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "刚刚，Claude 黎曼猜想证明的主导者回应一切",
+        "url": "https://www.36kr.com/p/4083142892196993",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "Tophub · 36氪榜单页",
         "title": "36氪",
         "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-36氪-6-E5A4A7E58E82Personal20AgentEFBC8CE58",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-36氪-6-E5AD97E88A82E59CA8E5B7B4E8A5BFE689BE",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "36氪",
-    "titleZh": "大厂Personal Agent，到底来不来？",
-    "summaryZh": "2026-11-24 Tophub · 36氪第 6 名。24小时热榜",
+    "titleZh": "字节在巴西找到乌兰察布",
+    "summaryZh": "2026-11-25 Tophub · 36氪第 6 名。24小时热榜",
     "whyItMatters": "收录原因：进入36氪前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -9482,108 +10458,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：Tophub · 36氪。",
       "排名：36氪第 6 名。",
-      "具体信息：大厂Personal Agent，到底来不来？。24小时热榜",
+      "具体信息：字节在巴西找到乌兰察布。24小时热榜",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "Tophub · 36氪",
-        "title": "大厂Personal Agent，到底来不来？",
-        "url": "https://www.36kr.com/p/4082207223075718",
+        "title": "字节在巴西找到乌兰察布",
+        "url": "https://www.36kr.com/p/4083517608814984",
         "description": "24小时热榜",
         "paragraphs": [
           "24小时热榜"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "Tophub · 36氪",
-        "title": "大厂Personal Agent，到底来不来？",
-        "url": "https://www.36kr.com/p/4082207223075718",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "字节在巴西找到乌兰察布",
+        "url": "https://www.36kr.com/p/4083517608814984",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "Tophub · 36氪榜单页",
         "title": "36氪",
         "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-B站聚合热榜-2-E4BEA0E79B97E78C8EE8BDA6E6898B620E7A",
-    "date": "2026-11-24",
-    "channel": "hot_rankings",
-    "section": "B站聚合热榜",
-    "titleZh": "侠盗猎车手6 第一集，GTA 6 Part 1",
-    "summaryZh": "2026-11-24 Tophub · 哔哩哔哩第 2 名，热度 238.1万。全站日榜 · 238.1万",
-    "whyItMatters": "收录原因：进入B站聚合热榜前列，代表截止本次更新时该平台的高热度内容。",
-    "regions": [
-      "中国"
-    ],
-    "people": [],
-    "platforms": [
-      "Tophub · 哔哩哔哩",
-      "Tophub",
-      "哔哩哔哩"
-    ],
-    "rank": 2,
-    "heatScore": 97,
-    "importanceScore": 97,
-    "confidence": "confirmed",
-    "thumbnailUrl": "",
-    "preferenceTags": [
-      "B站聚合热榜",
-      "平台热榜"
-    ],
-    "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
-      "平台：Tophub · 哔哩哔哩。",
-      "排名：B站聚合热榜第 2 名，热度 238.1万。",
-      "具体信息：侠盗猎车手6 第一集，GTA 6 Part 1。全站日榜 · 238.1万",
-      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
-    ],
-    "sourceSnapshots": [
-      {
-        "publisher": "Tophub · 哔哩哔哩",
-        "title": "侠盗猎车手6 第一集，GTA 6 Part 1",
-        "url": "https://www.bilibili.com/video/av117653481982240/",
-        "description": "全站日榜 · 238.1万",
-        "paragraphs": [
-          "全站日榜 · 238.1万"
-        ],
-        "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
-      }
-    ],
-    "sources": [
-      {
-        "publisher": "Tophub · 哔哩哔哩",
-        "title": "侠盗猎车手6 第一集，GTA 6 Part 1",
-        "url": "https://www.bilibili.com/video/av117653481982240/",
-        "publishedAt": "2026-11-24 08:00"
-      },
-      {
-        "publisher": "Tophub · 哔哩哔哩榜单页",
-        "title": "B站聚合热榜",
-        "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-24-hot-抖音热榜-1-E4BDA0E4BBACE69C89E6B2A1E69C89E4B88D",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-抖音热榜-1-E8BF99E9A1B9E79BAEEFBC8CE69CACE78E8B",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "抖音热榜",
-    "titleZh": "你们有没有不主动a钱的朋友#整蛊 #损友 #倒霉熊#走心的贺 #校校马上火",
-    "summaryZh": "2026-11-24 Tophub · 抖音第 1 名，热度 4933.8万。总榜 · 49338456次播放",
+    "titleZh": "这项目，本王投了！ #精神状态belike #低精力#好家请就位 #超能演剧场2026",
+    "summaryZh": "2026-11-25 Tophub · 抖音第 1 名，热度 4169.2万。总榜 · 41691888次播放",
     "whyItMatters": "收录原因：进入抖音热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -9604,47 +10519,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：Tophub · 抖音。",
-      "排名：抖音热榜第 1 名，热度 4933.8万。",
-      "具体信息：你们有没有不主动a钱的朋友#整蛊 #损友 #倒霉熊#走心的贺 #校校马上火。总榜 · 49338456次播放",
+      "排名：抖音热榜第 1 名，热度 4169.2万。",
+      "具体信息：这项目，本王投了！ #精神状态belike #低精力#好家请就位 #超能演剧场2026。总榜 · 41691888次播放",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "Tophub · 抖音",
-        "title": "你们有没有不主动a钱的朋友#整蛊 #损友 #倒霉熊#走心的贺 #校校马上火",
-        "url": "https://www.douyin.com/video/7710952407970686641",
-        "description": "总榜 · 49338456次播放",
+        "title": "这项目，本王投了！ #精神状态belike #低精力#好家请就位 #超能演剧场2026",
+        "url": "https://www.douyin.com/video/7711650599343142585",
+        "description": "总榜 · 41691888次播放",
         "paragraphs": [
-          "总榜 · 49338456次播放"
+          "总榜 · 41691888次播放"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "Tophub · 抖音",
-        "title": "你们有没有不主动a钱的朋友#整蛊 #损友 #倒霉熊#走心的贺 #校校马上火",
-        "url": "https://www.douyin.com/video/7710952407970686641",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "这项目，本王投了！ #精神状态belike #低精力#好家请就位 #超能演剧场2026",
+        "url": "https://www.douyin.com/video/7711650599343142585",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "Tophub · 抖音榜单页",
         "title": "抖音热榜",
         "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-抖音热榜-2-E38090E5B9BDE781B5E5A49CE997B4E4BD9C",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-抖音热榜-2-E99988E59089E5AE81E6B689E5AB8CE4B8A5",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "抖音热榜",
-    "titleZh": "【幽灵夜间作案 民警进山围捕】 抓捕现场！深山“幽灵”吃住山上疯狂作案，频频祸害山区群众，民警进山抓捕将二人拿下！#警察 #正能量 #社会百态 #媒体人精选计划 #齐鲁守护",
-    "summaryZh": "2026-11-24 Tophub · 抖音第 2 名，热度 4122.2万。总榜 · 41222400次播放",
+    "titleZh": "陈吉宁涉嫌严重违纪违法正接受中央纪委国家监委审查调查。",
+    "summaryZh": "2026-11-25 Tophub · 抖音第 2 名，热度 4043.9万。总榜 · 40439496次播放",
     "whyItMatters": "收录原因：进入抖音热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -9665,47 +10580,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：Tophub · 抖音。",
-      "排名：抖音热榜第 2 名，热度 4122.2万。",
-      "具体信息：【幽灵夜间作案 民警进山围捕】 抓捕现场！深山“幽灵”吃住山上疯狂作案，频频祸害山区群众，民警进山抓捕将二人拿下！#警察 #正能量 #社会百态 #媒体人精选计划 #齐鲁守护。总榜 · 41222400次播放",
+      "排名：抖音热榜第 2 名，热度 4043.9万。",
+      "具体信息：陈吉宁涉嫌严重违纪违法正接受中央纪委国家监委审查调查。。总榜 · 40439496次播放",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "Tophub · 抖音",
-        "title": "【幽灵夜间作案 民警进山围捕】 抓捕现场！深山“幽灵”吃住山上疯狂作案，频频祸害山区群众，民警进山抓捕将二人拿下！#警察 #正能量 #社会百态 #媒体人精选计划 #齐鲁守护",
-        "url": "https://www.douyin.com/video/7710142289288498466",
-        "description": "总榜 · 41222400次播放",
+        "title": "陈吉宁涉嫌严重违纪违法正接受中央纪委国家监委审查调查。",
+        "url": "https://www.douyin.com/video/7711709495273032994",
+        "description": "总榜 · 40439496次播放",
         "paragraphs": [
-          "总榜 · 41222400次播放"
+          "总榜 · 40439496次播放"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "Tophub · 抖音",
-        "title": "【幽灵夜间作案 民警进山围捕】 抓捕现场！深山“幽灵”吃住山上疯狂作案，频频祸害山区群众，民警进山抓捕将二人拿下！#警察 #正能量 #社会百态 #媒体人精选计划 #齐鲁守护",
-        "url": "https://www.douyin.com/video/7710142289288498466",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "陈吉宁涉嫌严重违纪违法正接受中央纪委国家监委审查调查。",
+        "url": "https://www.douyin.com/video/7711709495273032994",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "Tophub · 抖音榜单页",
         "title": "抖音热榜",
         "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-抖音热榜-3-E4B89CE58C97E4BD8EE694B6E585A5E5AEB6",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-抖音热榜-3-E4B89CE58C97E4BD8EE694B6E585A5E5AEB6",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "抖音热榜",
     "titleZh": "东北低收入家庭冬日娱乐项目 #低收入人群 #冰屋 #手工diy #抖音手工大赏 #世界是我的手工台",
-    "summaryZh": "2026-11-24 Tophub · 抖音第 3 名，热度 3048.7万。总榜 · 30486571次播放",
+    "summaryZh": "2026-11-25 Tophub · 抖音第 3 名，热度 3563.2万。总榜 · 35631825次播放",
     "whyItMatters": "收录原因：进入抖音热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -9726,10 +10641,10 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：Tophub · 抖音。",
-      "排名：抖音热榜第 3 名，热度 3048.7万。",
-      "具体信息：东北低收入家庭冬日娱乐项目 #低收入人群 #冰屋 #手工diy #抖音手工大赏 #世界是我的手工台。总榜 · 30486571次播放",
+      "排名：抖音热榜第 3 名，热度 3563.2万。",
+      "具体信息：东北低收入家庭冬日娱乐项目 #低收入人群 #冰屋 #手工diy #抖音手工大赏 #世界是我的手工台。总榜 · 35631825次播放",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
@@ -9737,12 +10652,12 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "Tophub · 抖音",
         "title": "东北低收入家庭冬日娱乐项目 #低收入人群 #冰屋 #手工diy #抖音手工大赏 #世界是我的手工台",
         "url": "https://www.douyin.com/video/7711027149829967145",
-        "description": "总榜 · 30486571次播放",
+        "description": "总榜 · 35631825次播放",
         "paragraphs": [
-          "总榜 · 30486571次播放"
+          "总榜 · 35631825次播放"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -9750,23 +10665,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "Tophub · 抖音",
         "title": "东北低收入家庭冬日娱乐项目 #低收入人群 #冰屋 #手工diy #抖音手工大赏 #世界是我的手工台",
         "url": "https://www.douyin.com/video/7711027149829967145",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "Tophub · 抖音榜单页",
         "title": "抖音热榜",
         "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-抖音热榜-4-E697A2E883BDE59CB0E4B88AE8B791EFBC8C",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-抖音热榜-4-E697A0E7BC9DE8A194E68EA5EFBC81E794B7",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "抖音热榜",
-    "titleZh": "既能地上跑，也能天上飞！一架“无翼飞车”在湖南益阳完成多科目验证飞行，最大起飞重量280公斤、航程300公里。@红网·时刻新闻",
-    "summaryZh": "2026-11-24 Tophub · 抖音第 4 名，热度 2866.7万。总榜 · 28667334次播放",
+    "titleZh": "无缝衔接！男子因盗窃罪被抓获刑，刚出狱以为重获自由，没想到等来的是另一副手铐……@襄阳公安",
+    "summaryZh": "2026-11-25 Tophub · 抖音第 4 名，热度 3029.6万。总榜 · 30295881次播放",
     "whyItMatters": "收录原因：进入抖音热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -9787,108 +10702,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：Tophub · 抖音。",
-      "排名：抖音热榜第 4 名，热度 2866.7万。",
-      "具体信息：既能地上跑，也能天上飞！一架“无翼飞车”在湖南益阳完成多科目验证飞行，最大起飞重量280公斤、航程300公里。@红网·时刻新闻。总榜 · 28667334次播放",
+      "排名：抖音热榜第 4 名，热度 3029.6万。",
+      "具体信息：无缝衔接！男子因盗窃罪被抓获刑，刚出狱以为重获自由，没想到等来的是另一副手铐……@襄阳公安。总榜 · 30295881次播放",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "Tophub · 抖音",
-        "title": "既能地上跑，也能天上飞！一架“无翼飞车”在湖南益阳完成多科目验证飞行，最大起飞重量280公斤、航程300公里。@红网·时刻新闻",
-        "url": "https://www.douyin.com/video/7711222351039401267",
-        "description": "总榜 · 28667334次播放",
+        "title": "无缝衔接！男子因盗窃罪被抓获刑，刚出狱以为重获自由，没想到等来的是另一副手铐……@襄阳公安",
+        "url": "https://www.douyin.com/video/7711609183455546633",
+        "description": "总榜 · 30295881次播放",
         "paragraphs": [
-          "总榜 · 28667334次播放"
+          "总榜 · 30295881次播放"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "Tophub · 抖音",
-        "title": "既能地上跑，也能天上飞！一架“无翼飞车”在湖南益阳完成多科目验证飞行，最大起飞重量280公斤、航程300公里。@红网·时刻新闻",
-        "url": "https://www.douyin.com/video/7711222351039401267",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "无缝衔接！男子因盗窃罪被抓获刑，刚出狱以为重获自由，没想到等来的是另一副手铐……@襄阳公安",
+        "url": "https://www.douyin.com/video/7711609183455546633",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "Tophub · 抖音榜单页",
         "title": "抖音热榜",
         "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-抖音热榜-5-E3808AOKE4BA86E88081E99381E4BBACE380",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-抖音热榜-6-E38090E5B9BDE781B5E5A49CE997B4E4BD9C",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "抖音热榜",
-    "titleZh": "《OK了老铁们》第三集 大山的孩子 中 #OK了老铁们 #陈泽 #好事成真 #自制综艺",
-    "summaryZh": "2026-11-24 Tophub · 抖音第 5 名，热度 2808.7万。总榜 · 28086913次播放",
-    "whyItMatters": "收录原因：进入抖音热榜前列，代表截止本次更新时该平台的高热度内容。",
-    "regions": [
-      "中国"
-    ],
-    "people": [],
-    "platforms": [
-      "Tophub · 抖音",
-      "Tophub",
-      "抖音"
-    ],
-    "rank": 5,
-    "heatScore": 88,
-    "importanceScore": 88,
-    "confidence": "confirmed",
-    "thumbnailUrl": "",
-    "preferenceTags": [
-      "抖音热榜",
-      "平台热榜"
-    ],
-    "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
-      "平台：Tophub · 抖音。",
-      "排名：抖音热榜第 5 名，热度 2808.7万。",
-      "具体信息：《OK了老铁们》第三集 大山的孩子 中 #OK了老铁们 #陈泽 #好事成真 #自制综艺。总榜 · 28086913次播放",
-      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
-    ],
-    "sourceSnapshots": [
-      {
-        "publisher": "Tophub · 抖音",
-        "title": "《OK了老铁们》第三集 大山的孩子 中 #OK了老铁们 #陈泽 #好事成真 #自制综艺",
-        "url": "https://www.douyin.com/video/7710964807725337890",
-        "description": "总榜 · 28086913次播放",
-        "paragraphs": [
-          "总榜 · 28086913次播放"
-        ],
-        "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
-      }
-    ],
-    "sources": [
-      {
-        "publisher": "Tophub · 抖音",
-        "title": "《OK了老铁们》第三集 大山的孩子 中 #OK了老铁们 #陈泽 #好事成真 #自制综艺",
-        "url": "https://www.douyin.com/video/7710964807725337890",
-        "publishedAt": "2026-11-24 08:00"
-      },
-      {
-        "publisher": "Tophub · 抖音榜单页",
-        "title": "抖音热榜",
-        "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-24-hot-抖音热榜-6-11E69C8822E697A5EFBC8CE6B996E58D97E7",
-    "date": "2026-11-24",
-    "channel": "hot_rankings",
-    "section": "抖音热榜",
-    "titleZh": "11月22日，湖南益阳，中国无翼飞车来了，工作人员：可以载重70到80公斤，在3千米以下飞300公里，陆地80km/h 空中140km/h。",
-    "summaryZh": "2026-11-24 Tophub · 抖音第 6 名，热度 2421.6万。总榜 · 24216057次播放",
+    "titleZh": "【幽灵夜间作案 民警进山围捕】 抓捕现场！深山“幽灵”吃住山上疯狂作案，频频祸害山区群众，民警进山抓捕将二人拿下！#警察 #正能量 #社会百态 #媒体人精选计划 #齐鲁守护",
+    "summaryZh": "2026-11-25 Tophub · 抖音第 6 名，热度 2462.0万。总榜 · 24619928次播放",
     "whyItMatters": "收录原因：进入抖音热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -9909,47 +10763,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：Tophub · 抖音。",
-      "排名：抖音热榜第 6 名，热度 2421.6万。",
-      "具体信息：11月22日，湖南益阳，中国无翼飞车来了，工作人员：可以载重70到80公斤，在3千米以下飞300公里，陆地80km/h 空中140km/h。。总榜 · 24216057次播放",
+      "排名：抖音热榜第 6 名，热度 2462.0万。",
+      "具体信息：【幽灵夜间作案 民警进山围捕】 抓捕现场！深山“幽灵”吃住山上疯狂作案，频频祸害山区群众，民警进山抓捕将二人拿下！#警察 #正能量 #社会百态 #媒体人精选计划 #齐鲁守护。总榜 · 24619928次播放",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "Tophub · 抖音",
-        "title": "11月22日，湖南益阳，中国无翼飞车来了，工作人员：可以载重70到80公斤，在3千米以下飞300公里，陆地80km/h 空中140km/h。",
-        "url": "https://www.douyin.com/video/7711232783837826347",
-        "description": "总榜 · 24216057次播放",
+        "title": "【幽灵夜间作案 民警进山围捕】 抓捕现场！深山“幽灵”吃住山上疯狂作案，频频祸害山区群众，民警进山抓捕将二人拿下！#警察 #正能量 #社会百态 #媒体人精选计划 #齐鲁守护",
+        "url": "https://www.douyin.com/video/7710142289288498466",
+        "description": "总榜 · 24619928次播放",
         "paragraphs": [
-          "总榜 · 24216057次播放"
+          "总榜 · 24619928次播放"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "Tophub · 抖音",
-        "title": "11月22日，湖南益阳，中国无翼飞车来了，工作人员：可以载重70到80公斤，在3千米以下飞300公里，陆地80km/h 空中140km/h。",
-        "url": "https://www.douyin.com/video/7711232783837826347",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "【幽灵夜间作案 民警进山围捕】 抓捕现场！深山“幽灵”吃住山上疯狂作案，频频祸害山区群众，民警进山抓捕将二人拿下！#警察 #正能量 #社会百态 #媒体人精选计划 #齐鲁守护",
+        "url": "https://www.douyin.com/video/7710142289288498466",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "Tophub · 抖音榜单页",
         "title": "抖音热榜",
         "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-快手热榜-1-E7A59EE8889FE4BA8CE58D81E59B9BE58FB7",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-快手热榜-1-E7A59EE8889FE4BA8CE58D81E59B9BE58FB7",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "快手热榜",
-    "titleZh": "神舟二十四号航天员记者见面会",
-    "summaryZh": "2026-11-24 Tophub · 快手第 1 名，热度 1304.4万。实时热榜 · 1304.4万",
+    "titleZh": "神舟二十四号发射圆满成功",
+    "summaryZh": "2026-11-25 Tophub · 快手第 1 名，热度 1178.4万。实时热榜 · 1178.4万",
     "whyItMatters": "收录原因：进入快手热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -9970,47 +10824,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：Tophub · 快手。",
-      "排名：快手热榜第 1 名，热度 1304.4万。",
-      "具体信息：神舟二十四号航天员记者见面会。实时热榜 · 1304.4万",
+      "排名：快手热榜第 1 名，热度 1178.4万。",
+      "具体信息：神舟二十四号发射圆满成功。实时热榜 · 1178.4万",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "Tophub · 快手",
-        "title": "神舟二十四号航天员记者见面会",
-        "url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B7%E8%88%AA%E5%A4%A9%E5%91%98%E8%AE%B0%E8%80%85%E8%A7%81%E9%9D%A2%E4%BC%9A&rankType=1",
-        "description": "实时热榜 · 1304.4万",
+        "title": "神舟二十四号发射圆满成功",
+        "url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B7%E5%8F%91%E5%B0%84%E5%9C%86%E6%BB%A1%E6%88%90%E5%8A%9F&rankType=1",
+        "description": "实时热榜 · 1178.4万",
         "paragraphs": [
-          "实时热榜 · 1304.4万"
+          "实时热榜 · 1178.4万"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "Tophub · 快手",
-        "title": "神舟二十四号航天员记者见面会",
-        "url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B7%E8%88%AA%E5%A4%A9%E5%91%98%E8%AE%B0%E8%80%85%E8%A7%81%E9%9D%A2%E4%BC%9A&rankType=1",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "神舟二十四号发射圆满成功",
+        "url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B7%E5%8F%91%E5%B0%84%E5%9C%86%E6%BB%A1%E6%88%90%E5%8A%9F&rankType=1",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "Tophub · 快手榜单页",
         "title": "快手热榜",
         "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-快手热榜-2-U17E59BBDE8B6B32E6AF942E686BEE5B9B3E",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-快手热榜-2-E6B1A4E6B4AAE6B3A2E587BAE5BE81E5898D",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "快手热榜",
-    "titleZh": "U17国足2比2憾平摩洛哥U17",
-    "summaryZh": "2026-11-24 Tophub · 快手第 2 名，热度 1304.1万。实时热榜 · 1304.1万",
+    "titleZh": "汤洪波出征前给岳母打电话",
+    "summaryZh": "2026-11-25 Tophub · 快手第 2 名，热度 1166.2万。实时热榜 · 1166.2万",
     "whyItMatters": "收录原因：进入快手热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -10031,47 +10885,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：Tophub · 快手。",
-      "排名：快手热榜第 2 名，热度 1304.1万。",
-      "具体信息：U17国足2比2憾平摩洛哥U17。实时热榜 · 1304.1万",
+      "排名：快手热榜第 2 名，热度 1166.2万。",
+      "具体信息：汤洪波出征前给岳母打电话。实时热榜 · 1166.2万",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "Tophub · 快手",
-        "title": "U17国足2比2憾平摩洛哥U17",
-        "url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=U17%E5%9B%BD%E8%B6%B32%E6%AF%942%E6%86%BE%E5%B9%B3%E6%91%A9%E6%B4%9B%E5%93%A5U17&rankType=1",
-        "description": "实时热榜 · 1304.1万",
+        "title": "汤洪波出征前给岳母打电话",
+        "url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E6%B1%A4%E6%B4%AA%E6%B3%A2%E5%87%BA%E5%BE%81%E5%89%8D%E7%BB%99%E5%B2%B3%E6%AF%8D%E6%89%93%E7%94%B5%E8%AF%9D&rankType=1",
+        "description": "实时热榜 · 1166.2万",
         "paragraphs": [
-          "实时热榜 · 1304.1万"
+          "实时热榜 · 1166.2万"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "Tophub · 快手",
-        "title": "U17国足2比2憾平摩洛哥U17",
-        "url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=U17%E5%9B%BD%E8%B6%B32%E6%AF%942%E6%86%BE%E5%B9%B3%E6%91%A9%E6%B4%9B%E5%93%A5U17&rankType=1",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "汤洪波出征前给岳母打电话",
+        "url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E6%B1%A4%E6%B4%AA%E6%B3%A2%E5%87%BA%E5%BE%81%E5%89%8D%E7%BB%99%E5%B2%B3%E6%AF%8D%E6%89%93%E7%94%B5%E8%AF%9D&rankType=1",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "Tophub · 快手榜单页",
         "title": "快手热榜",
         "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-快手热榜-3-E7A59EE8889FE4BA8CE58D81E59B9BE58FB7",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-快手热榜-3-E7A59EE8889FE4BA8CE58D81E59B9BE58FB7",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "快手热榜",
-    "titleZh": "神舟二十四号发射在即",
-    "summaryZh": "2026-11-24 Tophub · 快手第 3 名，热度 1304.0万。实时热榜 · 1304.0万",
+    "titleZh": "神舟二十四号乘组出征",
+    "summaryZh": "2026-11-25 Tophub · 快手第 3 名，热度 1153.7万。实时热榜 · 1153.7万",
     "whyItMatters": "收录原因：进入快手热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -10092,47 +10946,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：Tophub · 快手。",
-      "排名：快手热榜第 3 名，热度 1304.0万。",
-      "具体信息：神舟二十四号发射在即。实时热榜 · 1304.0万",
+      "排名：快手热榜第 3 名，热度 1153.7万。",
+      "具体信息：神舟二十四号乘组出征。实时热榜 · 1153.7万",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "Tophub · 快手",
-        "title": "神舟二十四号发射在即",
-        "url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B7%E5%8F%91%E5%B0%84%E5%9C%A8%E5%8D%B3&rankType=1",
-        "description": "实时热榜 · 1304.0万",
+        "title": "神舟二十四号乘组出征",
+        "url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B7%E4%B9%98%E7%BB%84%E5%87%BA%E5%BE%81&rankType=1",
+        "description": "实时热榜 · 1153.7万",
         "paragraphs": [
-          "实时热榜 · 1304.0万"
+          "实时热榜 · 1153.7万"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "Tophub · 快手",
-        "title": "神舟二十四号发射在即",
-        "url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B7%E5%8F%91%E5%B0%84%E5%9C%A8%E5%8D%B3&rankType=1",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "神舟二十四号乘组出征",
+        "url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B7%E4%B9%98%E7%BB%84%E5%87%BA%E5%BE%81&rankType=1",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "Tophub · 快手榜单页",
         "title": "快手热榜",
         "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-快手热榜-4-E59089E69E97E5B882E99BBEE58787E8A782",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-快手热榜-4-E8B5B0E9A9ACE4B88AE4BBBBE5A4A7E7BB93",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "快手热榜",
-    "titleZh": "吉林市雾凇观赏指数均为无",
-    "summaryZh": "2026-11-24 Tophub · 快手第 4 名，热度 1303.9万。实时热榜 · 1303.9万",
+    "titleZh": "走马上任大结局",
+    "summaryZh": "2026-11-25 Tophub · 快手第 4 名，热度 1153.5万。实时热榜 · 1153.5万",
     "whyItMatters": "收录原因：进入快手热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -10153,47 +11007,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：Tophub · 快手。",
-      "排名：快手热榜第 4 名，热度 1303.9万。",
-      "具体信息：吉林市雾凇观赏指数均为无。实时热榜 · 1303.9万",
+      "排名：快手热榜第 4 名，热度 1153.5万。",
+      "具体信息：走马上任大结局。实时热榜 · 1153.5万",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "Tophub · 快手",
-        "title": "吉林市雾凇观赏指数均为无",
-        "url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E5%90%89%E6%9E%97%E5%B8%82%E9%9B%BE%E5%87%87%E8%A7%82%E8%B5%8F%E6%8C%87%E6%95%B0%E5%9D%87%E4%B8%BA%E6%97%A0&rankType=1",
-        "description": "实时热榜 · 1303.9万",
+        "title": "走马上任大结局",
+        "url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E8%B5%B0%E9%A9%AC%E4%B8%8A%E4%BB%BB%E5%A4%A7%E7%BB%93%E5%B1%80&rankType=1",
+        "description": "实时热榜 · 1153.5万",
         "paragraphs": [
-          "实时热榜 · 1303.9万"
+          "实时热榜 · 1153.5万"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "Tophub · 快手",
-        "title": "吉林市雾凇观赏指数均为无",
-        "url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E5%90%89%E6%9E%97%E5%B8%82%E9%9B%BE%E5%87%87%E8%A7%82%E8%B5%8F%E6%8C%87%E6%95%B0%E5%9D%87%E4%B8%BA%E6%97%A0&rankType=1",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "走马上任大结局",
+        "url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E8%B5%B0%E9%A9%AC%E4%B8%8A%E4%BB%BB%E5%A4%A7%E7%BB%93%E5%B1%80&rankType=1",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "Tophub · 快手榜单页",
         "title": "快手热榜",
         "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-快手热榜-5-E78C9DE6ADBBE5A5B3E69599E5B888E69C8B",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-快手热榜-5-E6B2A1E69C89E4BABAE883BDE998BBE6ADA2",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "快手热榜",
-    "titleZh": "猝死女教师朋友圈称被焦虑填满",
-    "summaryZh": "2026-11-24 Tophub · 快手第 5 名，热度 1146.0万。实时热榜 · 1146.0万",
+    "titleZh": "没有人能阻止我对你的非凡之爱",
+    "summaryZh": "2026-11-25 Tophub · 快手第 5 名，热度 1120.9万。实时热榜 · 1120.9万",
     "whyItMatters": "收录原因：进入快手热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -10214,47 +11068,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：Tophub · 快手。",
-      "排名：快手热榜第 5 名，热度 1146.0万。",
-      "具体信息：猝死女教师朋友圈称被焦虑填满。实时热榜 · 1146.0万",
+      "排名：快手热榜第 5 名，热度 1120.9万。",
+      "具体信息：没有人能阻止我对你的非凡之爱。实时热榜 · 1120.9万",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "Tophub · 快手",
-        "title": "猝死女教师朋友圈称被焦虑填满",
-        "url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E7%8C%9D%E6%AD%BB%E5%A5%B3%E6%95%99%E5%B8%88%E6%9C%8B%E5%8F%8B%E5%9C%88%E7%A7%B0%E8%A2%AB%E7%84%A6%E8%99%91%E5%A1%AB%E6%BB%A1&rankType=1",
-        "description": "实时热榜 · 1146.0万",
+        "title": "没有人能阻止我对你的非凡之爱",
+        "url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E6%B2%A1%E6%9C%89%E4%BA%BA%E8%83%BD%E9%98%BB%E6%AD%A2%E6%88%91%E5%AF%B9%E4%BD%A0%E7%9A%84%E9%9D%9E%E5%87%A1%E4%B9%8B%E7%88%B1&rankType=1",
+        "description": "实时热榜 · 1120.9万",
         "paragraphs": [
-          "实时热榜 · 1146.0万"
+          "实时热榜 · 1120.9万"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "Tophub · 快手",
-        "title": "猝死女教师朋友圈称被焦虑填满",
-        "url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E7%8C%9D%E6%AD%BB%E5%A5%B3%E6%95%99%E5%B8%88%E6%9C%8B%E5%8F%8B%E5%9C%88%E7%A7%B0%E8%A2%AB%E7%84%A6%E8%99%91%E5%A1%AB%E6%BB%A1&rankType=1",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "没有人能阻止我对你的非凡之爱",
+        "url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E6%B2%A1%E6%9C%89%E4%BA%BA%E8%83%BD%E9%98%BB%E6%AD%A2%E6%88%91%E5%AF%B9%E4%BD%A0%E7%9A%84%E9%9D%9E%E5%87%A1%E4%B9%8B%E7%88%B1&rankType=1",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "Tophub · 快手榜单页",
         "title": "快手热榜",
         "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-快手热榜-6-E88BB1E4BC9FE8BEBEE585ACE58FB8E882A1",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-快手热榜-6-E4BA8CE6ACA1E58583E78988E99D9EE587A1",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "快手热榜",
-    "titleZh": "英伟达公司股价暴涨超31%",
-    "summaryZh": "2026-11-24 Tophub · 快手第 6 名，热度 1112.0万。实时热榜 · 1112.0万",
+    "titleZh": "二次元版非凡之爱",
+    "summaryZh": "2026-11-25 Tophub · 快手第 6 名，热度 1098.7万。实时热榜 · 1098.7万",
     "whyItMatters": "收录原因：进入快手热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -10275,47 +11129,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：Tophub · 快手。",
-      "排名：快手热榜第 6 名，热度 1112.0万。",
-      "具体信息：英伟达公司股价暴涨超31%。实时热榜 · 1112.0万",
+      "排名：快手热榜第 6 名，热度 1098.7万。",
+      "具体信息：二次元版非凡之爱。实时热榜 · 1098.7万",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "Tophub · 快手",
-        "title": "英伟达公司股价暴涨超31%",
-        "url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%85%AC%E5%8F%B8%E8%82%A1%E4%BB%B7%E6%9A%B4%E6%B6%A8%E8%B6%8531%25&rankType=1",
-        "description": "实时热榜 · 1112.0万",
+        "title": "二次元版非凡之爱",
+        "url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E4%BA%8C%E6%AC%A1%E5%85%83%E7%89%88%E9%9D%9E%E5%87%A1%E4%B9%8B%E7%88%B1&rankType=1",
+        "description": "实时热榜 · 1098.7万",
         "paragraphs": [
-          "实时热榜 · 1112.0万"
+          "实时热榜 · 1098.7万"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "Tophub · 快手",
-        "title": "英伟达公司股价暴涨超31%",
-        "url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%85%AC%E5%8F%B8%E8%82%A1%E4%BB%B7%E6%9A%B4%E6%B6%A8%E8%B6%8531%25&rankType=1",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "二次元版非凡之爱",
+        "url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E4%BA%8C%E6%AC%A1%E5%85%83%E7%89%88%E9%9D%9E%E5%87%A1%E4%B9%8B%E7%88%B1&rankType=1",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "Tophub · 快手榜单页",
         "title": "快手热榜",
         "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-腾讯新闻-1-34E7B1B3E4BABAE8A18CE6A8AAE98193E7BB",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-腾讯新闻-1-34E7B1B3E4BABAE8A18CE6A8AAE98193E7BB",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "腾讯新闻",
     "titleZh": "34米人行横道绿灯仅12秒，残疾男子加速通过被撞死，法院判双方同责，这个判罚合理吗？为何会出现34米仅12秒的绿灯？",
-    "summaryZh": "2026-11-24 Tophub · 腾讯新闻第 1 名。热问 · 云淡",
+    "summaryZh": "2026-11-25 Tophub · 腾讯新闻第 1 名。热问 · 云淡",
     "whyItMatters": "收录原因：进入腾讯新闻前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -10336,7 +11190,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：Tophub · 腾讯新闻。",
       "排名：腾讯新闻第 1 名。",
       "具体信息：34米人行横道绿灯仅12秒，残疾男子加速通过被撞死，法院判双方同责，这个判罚合理吗？为何会出现34米仅12秒的绿灯？。热问 · 云淡",
@@ -10352,7 +11206,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "热问 · 云淡"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -10360,23 +11214,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "Tophub · 腾讯新闻",
         "title": "34米人行横道绿灯仅12秒，残疾男子加速通过被撞死，法院判双方同责，这个判罚合理吗？为何会出现34米仅12秒的绿灯？",
         "url": "https://new.qq.com/rain/a/20261123Q0G8TL00",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "Tophub · 腾讯新闻榜单页",
         "title": "腾讯新闻",
         "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-腾讯新闻-2-E88097E697B68E5B08FE697B637E5888624E",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-腾讯新闻-2-E5B9B4E8BDBBE4BABAE5BC80E5A78BE58A9D",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "腾讯新闻",
-    "titleZh": "耗时8小时37分24秒，46岁港星从香港游到澳门，这个成绩有多牛？在海中游泳最致命的危险是什么？",
-    "summaryZh": "2026-11-24 Tophub · 腾讯新闻第 2 名。热问 · 不怕困难的王导演",
+    "titleZh": "年轻人开始劝父母卖县城空房收息，住不上的房子留着还是换成现金？这笔“经济账”该怎么算？",
+    "summaryZh": "2026-11-25 Tophub · 腾讯新闻第 2 名。热问 · 酒旅王朝",
     "whyItMatters": "收录原因：进入腾讯新闻前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -10397,47 +11251,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：Tophub · 腾讯新闻。",
       "排名：腾讯新闻第 2 名。",
-      "具体信息：耗时8小时37分24秒，46岁港星从香港游到澳门，这个成绩有多牛？在海中游泳最致命的危险是什么？。热问 · 不怕困难的王导演",
+      "具体信息：年轻人开始劝父母卖县城空房收息，住不上的房子留着还是换成现金？这笔“经济账”该怎么算？。热问 · 酒旅王朝",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "Tophub · 腾讯新闻",
-        "title": "耗时8小时37分24秒，46岁港星从香港游到澳门，这个成绩有多牛？在海中游泳最致命的危险是什么？",
-        "url": "https://new.qq.com/rain/a/20261122Q0BOJW00",
-        "description": "热问 · 不怕困难的王导演",
+        "title": "年轻人开始劝父母卖县城空房收息，住不上的房子留着还是换成现金？这笔“经济账”该怎么算？",
+        "url": "https://new.qq.com/rain/a/20261124Q07UGN00",
+        "description": "热问 · 酒旅王朝",
         "paragraphs": [
-          "热问 · 不怕困难的王导演"
+          "热问 · 酒旅王朝"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "Tophub · 腾讯新闻",
-        "title": "耗时8小时37分24秒，46岁港星从香港游到澳门，这个成绩有多牛？在海中游泳最致命的危险是什么？",
-        "url": "https://new.qq.com/rain/a/20261122Q0BOJW00",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "年轻人开始劝父母卖县城空房收息，住不上的房子留着还是换成现金？这笔“经济账”该怎么算？",
+        "url": "https://new.qq.com/rain/a/20261124Q07UGN00",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "Tophub · 腾讯新闻榜单页",
         "title": "腾讯新闻",
         "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-腾讯新闻-3-E5BCA0E99BAAE7A7B0E5B086E68EA8E587BA",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-腾讯新闻-3-E99FA6E4B89CE5A595E694BBE5858BE8BF91",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "腾讯新闻",
-    "titleZh": "张雪称将推出给外卖小哥造的电动摩托车，定价1万元左右，为何要瞄准骑手群体？用这种车跑外卖值吗？",
-    "summaryZh": "2026-11-24 Tophub · 腾讯新闻第 3 名。热问 · 之乎者也小鱼儿",
+    "titleZh": "韦东奕攻克近140年难题获奖，这相当于什么水平？这道题的破解有哪些意义？",
+    "summaryZh": "2026-11-25 Tophub · 腾讯新闻第 3 名。热问 · 之乎者也小鱼儿",
     "whyItMatters": "收录原因：进入腾讯新闻前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -10458,47 +11312,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：Tophub · 腾讯新闻。",
       "排名：腾讯新闻第 3 名。",
-      "具体信息：张雪称将推出给外卖小哥造的电动摩托车，定价1万元左右，为何要瞄准骑手群体？用这种车跑外卖值吗？。热问 · 之乎者也小鱼儿",
+      "具体信息：韦东奕攻克近140年难题获奖，这相当于什么水平？这道题的破解有哪些意义？。热问 · 之乎者也小鱼儿",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "Tophub · 腾讯新闻",
-        "title": "张雪称将推出给外卖小哥造的电动摩托车，定价1万元左右，为何要瞄准骑手群体？用这种车跑外卖值吗？",
-        "url": "https://new.qq.com/rain/a/20261122Q0A10M00",
+        "title": "韦东奕攻克近140年难题获奖，这相当于什么水平？这道题的破解有哪些意义？",
+        "url": "https://new.qq.com/rain/a/20261124Q06JEV00",
         "description": "热问 · 之乎者也小鱼儿",
         "paragraphs": [
           "热问 · 之乎者也小鱼儿"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "Tophub · 腾讯新闻",
-        "title": "张雪称将推出给外卖小哥造的电动摩托车，定价1万元左右，为何要瞄准骑手群体？用这种车跑外卖值吗？",
-        "url": "https://new.qq.com/rain/a/20261122Q0A10M00",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "韦东奕攻克近140年难题获奖，这相当于什么水平？这道题的破解有哪些意义？",
+        "url": "https://new.qq.com/rain/a/20261124Q06JEV00",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "Tophub · 腾讯新闻榜单页",
         "title": "腾讯新闻",
         "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-腾讯新闻-4-E88BB1E4BC9FE8BEBEE891A3E4BA8BE4BC9A",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-腾讯新闻-4-E6B7B1E59CB3E58DABE581A5E5A794E68F90",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "腾讯新闻",
-    "titleZh": "英伟达董事会恢复黄仁勋CEO职务，为何此时改变主意？哪些因素促成了这次回归？",
-    "summaryZh": "2026-11-24 Tophub · 腾讯新闻第 4 名。热问 · 江神",
+    "titleZh": "深圳卫健委提醒千万别用纳米海绵洗碗，每磨损1克释放650万微塑料，这个提醒靠谱吗？怎么洗碗最安全？",
+    "summaryZh": "2026-11-25 Tophub · 腾讯新闻第 4 名。热问 · 张青阳",
     "whyItMatters": "收录原因：进入腾讯新闻前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -10519,131 +11373,9 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：Tophub · 腾讯新闻。",
       "排名：腾讯新闻第 4 名。",
-      "具体信息：英伟达董事会恢复黄仁勋CEO职务，为何此时改变主意？哪些因素促成了这次回归？。热问 · 江神",
-      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
-    ],
-    "sourceSnapshots": [
-      {
-        "publisher": "Tophub · 腾讯新闻",
-        "title": "英伟达董事会恢复黄仁勋CEO职务，为何此时改变主意？哪些因素促成了这次回归？",
-        "url": "https://new.qq.com/rain/a/20261123Q0G39X00",
-        "description": "热问 · 江神",
-        "paragraphs": [
-          "热问 · 江神"
-        ],
-        "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
-      }
-    ],
-    "sources": [
-      {
-        "publisher": "Tophub · 腾讯新闻",
-        "title": "英伟达董事会恢复黄仁勋CEO职务，为何此时改变主意？哪些因素促成了这次回归？",
-        "url": "https://new.qq.com/rain/a/20261123Q0G39X00",
-        "publishedAt": "2026-11-24 08:00"
-      },
-      {
-        "publisher": "Tophub · 腾讯新闻榜单页",
-        "title": "腾讯新闻",
-        "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-24-hot-腾讯新闻-5-E69BBCE881940-4E4B88DE6958CE588A9E78",
-    "date": "2026-11-24",
-    "channel": "hot_rankings",
-    "section": "腾讯新闻",
-    "titleZh": "曼联0-4不敌利物浦9场不胜，这支曼联出了什么问题？冬窗该优先补什么位置？",
-    "summaryZh": "2026-11-24 Tophub · 腾讯新闻第 5 名。热问 · 王明灿",
-    "whyItMatters": "收录原因：进入腾讯新闻前列，代表截止本次更新时该平台的高热度内容。",
-    "regions": [
-      "中国"
-    ],
-    "people": [],
-    "platforms": [
-      "Tophub · 腾讯新闻",
-      "Tophub",
-      "腾讯新闻"
-    ],
-    "rank": 5,
-    "heatScore": 88,
-    "importanceScore": 88,
-    "confidence": "confirmed",
-    "thumbnailUrl": "",
-    "preferenceTags": [
-      "腾讯新闻",
-      "平台热榜"
-    ],
-    "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
-      "平台：Tophub · 腾讯新闻。",
-      "排名：腾讯新闻第 5 名。",
-      "具体信息：曼联0-4不敌利物浦9场不胜，这支曼联出了什么问题？冬窗该优先补什么位置？。热问 · 王明灿",
-      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
-    ],
-    "sourceSnapshots": [
-      {
-        "publisher": "Tophub · 腾讯新闻",
-        "title": "曼联0-4不敌利物浦9场不胜，这支曼联出了什么问题？冬窗该优先补什么位置？",
-        "url": "https://new.qq.com/rain/a/20261123Q04FNK00",
-        "description": "热问 · 王明灿",
-        "paragraphs": [
-          "热问 · 王明灿"
-        ],
-        "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
-      }
-    ],
-    "sources": [
-      {
-        "publisher": "Tophub · 腾讯新闻",
-        "title": "曼联0-4不敌利物浦9场不胜，这支曼联出了什么问题？冬窗该优先补什么位置？",
-        "url": "https://new.qq.com/rain/a/20261123Q04FNK00",
-        "publishedAt": "2026-11-24 08:00"
-      },
-      {
-        "publisher": "Tophub · 腾讯新闻榜单页",
-        "title": "腾讯新闻",
-        "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-24-hot-腾讯新闻-6-E6B7B1E59CB3E58DABE581A5E5A794E68F90",
-    "date": "2026-11-24",
-    "channel": "hot_rankings",
-    "section": "腾讯新闻",
-    "titleZh": "深圳卫健委提醒千万别用纳米海绵洗碗，每磨损1克释放650万微塑料，这个提醒靠谱吗？怎么洗碗最安全？",
-    "summaryZh": "2026-11-24 Tophub · 腾讯新闻第 6 名。热问 · 张青阳",
-    "whyItMatters": "收录原因：进入腾讯新闻前列，代表截止本次更新时该平台的高热度内容。",
-    "regions": [
-      "中国"
-    ],
-    "people": [],
-    "platforms": [
-      "Tophub · 腾讯新闻",
-      "Tophub",
-      "腾讯新闻"
-    ],
-    "rank": 6,
-    "heatScore": 85,
-    "importanceScore": 85,
-    "confidence": "confirmed",
-    "thumbnailUrl": "",
-    "preferenceTags": [
-      "腾讯新闻",
-      "平台热榜"
-    ],
-    "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
-      "平台：Tophub · 腾讯新闻。",
-      "排名：腾讯新闻第 6 名。",
       "具体信息：深圳卫健委提醒千万别用纳米海绵洗碗，每磨损1克释放650万微塑料，这个提醒靠谱吗？怎么洗碗最安全？。热问 · 张青阳",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
@@ -10657,7 +11389,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "热问 · 张青阳"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -10665,23 +11397,145 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "Tophub · 腾讯新闻",
         "title": "深圳卫健委提醒千万别用纳米海绵洗碗，每磨损1克释放650万微塑料，这个提醒靠谱吗？怎么洗碗最安全？",
         "url": "https://new.qq.com/rain/a/20261123Q0DQGS00",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "Tophub · 腾讯新闻榜单页",
         "title": "腾讯新闻",
         "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-B站聚合热榜-1-E380902026E585A8E79083E680BBE586B3E8",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-腾讯新闻-5-E88BB1E4BC9FE8BEBEE891A3E4BA8BE4BC9A",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "腾讯新闻",
+    "titleZh": "英伟达董事会恢复黄仁勋CEO职务，为何此时改变主意？哪些因素促成了这次回归？",
+    "summaryZh": "2026-11-25 Tophub · 腾讯新闻第 5 名。热问 · 贵重物品DR",
+    "whyItMatters": "收录原因：进入腾讯新闻前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "Tophub · 腾讯新闻",
+      "Tophub",
+      "腾讯新闻"
+    ],
+    "rank": 5,
+    "heatScore": 88,
+    "importanceScore": 88,
+    "confidence": "confirmed",
+    "thumbnailUrl": "",
+    "preferenceTags": [
+      "腾讯新闻",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：Tophub · 腾讯新闻。",
+      "排名：腾讯新闻第 5 名。",
+      "具体信息：英伟达董事会恢复黄仁勋CEO职务，为何此时改变主意？哪些因素促成了这次回归？。热问 · 贵重物品DR",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "Tophub · 腾讯新闻",
+        "title": "英伟达董事会恢复黄仁勋CEO职务，为何此时改变主意？哪些因素促成了这次回归？",
+        "url": "https://new.qq.com/rain/a/20261123Q0FTGQ00",
+        "description": "热问 · 贵重物品DR",
+        "paragraphs": [
+          "热问 · 贵重物品DR"
+        ],
+        "imageUrl": "",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "Tophub · 腾讯新闻",
+        "title": "英伟达董事会恢复黄仁勋CEO职务，为何此时改变主意？哪些因素促成了这次回归？",
+        "url": "https://new.qq.com/rain/a/20261123Q0FTGQ00",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "Tophub · 腾讯新闻榜单页",
+        "title": "腾讯新闻",
+        "url": "https://tophub.today/",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-腾讯新闻-6-E5A496E59BBDE7BD91E58F8BE783ADE8AEAE",
+    "date": "2026-11-25",
+    "channel": "hot_rankings",
+    "section": "腾讯新闻",
+    "titleZh": "外国网友热议17岁赵松源是“中国哈兰德”，称赞这么高还灵活，他跟哈兰德哪里相像？踢成年队还能这么出色吗？",
+    "summaryZh": "2026-11-25 Tophub · 腾讯新闻第 6 名。热问 · 之乎者也小鱼儿",
+    "whyItMatters": "收录原因：进入腾讯新闻前列，代表截止本次更新时该平台的高热度内容。",
+    "regions": [
+      "中国"
+    ],
+    "people": [],
+    "platforms": [
+      "Tophub · 腾讯新闻",
+      "Tophub",
+      "腾讯新闻"
+    ],
+    "rank": 6,
+    "heatScore": 85,
+    "importanceScore": 85,
+    "confidence": "confirmed",
+    "thumbnailUrl": "",
+    "preferenceTags": [
+      "腾讯新闻",
+      "平台热榜"
+    ],
+    "detailBlocks": [
+      "时间：2026-11-25 本次自动更新。",
+      "平台：Tophub · 腾讯新闻。",
+      "排名：腾讯新闻第 6 名。",
+      "具体信息：外国网友热议17岁赵松源是“中国哈兰德”，称赞这么高还灵活，他跟哈兰德哪里相像？踢成年队还能这么出色吗？。热问 · 之乎者也小鱼儿",
+      "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
+    ],
+    "sourceSnapshots": [
+      {
+        "publisher": "Tophub · 腾讯新闻",
+        "title": "外国网友热议17岁赵松源是“中国哈兰德”，称赞这么高还灵活，他跟哈兰德哪里相像？踢成年队还能这么出色吗？",
+        "url": "https://new.qq.com/rain/a/20261124Q0BI8S00",
+        "description": "热问 · 之乎者也小鱼儿",
+        "paragraphs": [
+          "热问 · 之乎者也小鱼儿"
+        ],
+        "imageUrl": "",
+        "capturedAt": "2026-11-25 08:00"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "Tophub · 腾讯新闻",
+        "title": "外国网友热议17岁赵松源是“中国哈兰德”，称赞这么高还灵活，他跟哈兰德哪里相像？踢成年队还能这么出色吗？",
+        "url": "https://new.qq.com/rain/a/20261124Q0BI8S00",
+        "publishedAt": "2026-11-25 08:00"
+      },
+      {
+        "publisher": "Tophub · 腾讯新闻榜单页",
+        "title": "腾讯新闻",
+        "url": "https://tophub.today/",
+        "publishedAt": "2026-11-25 08:00"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-25-hot-B站聚合热榜-1-E380902026E585A8E79083E680BBE586B3E8",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "B站聚合热榜",
     "titleZh": "【2026全球总决赛】11月15日 GEN vs BLG",
-    "summaryZh": "2026-11-24 Tophub · 哔哩哔哩第 1 名，热度 3275.1万。每周必看 · 3275.1万观看 · 11月15日",
+    "summaryZh": "2026-11-25 Tophub · 哔哩哔哩第 1 名，热度 3297.8万。每周必看 · 3297.8万观看 · 11月15日",
     "whyItMatters": "收录原因：进入B站聚合热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -10702,10 +11556,10 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：Tophub · 哔哩哔哩。",
-      "排名：B站聚合热榜第 1 名，热度 3275.1万。",
-      "具体信息：【2026全球总决赛】11月15日 GEN vs BLG。每周必看 · 3275.1万观看 · 11月15日",
+      "排名：B站聚合热榜第 1 名，热度 3297.8万。",
+      "具体信息：【2026全球总决赛】11月15日 GEN vs BLG。每周必看 · 3297.8万观看 · 11月15日",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
@@ -10713,12 +11567,12 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "Tophub · 哔哩哔哩",
         "title": "【2026全球总决赛】11月15日 GEN vs BLG",
         "url": "https://www.bilibili.com/video/av117616622439632/",
-        "description": "每周必看 · 3275.1万观看 · 11月15日",
+        "description": "每周必看 · 3297.8万观看 · 11月15日",
         "paragraphs": [
-          "每周必看 · 3275.1万观看 · 11月15日"
+          "每周必看 · 3297.8万观看 · 11月15日"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -10726,23 +11580,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "Tophub · 哔哩哔哩",
         "title": "【2026全球总决赛】11月15日 GEN vs BLG",
         "url": "https://www.bilibili.com/video/av117616622439632/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "Tophub · 哔哩哔哩榜单页",
         "title": "B站聚合热榜",
         "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-B站聚合热榜-2-BLG20S16E5A4BAE586A0E8B59EE6AD8CE380",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-B站聚合热榜-2-BLG20S16E5A4BAE586A0E8B59EE6AD8CE380",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "B站聚合热榜",
     "titleZh": "BLG S16夺冠赞歌《仰望星空》",
-    "summaryZh": "2026-11-24 Tophub · 哔哩哔哩第 2 名，热度 395.2万。每周必看 · 395.2万观看 · 11月15日",
+    "summaryZh": "2026-11-25 Tophub · 哔哩哔哩第 2 名，热度 397.8万。每周必看 · 397.8万观看 · 11月15日",
     "whyItMatters": "收录原因：进入B站聚合热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -10763,10 +11617,10 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：Tophub · 哔哩哔哩。",
-      "排名：B站聚合热榜第 2 名，热度 395.2万。",
-      "具体信息：BLG S16夺冠赞歌《仰望星空》。每周必看 · 395.2万观看 · 11月15日",
+      "排名：B站聚合热榜第 2 名，热度 397.8万。",
+      "具体信息：BLG S16夺冠赞歌《仰望星空》。每周必看 · 397.8万观看 · 11月15日",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
@@ -10774,12 +11628,12 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "Tophub · 哔哩哔哩",
         "title": "BLG S16夺冠赞歌《仰望星空》",
         "url": "https://www.bilibili.com/video/av117617679402991/",
-        "description": "每周必看 · 395.2万观看 · 11月15日",
+        "description": "每周必看 · 397.8万观看 · 11月15日",
         "paragraphs": [
-          "每周必看 · 395.2万观看 · 11月15日"
+          "每周必看 · 397.8万观看 · 11月15日"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -10787,23 +11641,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "Tophub · 哔哩哔哩",
         "title": "BLG S16夺冠赞歌《仰望星空》",
         "url": "https://www.bilibili.com/video/av117617679402991/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "Tophub · 哔哩哔哩榜单页",
         "title": "B站聚合热榜",
         "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-B站聚合热榜-3-E591BDE8BF90E8AEA9E4BB96E4BBACE5BDBC",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-B站聚合热榜-3-E591BDE8BF90E8AEA9E4BB96E4BBACE5BDBC",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "B站聚合热榜",
     "titleZh": "命运让他们彼此对立，也让他们彼此靠近｜上",
-    "summaryZh": "2026-11-24 Tophub · 哔哩哔哩第 3 名，热度 520.1万。每周必看 · 520.1万观看 · 11月15日",
+    "summaryZh": "2026-11-25 Tophub · 哔哩哔哩第 3 名，热度 532.1万。每周必看 · 532.1万观看 · 11月15日",
     "whyItMatters": "收录原因：进入B站聚合热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -10824,10 +11678,10 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：Tophub · 哔哩哔哩。",
-      "排名：B站聚合热榜第 3 名，热度 520.1万。",
-      "具体信息：命运让他们彼此对立，也让他们彼此靠近｜上。每周必看 · 520.1万观看 · 11月15日",
+      "排名：B站聚合热榜第 3 名，热度 532.1万。",
+      "具体信息：命运让他们彼此对立，也让他们彼此靠近｜上。每周必看 · 532.1万观看 · 11月15日",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
@@ -10835,12 +11689,12 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "Tophub · 哔哩哔哩",
         "title": "命运让他们彼此对立，也让他们彼此靠近｜上",
         "url": "https://www.bilibili.com/video/av117619910842271/",
-        "description": "每周必看 · 520.1万观看 · 11月15日",
+        "description": "每周必看 · 532.1万观看 · 11月15日",
         "paragraphs": [
-          "每周必看 · 520.1万观看 · 11月15日"
+          "每周必看 · 532.1万观看 · 11月15日"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -10848,23 +11702,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "Tophub · 哔哩哔哩",
         "title": "命运让他们彼此对立，也让他们彼此靠近｜上",
         "url": "https://www.bilibili.com/video/av117619910842271/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "Tophub · 哔哩哔哩榜单页",
         "title": "B站聚合热榜",
         "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-B站聚合热榜-4-E38090E89C98E89B9BE4BEA02FMJE38091E9",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-B站聚合热榜-4-E38090E89C98E89B9BE4BEA02FMJE38091E9",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "B站聚合热榜",
     "titleZh": "【蜘蛛侠/MJ】非凡之爱真人版",
-    "summaryZh": "2026-11-24 Tophub · 哔哩哔哩第 4 名，热度 1281.1万。每周必看 · 1281.1万观看 · 11月17日",
+    "summaryZh": "2026-11-25 Tophub · 哔哩哔哩第 4 名，热度 1309.5万。每周必看 · 1309.5万观看 · 11月17日",
     "whyItMatters": "收录原因：进入B站聚合热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -10885,10 +11739,10 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：Tophub · 哔哩哔哩。",
-      "排名：B站聚合热榜第 4 名，热度 1281.1万。",
-      "具体信息：【蜘蛛侠/MJ】非凡之爱真人版。每周必看 · 1281.1万观看 · 11月17日",
+      "排名：B站聚合热榜第 4 名，热度 1309.5万。",
+      "具体信息：【蜘蛛侠/MJ】非凡之爱真人版。每周必看 · 1309.5万观看 · 11月17日",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
@@ -10896,12 +11750,12 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "Tophub · 哔哩哔哩",
         "title": "【蜘蛛侠/MJ】非凡之爱真人版",
         "url": "https://www.bilibili.com/video/av117629591226313/",
-        "description": "每周必看 · 1281.1万观看 · 11月17日",
+        "description": "每周必看 · 1309.5万观看 · 11月17日",
         "paragraphs": [
-          "每周必看 · 1281.1万观看 · 11月17日"
+          "每周必看 · 1309.5万观看 · 11月17日"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -10909,23 +11763,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "Tophub · 哔哩哔哩",
         "title": "【蜘蛛侠/MJ】非凡之爱真人版",
         "url": "https://www.bilibili.com/video/av117629591226313/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "Tophub · 哔哩哔哩榜单页",
         "title": "B站聚合热榜",
         "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-B站聚合热榜-5-E59CA8E699AEE7BD97E7B1B3E58E84E79A84",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-B站聚合热榜-5-E59CA8E699AEE7BD97E7B1B3E58E84E79A84",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "B站聚合热榜",
     "titleZh": "在普罗米厄的怀抱下",
-    "summaryZh": "2026-11-24 Tophub · 哔哩哔哩第 5 名，热度 409.4万。每周必看 · 409.4万观看 · 11月18日",
+    "summaryZh": "2026-11-25 Tophub · 哔哩哔哩第 5 名，热度 411.6万。每周必看 · 411.6万观看 · 11月18日",
     "whyItMatters": "收录原因：进入B站聚合热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -10946,10 +11800,10 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：Tophub · 哔哩哔哩。",
-      "排名：B站聚合热榜第 5 名，热度 409.4万。",
-      "具体信息：在普罗米厄的怀抱下。每周必看 · 409.4万观看 · 11月18日",
+      "排名：B站聚合热榜第 5 名，热度 411.6万。",
+      "具体信息：在普罗米厄的怀抱下。每周必看 · 411.6万观看 · 11月18日",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
@@ -10957,12 +11811,12 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "Tophub · 哔哩哔哩",
         "title": "在普罗米厄的怀抱下",
         "url": "https://www.bilibili.com/video/av117635043827705/",
-        "description": "每周必看 · 409.4万观看 · 11月18日",
+        "description": "每周必看 · 411.6万观看 · 11月18日",
         "paragraphs": [
-          "每周必看 · 409.4万观看 · 11月18日"
+          "每周必看 · 411.6万观看 · 11月18日"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -10970,23 +11824,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "Tophub · 哔哩哔哩",
         "title": "在普罗米厄的怀抱下",
         "url": "https://www.bilibili.com/video/av117635043827705/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "Tophub · 哔哩哔哩榜单页",
         "title": "B站聚合热榜",
         "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-B站聚合热榜-6-E59CA8E8BF99E9878CEFBC8CE4B887E4BABF",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-B站聚合热榜-6-E59CA8E8BF99E9878CEFBC8CE4B887E4BABF",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "B站聚合热榜",
     "titleZh": "在这里，万亿吨水被强行灌进火山……【地理志】",
-    "summaryZh": "2026-11-24 Tophub · 哔哩哔哩第 6 名，热度 429.2万。每周必看 · 429.2万观看 · 11月13日",
+    "summaryZh": "2026-11-25 Tophub · 哔哩哔哩第 6 名，热度 431.1万。每周必看 · 431.1万观看 · 11月13日",
     "whyItMatters": "收录原因：进入B站聚合热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -11007,10 +11861,10 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：Tophub · 哔哩哔哩。",
-      "排名：B站聚合热榜第 6 名，热度 429.2万。",
-      "具体信息：在这里，万亿吨水被强行灌进火山……【地理志】。每周必看 · 429.2万观看 · 11月13日",
+      "排名：B站聚合热榜第 6 名，热度 431.1万。",
+      "具体信息：在这里，万亿吨水被强行灌进火山……【地理志】。每周必看 · 431.1万观看 · 11月13日",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
@@ -11018,12 +11872,12 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "Tophub · 哔哩哔哩",
         "title": "在这里，万亿吨水被强行灌进火山……【地理志】",
         "url": "https://www.bilibili.com/video/av117608837881830/",
-        "description": "每周必看 · 429.2万观看 · 11月13日",
+        "description": "每周必看 · 431.1万观看 · 11月13日",
         "paragraphs": [
-          "每周必看 · 429.2万观看 · 11月13日"
+          "每周必看 · 431.1万观看 · 11月13日"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -11031,23 +11885,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "Tophub · 哔哩哔哩",
         "title": "在这里，万亿吨水被强行灌进火山……【地理志】",
         "url": "https://www.bilibili.com/video/av117608837881830/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "Tophub · 哔哩哔哩榜单页",
         "title": "B站聚合热榜",
         "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-抖音热榜-1-E5BCA0E99BAAE59D90E5BEB7E6AF94E696AF",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-抖音热榜-1-E8BF99E4B988E4B985E4BA8620E4BDA0E8BF",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "抖音热榜",
-    "titleZh": "张雪坐德比斯的后座体验了一把！回来之后准备扣德比斯的工资。#张雪机车嘉年华",
-    "summaryZh": "2026-11-24 Tophub · 抖音第 1 名，热度 1845.4万。体育榜 · 18454391次播放",
+    "titleZh": "这么久了 你还是逃不过覆面系. #覆面 #你还是逃不过覆面系 #热点趋势策划人",
+    "summaryZh": "2026-11-25 Tophub · 抖音第 1 名，热度 1760.4万。体育榜 · 17603772次播放",
     "whyItMatters": "收录原因：进入抖音热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -11068,47 +11922,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：Tophub · 抖音。",
-      "排名：抖音热榜第 1 名，热度 1845.4万。",
-      "具体信息：张雪坐德比斯的后座体验了一把！回来之后准备扣德比斯的工资。#张雪机车嘉年华。体育榜 · 18454391次播放",
+      "排名：抖音热榜第 1 名，热度 1760.4万。",
+      "具体信息：这么久了 你还是逃不过覆面系. #覆面 #你还是逃不过覆面系 #热点趋势策划人。体育榜 · 17603772次播放",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "Tophub · 抖音",
-        "title": "张雪坐德比斯的后座体验了一把！回来之后准备扣德比斯的工资。#张雪机车嘉年华",
-        "url": "https://www.douyin.com/video/7710993096788230118",
-        "description": "体育榜 · 18454391次播放",
+        "title": "这么久了 你还是逃不过覆面系. #覆面 #你还是逃不过覆面系 #热点趋势策划人",
+        "url": "https://www.douyin.com/video/7706509875039865562",
+        "description": "体育榜 · 17603772次播放",
         "paragraphs": [
-          "体育榜 · 18454391次播放"
+          "体育榜 · 17603772次播放"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "Tophub · 抖音",
-        "title": "张雪坐德比斯的后座体验了一把！回来之后准备扣德比斯的工资。#张雪机车嘉年华",
-        "url": "https://www.douyin.com/video/7710993096788230118",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "这么久了 你还是逃不过覆面系. #覆面 #你还是逃不过覆面系 #热点趋势策划人",
+        "url": "https://www.douyin.com/video/7706509875039865562",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "Tophub · 抖音榜单页",
         "title": "抖音热榜",
         "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-抖音热榜-2-E78DADE58594E4B889E694BEE8BFBDE6A2A6",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-抖音热榜-2-E68993E4B8AAE58886EFBC8CE8B081E6BC94",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "抖音热榜",
-    "titleZh": "獭兔三放追梦，#追梦三分三连中 #库里搞笑庆祝追梦三分 #勇士VS凯尔特人 #NBA",
-    "summaryZh": "2026-11-24 Tophub · 抖音第 2 名，热度 1404.7万。体育榜 · 14047275次播放",
+    "titleZh": "打个分，谁演的最好～ #无实物表演",
+    "summaryZh": "2026-11-25 Tophub · 抖音第 2 名，热度 1643.5万。体育榜 · 16434669次播放",
     "whyItMatters": "收录原因：进入抖音热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -11129,47 +11983,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：Tophub · 抖音。",
-      "排名：抖音热榜第 2 名，热度 1404.7万。",
-      "具体信息：獭兔三放追梦，#追梦三分三连中 #库里搞笑庆祝追梦三分 #勇士VS凯尔特人 #NBA。体育榜 · 14047275次播放",
+      "排名：抖音热榜第 2 名，热度 1643.5万。",
+      "具体信息：打个分，谁演的最好～ #无实物表演。体育榜 · 16434669次播放",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "Tophub · 抖音",
-        "title": "獭兔三放追梦，#追梦三分三连中 #库里搞笑庆祝追梦三分 #勇士VS凯尔特人 #NBA",
-        "url": "https://www.douyin.com/video/7711183506591747370",
-        "description": "体育榜 · 14047275次播放",
+        "title": "打个分，谁演的最好～ #无实物表演",
+        "url": "https://www.douyin.com/video/7711531444020507301",
+        "description": "体育榜 · 16434669次播放",
         "paragraphs": [
-          "体育榜 · 14047275次播放"
+          "体育榜 · 16434669次播放"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "Tophub · 抖音",
-        "title": "獭兔三放追梦，#追梦三分三连中 #库里搞笑庆祝追梦三分 #勇士VS凯尔特人 #NBA",
-        "url": "https://www.douyin.com/video/7711183506591747370",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "打个分，谁演的最好～ #无实物表演",
+        "url": "https://www.douyin.com/video/7711531444020507301",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "Tophub · 抖音榜单页",
         "title": "抖音热榜",
         "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-抖音热榜-3-E68385E4BEA3E59CA8E4B880E8B5B7E68993",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-抖音热榜-3-E38090E78EB0E59CBAE79BB4E587BBEFBC9A",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "抖音热榜",
-    "titleZh": "情侣在一起打游戏的真实状态 #内容过于真实 #情侣日常 #lolm #带女朋友打游戏",
-    "summaryZh": "2026-11-24 Tophub · 抖音第 3 名，热度 1013.5万。体育榜 · 10135083次播放",
+    "titleZh": "【现场直击：詹姆斯底角三分】从从容容！詹姆斯底角接球晃飞阿夫迪亚三分稳稳命中！#开拓者vs76人 #詹姆斯底角三分",
+    "summaryZh": "2026-11-25 Tophub · 抖音第 3 名，热度 1268.7万。体育榜 · 12686713次播放",
     "whyItMatters": "收录原因：进入抖音热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -11190,47 +12044,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：Tophub · 抖音。",
-      "排名：抖音热榜第 3 名，热度 1013.5万。",
-      "具体信息：情侣在一起打游戏的真实状态 #内容过于真实 #情侣日常 #lolm #带女朋友打游戏。体育榜 · 10135083次播放",
+      "排名：抖音热榜第 3 名，热度 1268.7万。",
+      "具体信息：【现场直击：詹姆斯底角三分】从从容容！詹姆斯底角接球晃飞阿夫迪亚三分稳稳命中！#开拓者vs76人 #詹姆斯底角三分。体育榜 · 12686713次播放",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "Tophub · 抖音",
-        "title": "情侣在一起打游戏的真实状态 #内容过于真实 #情侣日常 #lolm #带女朋友打游戏",
-        "url": "https://www.douyin.com/video/7710191576988179648",
-        "description": "体育榜 · 10135083次播放",
+        "title": "【现场直击：詹姆斯底角三分】从从容容！詹姆斯底角接球晃飞阿夫迪亚三分稳稳命中！#开拓者vs76人 #詹姆斯底角三分",
+        "url": "https://www.douyin.com/video/7711537484533992742",
+        "description": "体育榜 · 12686713次播放",
         "paragraphs": [
-          "体育榜 · 10135083次播放"
+          "体育榜 · 12686713次播放"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "Tophub · 抖音",
-        "title": "情侣在一起打游戏的真实状态 #内容过于真实 #情侣日常 #lolm #带女朋友打游戏",
-        "url": "https://www.douyin.com/video/7710191576988179648",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "【现场直击：詹姆斯底角三分】从从容容！詹姆斯底角接球晃飞阿夫迪亚三分稳稳命中！#开拓者vs76人 #詹姆斯底角三分",
+        "url": "https://www.douyin.com/video/7711537484533992742",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "Tophub · 抖音榜单页",
         "title": "抖音热榜",
         "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-抖音热榜-4-E694BEE69DBEE68B89E4BCB8E4B985E59D90",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-抖音热榜-4-E2809CE9808620E5A4A920E79A8420E58CB9",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "抖音热榜",
-    "titleZh": "放松拉伸久坐不动造成的后背僵硬不适 试试这个双人拉伸动作#拉伸 #拉伸动作 #放松解压 #久坐拉伸 #双人拉伸",
-    "summaryZh": "2026-11-24 Tophub · 抖音第 4 名，热度 894.4万。体育榜 · 8943785次播放",
+    "titleZh": "“逆 天 的 匹 配 机 制”#篮球🏀 #篮球摄手虎 #全国青少年u系列篮球联赛 #全国u14青少年篮球联赛 #曹熙琛",
+    "summaryZh": "2026-11-25 Tophub · 抖音第 4 名，热度 1239.3万。体育榜 · 12392712次播放",
     "whyItMatters": "收录原因：进入抖音热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -11251,47 +12105,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：Tophub · 抖音。",
-      "排名：抖音热榜第 4 名，热度 894.4万。",
-      "具体信息：放松拉伸久坐不动造成的后背僵硬不适 试试这个双人拉伸动作#拉伸 #拉伸动作 #放松解压 #久坐拉伸 #双人拉伸。体育榜 · 8943785次播放",
+      "排名：抖音热榜第 4 名，热度 1239.3万。",
+      "具体信息：“逆 天 的 匹 配 机 制”#篮球🏀 #篮球摄手虎 #全国青少年u系列篮球联赛 #全国u14青少年篮球联赛 #曹熙琛。体育榜 · 12392712次播放",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "Tophub · 抖音",
-        "title": "放松拉伸久坐不动造成的后背僵硬不适 试试这个双人拉伸动作#拉伸 #拉伸动作 #放松解压 #久坐拉伸 #双人拉伸",
-        "url": "https://www.douyin.com/video/7710936608778082522",
-        "description": "体育榜 · 8943785次播放",
+        "title": "“逆 天 的 匹 配 机 制”#篮球🏀 #篮球摄手虎 #全国青少年u系列篮球联赛 #全国u14青少年篮球联赛 #曹熙琛",
+        "url": "https://www.douyin.com/video/7711676136640230336",
+        "description": "体育榜 · 12392712次播放",
         "paragraphs": [
-          "体育榜 · 8943785次播放"
+          "体育榜 · 12392712次播放"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "Tophub · 抖音",
-        "title": "放松拉伸久坐不动造成的后背僵硬不适 试试这个双人拉伸动作#拉伸 #拉伸动作 #放松解压 #久坐拉伸 #双人拉伸",
-        "url": "https://www.douyin.com/video/7710936608778082522",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "“逆 天 的 匹 配 机 制”#篮球🏀 #篮球摄手虎 #全国青少年u系列篮球联赛 #全国u14青少年篮球联赛 #曹熙琛",
+        "url": "https://www.douyin.com/video/7711676136640230336",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "Tophub · 抖音榜单页",
         "title": "抖音热榜",
         "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-抖音热榜-5-E58584E5BC9FE4BBACE7839FE58FB0E79A84",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-抖音热榜-5-E38090E78EB0E59CBAE79BB4E587BBEFBC9A",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "抖音热榜",
-    "titleZh": "兄弟们烟台的风是真大，但是山东人一招呼，热情比风还上头#朱芳雨的寻味日记 #张裕男人四十白兰地 #烟台海风40度 #心动打卡指南",
-    "summaryZh": "2026-11-24 Tophub · 抖音第 5 名，热度 748.3万。体育榜 · 7483126次播放",
+    "titleZh": "【现场直击：#杨瀚森末节登场 】机会来了！跟随现场视角解锁杨瀚森经典发牌助攻队友暴扣，随后自己也极限空接取分！#杨瀚森一传一攻",
+    "summaryZh": "2026-11-25 Tophub · 抖音第 5 名，热度 1161.8万。体育榜 · 11617967次播放",
     "whyItMatters": "收录原因：进入抖音热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -11312,47 +12166,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：Tophub · 抖音。",
-      "排名：抖音热榜第 5 名，热度 748.3万。",
-      "具体信息：兄弟们烟台的风是真大，但是山东人一招呼，热情比风还上头#朱芳雨的寻味日记 #张裕男人四十白兰地 #烟台海风40度 #心动打卡指南。体育榜 · 7483126次播放",
+      "排名：抖音热榜第 5 名，热度 1161.8万。",
+      "具体信息：【现场直击：#杨瀚森末节登场 】机会来了！跟随现场视角解锁杨瀚森经典发牌助攻队友暴扣，随后自己也极限空接取分！#杨瀚森一传一攻。体育榜 · 11617967次播放",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "Tophub · 抖音",
-        "title": "兄弟们烟台的风是真大，但是山东人一招呼，热情比风还上头#朱芳雨的寻味日记 #张裕男人四十白兰地 #烟台海风40度 #心动打卡指南",
-        "url": "https://www.douyin.com/video/7710600914160341370",
-        "description": "体育榜 · 7483126次播放",
+        "title": "【现场直击：#杨瀚森末节登场 】机会来了！跟随现场视角解锁杨瀚森经典发牌助攻队友暴扣，随后自己也极限空接取分！#杨瀚森一传一攻",
+        "url": "https://www.douyin.com/video/7711567314520427786",
+        "description": "体育榜 · 11617967次播放",
         "paragraphs": [
-          "体育榜 · 7483126次播放"
+          "体育榜 · 11617967次播放"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "Tophub · 抖音",
-        "title": "兄弟们烟台的风是真大，但是山东人一招呼，热情比风还上头#朱芳雨的寻味日记 #张裕男人四十白兰地 #烟台海风40度 #心动打卡指南",
-        "url": "https://www.douyin.com/video/7710600914160341370",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "【现场直击：#杨瀚森末节登场 】机会来了！跟随现场视角解锁杨瀚森经典发牌助攻队友暴扣，随后自己也极限空接取分！#杨瀚森一传一攻",
+        "url": "https://www.douyin.com/video/7711567314520427786",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "Tophub · 抖音榜单页",
         "title": "抖音热榜",
         "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-抖音热榜-6-E2809CE8828CE88289E593A5E8B5B5E4B880",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-抖音热榜-6-E38090E78EB0E59CBAE79BB4E587BBEFBC9A",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "抖音热榜",
-    "titleZh": "“肌肉哥赵一帆应该经常看孙子兵法” #赵一帆 #篮球 #篮球比赛 #篮球实战 #篮球需要沉淀 @DOU+小助手",
-    "summaryZh": "2026-11-24 Tophub · 抖音第 6 名，热度 662.2万。体育榜 · 6621999次播放",
+    "titleZh": "【现场直击：#克林根隔扣詹姆斯 】阿夫迪亚高吊篮下，克林根接球双手隔扣詹姆斯！#开拓者vs76人",
+    "summaryZh": "2026-11-25 Tophub · 抖音第 6 名，热度 807.4万。体育榜 · 8074421次播放",
     "whyItMatters": "收录原因：进入抖音热榜前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -11373,47 +12227,47 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：Tophub · 抖音。",
-      "排名：抖音热榜第 6 名，热度 662.2万。",
-      "具体信息：“肌肉哥赵一帆应该经常看孙子兵法” #赵一帆 #篮球 #篮球比赛 #篮球实战 #篮球需要沉淀 @DOU+小助手。体育榜 · 6621999次播放",
+      "排名：抖音热榜第 6 名，热度 807.4万。",
+      "具体信息：【现场直击：#克林根隔扣詹姆斯 】阿夫迪亚高吊篮下，克林根接球双手隔扣詹姆斯！#开拓者vs76人。体育榜 · 8074421次播放",
       "后续观察：如果同一话题同时进入多个平台榜单，或被媒体/视频平台二次传播，可提升为正式事件条目。"
     ],
     "sourceSnapshots": [
       {
         "publisher": "Tophub · 抖音",
-        "title": "“肌肉哥赵一帆应该经常看孙子兵法” #赵一帆 #篮球 #篮球比赛 #篮球实战 #篮球需要沉淀 @DOU+小助手",
-        "url": "https://www.douyin.com/video/7711180207537431434",
-        "description": "体育榜 · 6621999次播放",
+        "title": "【现场直击：#克林根隔扣詹姆斯 】阿夫迪亚高吊篮下，克林根接球双手隔扣詹姆斯！#开拓者vs76人",
+        "url": "https://www.douyin.com/video/7711549896066682138",
+        "description": "体育榜 · 8074421次播放",
         "paragraphs": [
-          "体育榜 · 6621999次播放"
+          "体育榜 · 8074421次播放"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
       {
         "publisher": "Tophub · 抖音",
-        "title": "“肌肉哥赵一帆应该经常看孙子兵法” #赵一帆 #篮球 #篮球比赛 #篮球实战 #篮球需要沉淀 @DOU+小助手",
-        "url": "https://www.douyin.com/video/7711180207537431434",
-        "publishedAt": "2026-11-24 08:00"
+        "title": "【现场直击：#克林根隔扣詹姆斯 】阿夫迪亚高吊篮下，克林根接球双手隔扣詹姆斯！#开拓者vs76人",
+        "url": "https://www.douyin.com/video/7711549896066682138",
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "Tophub · 抖音榜单页",
         "title": "抖音热榜",
         "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-爱范儿-1-619920E58583E4B9B020iPhone201420ProE",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-爱范儿-1-619920E58583E4B9B020iPhone201420ProE",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "爱范儿",
     "titleZh": "6199 元买 iPhone 14 Pro！618 省钱的秘密，都在这里了",
-    "summaryZh": "2026-11-24 Tophub · 爱范儿第 1 名，热度 124。AppSolution · 124",
+    "summaryZh": "2026-11-25 Tophub · 爱范儿第 1 名，热度 124。AppSolution · 124",
     "whyItMatters": "收录原因：进入爱范儿前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -11434,7 +12288,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：Tophub · 爱范儿。",
       "排名：爱范儿第 1 名，热度 124。",
       "具体信息：6199 元买 iPhone 14 Pro！618 省钱的秘密，都在这里了。AppSolution · 124",
@@ -11450,7 +12304,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "AppSolution · 124"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -11458,23 +12312,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "Tophub · 爱范儿",
         "title": "6199 元买 iPhone 14 Pro！618 省钱的秘密，都在这里了",
         "url": "https://www.ifanr.com/app/1552606",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "Tophub · 爱范儿榜单页",
         "title": "爱范儿",
         "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-爱范儿-2-E5BEAEE4BFA1E994AEE79B98E585A8E5B9B3",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-爱范儿-2-E5BEAEE4BFA1E994AEE79B98E585A8E5B9B3",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "爱范儿",
     "titleZh": "微信键盘全平台体验：最适合微信的输入法，但不适合所有人",
-    "summaryZh": "2026-11-24 Tophub · 爱范儿第 2 名，热度 68。AppSolution · 68",
+    "summaryZh": "2026-11-25 Tophub · 爱范儿第 2 名，热度 68。AppSolution · 68",
     "whyItMatters": "收录原因：进入爱范儿前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -11495,7 +12349,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：Tophub · 爱范儿。",
       "排名：爱范儿第 2 名，热度 68。",
       "具体信息：微信键盘全平台体验：最适合微信的输入法，但不适合所有人。AppSolution · 68",
@@ -11511,7 +12365,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "AppSolution · 68"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -11519,23 +12373,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "Tophub · 爱范儿",
         "title": "微信键盘全平台体验：最适合微信的输入法，但不适合所有人",
         "url": "https://www.ifanr.com/app/1552354",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "Tophub · 爱范儿榜单页",
         "title": "爱范儿",
         "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-爱范儿-3-E4B88E20watchOS201020E79BB8E5A484207",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-爱范儿-3-E4B88E20watchOS201020E79BB8E5A484207",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "爱范儿",
     "titleZh": "与 watchOS 10 相处 72 小时后，我发现了下一代 Apple Watch 的秘密",
-    "summaryZh": "2026-11-24 Tophub · 爱范儿第 3 名，热度 39。AppSolution · 39",
+    "summaryZh": "2026-11-25 Tophub · 爱范儿第 3 名，热度 39。AppSolution · 39",
     "whyItMatters": "收录原因：进入爱范儿前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -11556,7 +12410,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：Tophub · 爱范儿。",
       "排名：爱范儿第 3 名，热度 39。",
       "具体信息：与 watchOS 10 相处 72 小时后，我发现了下一代 Apple Watch 的秘密。AppSolution · 39",
@@ -11572,7 +12426,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "AppSolution · 39"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -11580,23 +12434,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "Tophub · 爱范儿",
         "title": "与 watchOS 10 相处 72 小时后，我发现了下一代 Apple Watch 的秘密",
         "url": "https://www.ifanr.com/app/1551761",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "Tophub · 爱范儿榜单页",
         "title": "爱范儿",
         "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-爱范儿-4-iOS201720E69DA5E4BA86EFBC81E68891E4B",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-爱范儿-4-iOS201720E69DA5E4BA86EFBC81E68891E4B",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "爱范儿",
     "titleZh": "iOS 17 来了！我们找到N个新变化，告诉你值不值得升（内含更新教程）",
-    "summaryZh": "2026-11-24 Tophub · 爱范儿第 4 名，热度 19。AppSolution · 19",
+    "summaryZh": "2026-11-25 Tophub · 爱范儿第 4 名，热度 19。AppSolution · 19",
     "whyItMatters": "收录原因：进入爱范儿前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -11617,7 +12471,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：Tophub · 爱范儿。",
       "排名：爱范儿第 4 名，热度 19。",
       "具体信息：iOS 17 来了！我们找到N个新变化，告诉你值不值得升（内含更新教程）。AppSolution · 19",
@@ -11633,7 +12487,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "AppSolution · 19"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -11641,23 +12495,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "Tophub · 爱范儿",
         "title": "iOS 17 来了！我们找到N个新变化，告诉你值不值得升（内含更新教程）",
         "url": "https://www.ifanr.com/app/1551540",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "Tophub · 爱范儿榜单页",
         "title": "爱范儿",
         "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-爱范儿-5-E58092E8AEA1E697B620720E5B08FE697B6E",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-爱范儿-5-E58092E8AEA1E697B620720E5B08FE697B6E",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "爱范儿",
     "titleZh": "倒计时 7 小时，苹果 WWDC 最全预测来了，除了头显，还有 5 大更新",
-    "summaryZh": "2026-11-24 Tophub · 爱范儿第 5 名，热度 1。AppSolution · 1",
+    "summaryZh": "2026-11-25 Tophub · 爱范儿第 5 名，热度 1。AppSolution · 1",
     "whyItMatters": "收录原因：进入爱范儿前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -11678,7 +12532,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：Tophub · 爱范儿。",
       "排名：爱范儿第 5 名，热度 1。",
       "具体信息：倒计时 7 小时，苹果 WWDC 最全预测来了，除了头显，还有 5 大更新。AppSolution · 1",
@@ -11694,7 +12548,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "AppSolution · 1"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -11702,23 +12556,23 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "Tophub · 爱范儿",
         "title": "倒计时 7 小时，苹果 WWDC 最全预测来了，除了头显，还有 5 大更新",
         "url": "https://www.ifanr.com/app/1550602",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "Tophub · 爱范儿榜单页",
         "title": "爱范儿",
         "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   },
   {
-    "id": "2026-11-24-hot-爱范儿-6-E69CAAE69DA5E79A84E79BB8E69CBAE58FAA",
-    "date": "2026-11-24",
+    "id": "2026-11-25-hot-爱范儿-6-E69CAAE69DA5E79A84E79BB8E69CBAE58FAA",
+    "date": "2026-11-25",
     "channel": "hot_rankings",
     "section": "爱范儿",
     "titleZh": "未来的相机只有 AI，没有镜头",
-    "summaryZh": "2026-11-24 Tophub · 爱范儿第 6 名，热度 11。AppSolution · 11",
+    "summaryZh": "2026-11-25 Tophub · 爱范儿第 6 名，热度 11。AppSolution · 11",
     "whyItMatters": "收录原因：进入爱范儿前列，代表截止本次更新时该平台的高热度内容。",
     "regions": [
       "中国"
@@ -11739,7 +12593,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
       "平台热榜"
     ],
     "detailBlocks": [
-      "时间：2026-11-24 本次自动更新。",
+      "时间：2026-11-25 本次自动更新。",
       "平台：Tophub · 爱范儿。",
       "排名：爱范儿第 6 名，热度 11。",
       "具体信息：未来的相机只有 AI，没有镜头。AppSolution · 11",
@@ -11755,7 +12609,7 @@ window.HOT_INTELLIGENCE_ITEMS = [
           "AppSolution · 11"
         ],
         "imageUrl": "",
-        "capturedAt": "2026-11-24 08:00"
+        "capturedAt": "2026-11-25 08:00"
       }
     ],
     "sources": [
@@ -11763,13 +12617,13 @@ window.HOT_INTELLIGENCE_ITEMS = [
         "publisher": "Tophub · 爱范儿",
         "title": "未来的相机只有 AI，没有镜头",
         "url": "https://www.ifanr.com/app/1550223",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       },
       {
         "publisher": "Tophub · 爱范儿榜单页",
         "title": "爱范儿",
         "url": "https://tophub.today/",
-        "publishedAt": "2026-11-24 08:00"
+        "publishedAt": "2026-11-25 08:00"
       }
     ]
   }
